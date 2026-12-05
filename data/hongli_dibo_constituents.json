@@ -1,0 +1,310 @@
+{
+  "source": "Wind get_index_fundamentals（指数成份股加权）",
+  "report_date": "2026-09-30",
+  "index": "H30269.CSI",
+  "count": 50,
+  "total_weight_pct": 99.999,
+  "top10_pct": 25.51,
+  "constituents": [
+    {
+      "rank": 1,
+      "name": "南京银行",
+      "sector": "银行",
+      "weight_pct": 2.905
+    },
+    {
+      "rank": 2,
+      "name": "上海银行",
+      "sector": "银行",
+      "weight_pct": 2.826
+    },
+    {
+      "rank": 3,
+      "name": "平安银行",
+      "sector": "银行",
+      "weight_pct": 2.73
+    },
+    {
+      "rank": 4,
+      "name": "中国石油",
+      "sector": "石油石化",
+      "weight_pct": 2.619
+    },
+    {
+      "rank": 5,
+      "name": "成都银行",
+      "sector": "银行",
+      "weight_pct": 2.518
+    },
+    {
+      "rank": 6,
+      "name": "江苏银行",
+      "sector": "银行",
+      "weight_pct": 2.497
+    },
+    {
+      "rank": 7,
+      "name": "华润江中",
+      "sector": "医药生物",
+      "weight_pct": 2.441
+    },
+    {
+      "rank": 8,
+      "name": "沪农商行",
+      "sector": "银行",
+      "weight_pct": 2.422
+    },
+    {
+      "rank": 9,
+      "name": "中信银行",
+      "sector": "银行",
+      "weight_pct": 2.294
+    },
+    {
+      "rank": 10,
+      "name": "格力电器",
+      "sector": "家用电器",
+      "weight_pct": 2.26
+    },
+    {
+      "rank": 11,
+      "name": "长沙银行",
+      "sector": "银行",
+      "weight_pct": 2.226
+    },
+    {
+      "rank": 12,
+      "name": "苏州银行",
+      "sector": "银行",
+      "weight_pct": 2.199
+    },
+    {
+      "rank": 13,
+      "name": "民生银行",
+      "sector": "银行",
+      "weight_pct": 2.191
+    },
+    {
+      "rank": 14,
+      "name": "中国国贸",
+      "sector": "房地产",
+      "weight_pct": 2.147
+    },
+    {
+      "rank": 15,
+      "name": "齐鲁银行",
+      "sector": "银行",
+      "weight_pct": 2.12
+    },
+    {
+      "rank": 16,
+      "name": "中国海油",
+      "sector": "石油石化",
+      "weight_pct": 2.116
+    },
+    {
+      "rank": 17,
+      "name": "中国银行",
+      "sector": "银行",
+      "weight_pct": 2.105
+    },
+    {
+      "rank": 18,
+      "name": "北京银行",
+      "sector": "银行",
+      "weight_pct": 2.095
+    },
+    {
+      "rank": 19,
+      "name": "渝农商行",
+      "sector": "银行",
+      "weight_pct": 2.095
+    },
+    {
+      "rank": 20,
+      "name": "陕鼓动力",
+      "sector": "机械设备",
+      "weight_pct": 2.049
+    },
+    {
+      "rank": 21,
+      "name": "张家港行",
+      "sector": "银行",
+      "weight_pct": 2.038
+    },
+    {
+      "rank": 22,
+      "name": "重庆银行",
+      "sector": "银行",
+      "weight_pct": 2.032
+    },
+    {
+      "rank": 23,
+      "name": "济川药业",
+      "sector": "医药生物",
+      "weight_pct": 2.031
+    },
+    {
+      "rank": 24,
+      "name": "中粮糖业",
+      "sector": "农林牧渔",
+      "weight_pct": 2.004
+    },
+    {
+      "rank": 25,
+      "name": "建设银行",
+      "sector": "银行",
+      "weight_pct": 1.998
+    },
+    {
+      "rank": 26,
+      "name": "交通银行",
+      "sector": "银行",
+      "weight_pct": 1.97
+    },
+    {
+      "rank": 27,
+      "name": "山东高速",
+      "sector": "交通运输",
+      "weight_pct": 1.952
+    },
+    {
+      "rank": 28,
+      "name": "招商银行",
+      "sector": "银行",
+      "weight_pct": 1.941
+    },
+    {
+      "rank": 29,
+      "name": "工商银行",
+      "sector": "银行",
+      "weight_pct": 1.939
+    },
+    {
+      "rank": 30,
+      "name": "华夏银行",
+      "sector": "银行",
+      "weight_pct": 1.931
+    },
+    {
+      "rank": 31,
+      "name": "厦门银行",
+      "sector": "银行",
+      "weight_pct": 1.9
+    },
+    {
+      "rank": 32,
+      "name": "新奥股份",
+      "sector": "公用事业",
+      "weight_pct": 1.877
+    },
+    {
+      "rank": 33,
+      "name": "安徽建工",
+      "sector": "建筑装饰",
+      "weight_pct": 1.861
+    },
+    {
+      "rank": 34,
+      "name": "邮储银行",
+      "sector": "银行",
+      "weight_pct": 1.789
+    },
+    {
+      "rank": 35,
+      "name": "隧道股份",
+      "sector": "建筑装饰",
+      "weight_pct": 1.788
+    },
+    {
+      "rank": 36,
+      "name": "粤高速A",
+      "sector": "交通运输",
+      "weight_pct": 1.781
+    },
+    {
+      "rank": 37,
+      "name": "江阴银行",
+      "sector": "银行",
+      "weight_pct": 1.768
+    },
+    {
+      "rank": 38,
+      "name": "华能蒙电",
+      "sector": "公用事业",
+      "weight_pct": 1.74
+    },
+    {
+      "rank": 39,
+      "name": "美的集团",
+      "sector": "家用电器",
+      "weight_pct": 1.723
+    },
+    {
+      "rank": 40,
+      "name": "塔牌集团",
+      "sector": "建筑材料",
+      "weight_pct": 1.676
+    },
+    {
+      "rank": 41,
+      "name": "三维化学",
+      "sector": "建筑装饰",
+      "weight_pct": 1.628
+    },
+    {
+      "rank": 42,
+      "name": "中国平安",
+      "sector": "非银金融",
+      "weight_pct": 1.619
+    },
+    {
+      "rank": 43,
+      "name": "农业银行",
+      "sector": "银行",
+      "weight_pct": 1.601
+    },
+    {
+      "rank": 44,
+      "name": "洪城环境",
+      "sector": "环保",
+      "weight_pct": 1.59
+    },
+    {
+      "rank": 45,
+      "name": "中信特钢",
+      "sector": "钢铁",
+      "weight_pct": 1.564
+    },
+    {
+      "rank": 46,
+      "name": "凤凰传媒",
+      "sector": "传媒",
+      "weight_pct": 1.544
+    },
+    {
+      "rank": 47,
+      "name": "中国移动",
+      "sector": "通信",
+      "weight_pct": 1.526
+    },
+    {
+      "rank": 48,
+      "name": "中国建筑",
+      "sector": "建筑装饰",
+      "weight_pct": 1.516
+    },
+    {
+      "rank": 49,
+      "name": "长江传媒",
+      "sector": "传媒",
+      "weight_pct": 1.457
+    },
+    {
+      "rank": 50,
+      "name": "梅花生物",
+      "sector": "基础化工",
+      "weight_pct": 1.36
+    }
+  ]
+}

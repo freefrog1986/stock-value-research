@@ -1,0 +1,9 @@
+# 大文件 PDF 不入库
+docs/*.pdf
+
+# 临时与中间文件
+*.tmp
+*.swp
+.DS_Store
+__pycache__/
+*.pyc

@@ -1,0 +1,15 @@
+{
+  "source": "Wind get_index_fundamentals",
+  "name": "国证自由现金流指数",
+  "code": "980092.CNI",
+  "date": "2026-12-02",
+  "pe": 12.4368,
+  "pb": 1.3675,
+  "div": 3.9761,
+  "pe_pct": 27.8481,
+  "pb_pct": 7.9566,
+  "pe_rank": 155,
+  "pe_total": 554,
+  "pb_rank": 45,
+  "note": "分位样本仅554个交易日（约2.2年），指数发布晚，非近十年区间"
+}

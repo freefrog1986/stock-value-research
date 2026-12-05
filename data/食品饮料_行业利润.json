@@ -1,0 +1,92 @@
+{
+  "source": "Wind A股概念板块表 + 万联证券《食品饮料行业2024年业绩综述》+ 2026-11-27 行业研究报告",
+  "asof": "2026-12-02",
+  "note": "归母净利润两套口径一致（2024: 2170.53 vs 2169.71）；营收口径略有差异（10529.78 vs 10884.71，差3.4%），图以归母为主",
+  "rows": [
+    {
+      "year": 2022,
+      "revenue": 9666.59,
+      "net_profit": 1753.2,
+      "rev_yoy": null,
+      "np_yoy": null,
+      "source": "Wind A股概念板块表"
+    },
+    {
+      "year": 2023,
+      "revenue": 10340.06,
+      "net_profit": 2056.96,
+      "rev_yoy": 7.13,
+      "np_yoy": 16.94,
+      "source": "Wind A股概念板块表 + 万联证券"
+    },
+    {
+      "year": 2024,
+      "revenue": 10529.78,
+      "net_profit": 2170.53,
+      "rev_yoy": 3.89,
+      "np_yoy": 5.56,
+      "source": "Wind A股概念板块表 + 万联证券（万联口径营收 10884.71）"
+    },
+    {
+      "year": 2025,
+      "revenue": 10259.43,
+      "net_profit": 1785.42,
+      "rev_yoy": -5.49,
+      "np_yoy": -17.77,
+      "source": "万联证券 2026-11-27"
+    }
+  ],
+  "baijiu": [
+    {
+      "year": 2025,
+      "period": "FY",
+      "revenue": 3618.1,
+      "net_profit": 1266.32,
+      "rev_yoy": -18.13,
+      "np_yoy": -24.1
+    },
+    {
+      "year": 2026,
+      "period": "Q1",
+      "revenue": null,
+      "net_profit": null,
+      "rev_yoy": -0.69,
+      "np_yoy": null
+    }
+  ],
+  "q1_2026": {
+    "rev_yoy": 3.48,
+    "np_yoy": 3.24,
+    "baijiu_rev_yoy": -0.69,
+    "baijiu_q4_2025_rev": -30.0,
+    "baijiu_q4_2025_np": -46.0
+  },
+  "sub_segments_2025": [
+    {
+      "name": "软饮料",
+      "rev_yoy": 11.07,
+      "np_yoy": 21.9
+    },
+    {
+      "name": "预制菜",
+      "rev_yoy": 27.3,
+      "np_yoy": null
+    },
+    {
+      "name": "休闲零食",
+      "rev_yoy": null,
+      "np_yoy": null,
+      "note": "市场规模 11804 亿元，增速回落至2%~3%"
+    },
+    {
+      "name": "白酒",
+      "rev_yoy": -18.13,
+      "np_yoy": -24.1,
+      "note": "产量 354.9 万千升，同比 -12.1%，连续第九年下滑"
+    }
+  ],
+  "industry_index_2025": {
+    "ret": -9.69,
+    "rank": "申万31个一级行业末位"
+  }
+}

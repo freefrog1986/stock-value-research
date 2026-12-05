@@ -1,0 +1,367 @@
+{
+  "rows": [
+    {
+      "name": "三峡能源",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": -39.2,
+      "excess_pct": -27.9
+    },
+    {
+      "name": "东鹏饮料",
+      "board": "饮料乳品",
+      "board_yoy_2025": -10.2,
+      "profit_yoy_2025": 32.72,
+      "excess_pct": 42.92
+    },
+    {
+      "name": "中国中冶",
+      "board": "专业工程",
+      "board_yoy_2025": -25.0,
+      "profit_yoy_2025": -80.4065,
+      "excess_pct": -55.41
+    },
+    {
+      "name": "中国中铁",
+      "board": "基础建设",
+      "board_yoy_2025": -20.2,
+      "profit_yoy_2025": -17.9119,
+      "excess_pct": 2.29
+    },
+    {
+      "name": "中国交建",
+      "board": "基础建设",
+      "board_yoy_2025": -20.2,
+      "profit_yoy_2025": -36.9171,
+      "excess_pct": -16.72
+    },
+    {
+      "name": "中国化学",
+      "board": "专业工程",
+      "board_yoy_2025": -25.0,
+      "profit_yoy_2025": 13.1544,
+      "excess_pct": 38.15
+    },
+    {
+      "name": "中国广核",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": -9.9,
+      "excess_pct": 1.4
+    },
+    {
+      "name": "中国建筑",
+      "board": "房屋建设Ⅱ",
+      "board_yoy_2025": -23.7,
+      "profit_yoy_2025": -15.4235,
+      "excess_pct": 8.28
+    },
+    {
+      "name": "中国核电",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": 6.0,
+      "excess_pct": 17.3
+    },
+    {
+      "name": "中国电建",
+      "board": "基础建设",
+      "board_yoy_2025": -20.2,
+      "profit_yoy_2025": -16.7472,
+      "excess_pct": 3.45
+    },
+    {
+      "name": "中国能建",
+      "board": "基础建设",
+      "board_yoy_2025": -20.2,
+      "profit_yoy_2025": -30.441,
+      "excess_pct": -10.24
+    },
+    {
+      "name": "中国铁建",
+      "board": "基础建设",
+      "board_yoy_2025": -20.2,
+      "profit_yoy_2025": -17.3416,
+      "excess_pct": 2.86
+    },
+    {
+      "name": "五粮液",
+      "board": "白酒Ⅱ",
+      "board_yoy_2025": -15.8,
+      "profit_yoy_2025": -71.89,
+      "excess_pct": -56.09
+    },
+    {
+      "name": "京能电力",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": 101.77,
+      "excess_pct": 113.07
+    },
+    {
+      "name": "今世缘",
+      "board": "白酒Ⅱ",
+      "board_yoy_2025": -15.8,
+      "profit_yoy_2025": -23.69,
+      "excess_pct": -7.89
+    },
+    {
+      "name": "伊利股份",
+      "board": "饮料乳品",
+      "board_yoy_2025": -10.2,
+      "profit_yoy_2025": 36.82,
+      "excess_pct": 47.02
+    },
+    {
+      "name": "养元饮品",
+      "board": "饮料乳品",
+      "board_yoy_2025": -10.2,
+      "profit_yoy_2025": -26.84,
+      "excess_pct": -16.64
+    },
+    {
+      "name": "华润新能源",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": -23.28,
+      "excess_pct": -11.98
+    },
+    {
+      "name": "华电国际",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": 1.39,
+      "excess_pct": 12.69
+    },
+    {
+      "name": "华电新能",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": -17.76,
+      "excess_pct": -6.46
+    },
+    {
+      "name": "华能国际",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": 42.17,
+      "excess_pct": 53.47
+    },
+    {
+      "name": "华能水电",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": 2.5,
+      "excess_pct": 13.8
+    },
+    {
+      "name": "华能蒙电",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": -17.97,
+      "excess_pct": -6.67
+    },
+    {
+      "name": "南网储能",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": 49.89,
+      "excess_pct": 61.19
+    },
+    {
+      "name": "双汇发展",
+      "board": "食品加工",
+      "board_yoy_2025": -4.0,
+      "profit_yoy_2025": 2.32,
+      "excess_pct": 6.32
+    },
+    {
+      "name": "古井贡酒",
+      "board": "白酒Ⅱ",
+      "board_yoy_2025": -15.8,
+      "profit_yoy_2025": -35.67,
+      "excess_pct": -19.87
+    },
+    {
+      "name": "四川路桥",
+      "board": "基础建设",
+      "board_yoy_2025": -20.2,
+      "profit_yoy_2025": 1.2067,
+      "excess_pct": 21.41
+    },
+    {
+      "name": "国投电力",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": 11.3,
+      "excess_pct": 22.6
+    },
+    {
+      "name": "国电电力",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": -27.15,
+      "excess_pct": -15.85
+    },
+    {
+      "name": "大唐发电",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": 63.91,
+      "excess_pct": 75.21
+    },
+    {
+      "name": "安琪酵母",
+      "board": "调味发酵品Ⅱ",
+      "board_yoy_2025": 9.4,
+      "profit_yoy_2025": 16.6,
+      "excess_pct": 7.2
+    },
+    {
+      "name": "山西汾酒",
+      "board": "白酒Ⅱ",
+      "board_yoy_2025": -15.8,
+      "profit_yoy_2025": 0.03,
+      "excess_pct": 15.83
+    },
+    {
+      "name": "川投能源",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": 5.47,
+      "excess_pct": 16.77
+    },
+    {
+      "name": "新奥股份",
+      "board": "燃气Ⅱ",
+      "board_yoy_2025": 73.2,
+      "profit_yoy_2025": 4.19,
+      "excess_pct": -69.01
+    },
+    {
+      "name": "桂冠电力",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": 43.63,
+      "excess_pct": 54.93
+    },
+    {
+      "name": "泸州老窖",
+      "board": "白酒Ⅱ",
+      "board_yoy_2025": -15.8,
+      "profit_yoy_2025": -19.61,
+      "excess_pct": -3.81
+    },
+    {
+      "name": "洋河股份",
+      "board": "白酒Ⅱ",
+      "board_yoy_2025": -15.8,
+      "profit_yoy_2025": -66.94,
+      "excess_pct": -51.14
+    },
+    {
+      "name": "浙能电力",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": -2.99,
+      "excess_pct": 8.31
+    },
+    {
+      "name": "海天味业",
+      "board": "调味发酵品Ⅱ",
+      "board_yoy_2025": 9.4,
+      "profit_yoy_2025": 10.95,
+      "excess_pct": 1.55
+    },
+    {
+      "name": "湖北能源",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": 5.26,
+      "excess_pct": 16.56
+    },
+    {
+      "name": "燕京啤酒",
+      "board": "非白酒",
+      "board_yoy_2025": -34.6,
+      "profit_yoy_2025": 59.06,
+      "excess_pct": 93.66
+    },
+    {
+      "name": "申能股份",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": 1.75,
+      "excess_pct": 13.05
+    },
+    {
+      "name": "电投产融",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": -0.67,
+      "excess_pct": 10.63
+    },
+    {
+      "name": "电投水电",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": -34.07,
+      "excess_pct": -22.77
+    },
+    {
+      "name": "福能股份",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": 5.87,
+      "excess_pct": 17.17
+    },
+    {
+      "name": "贵州茅台",
+      "board": "白酒Ⅱ",
+      "board_yoy_2025": -15.8,
+      "profit_yoy_2025": -4.53,
+      "excess_pct": 11.27
+    },
+    {
+      "name": "迎驾贡酒",
+      "board": "白酒Ⅱ",
+      "board_yoy_2025": -15.8,
+      "profit_yoy_2025": -23.31,
+      "excess_pct": -7.51
+    },
+    {
+      "name": "长江电力",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": 6.18,
+      "excess_pct": 17.48
+    },
+    {
+      "name": "陕西能源",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": 0.03,
+      "excess_pct": 11.33
+    },
+    {
+      "name": "青岛啤酒",
+      "board": "非白酒",
+      "board_yoy_2025": -34.6,
+      "profit_yoy_2025": 5.6,
+      "excess_pct": 40.2
+    },
+    {
+      "name": "龙源电力",
+      "board": "电力",
+      "board_yoy_2025": -11.3,
+      "profit_yoy_2025": -28.78,
+      "excess_pct": -17.48
+    }
+  ],
+  "meta": {
+    "asof": "2025年报",
+    "board_source": "申万二级板块成份股合计净利润同比；食品饮料/公用事业取 project data/四个行业_二级利润序列.csv，建筑装饰取 Wind Alice 2026-12-05",
+    "excess_def": "公司2025净利润同比 − 所属申万二级行业2025净利润同比，单位百分点(pct)",
+    "usage": "买入门槛：公司利润同比>0 或 相对超额≥+5pct"
+  }
+}

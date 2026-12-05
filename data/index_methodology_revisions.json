@@ -1,0 +1,187 @@
+{
+  "source": "中证指数公司/国证指数公司官方修订公告 + Wind 指数档案",
+  "asof": "2026-12-02",
+  "note": "item_no=0 为发布或版本更新，其余为官方公告逐条修订内容；2020-12 V1.1 未见逐条说明，不推定改动",
+  "rows": [
+    {
+      "index_name": "中证红利低波动指数",
+      "index_code": "H30269.CSI",
+      "announce_date": "2013-12-19",
+      "effective_date": "2013-12-19",
+      "item_no": "0",
+      "revision_content": "指数正式发布，初始编制方案（选样：连续三年分红且股息率>0、市值与成交额前80%；股息率加权，单只上限15%；年度调样）",
+      "source": "中证指数公司指数档案 / Wind get_index_basicinfo"
+    },
+    {
+      "index_name": "中证红利低波动指数",
+      "index_code": "H30269.CSI",
+      "announce_date": "2020-12",
+      "effective_date": "2020-12",
+      "item_no": "0",
+      "revision_content": "编制方案更新至 V1.1；公开渠道未见逐条修订说明，不推定具体改动",
+      "source": "中证指数公司编制方案 V1.1（2020-12）"
+    },
+    {
+      "index_name": "中证红利低波动指数",
+      "index_code": "H30269.CSI",
+      "announce_date": "2026-11-20",
+      "effective_date": "2026-12-14",
+      "item_no": "1",
+      "revision_content": "选样方法第1步调整为「选取过去三年平均股利支付率大于0且小于1的证券」（原为逐年股息正增长门槛）",
+      "source": "中证指数公司 2026-11-20《关于修订中证红利低波动指数等4条指数编制方案的公告》"
+    },
+    {
+      "index_name": "中证红利低波动指数",
+      "index_code": "H30269.CSI",
+      "announce_date": "2026-11-20",
+      "effective_date": "2026-12-14",
+      "item_no": "2",
+      "revision_content": "单只样本权重上限调整为「不超过10%及其可投资权重上限」的孰低值；可投资权重上限=该样本总市值占比×8 与 近3个月日均成交额占比×4 的较小者",
+      "source": "中证指数公司 2026-11-20 修订公告"
+    },
+    {
+      "index_name": "中证红利低波动指数",
+      "index_code": "H30269.CSI",
+      "announce_date": "2026-11-20",
+      "effective_date": "2026-12-14",
+      "item_no": "3",
+      "revision_content": "编制方案其余部分保持不变；媒体称为该指数发布以来首次编制方案「大修」（2020-12 为文档版本更新）",
+      "source": "中证指数公司修订公告 / 中国基金报 2026-11-20"
+    },
+    {
+      "index_name": "国证自由现金流指数",
+      "index_code": "980092.CNI",
+      "announce_date": "2012-12-28",
+      "effective_date": "2012-12-28",
+      "item_no": "0",
+      "revision_content": "指数发布，原代码 CN6008",
+      "source": "国证指数公司指数档案 / Wind get_index_basicinfo"
+    },
+    {
+      "index_name": "国证自由现金流指数",
+      "index_code": "980092.CNI",
+      "announce_date": "2024-08-09",
+      "effective_date": "2024-08-15",
+      "item_no": "1",
+      "revision_content": "指数代码由 CN6008 修订为 980092，名称和简称分别修订为「国证自由现金流指数」「自由现金流」",
+      "source": "国证指数公司 2024-08-09《指数修订公告》"
+    },
+    {
+      "index_name": "国证自由现金流指数",
+      "index_code": "980092.CNI",
+      "announce_date": "2024-08-09",
+      "effective_date": "2024-08-15",
+      "item_no": "2",
+      "revision_content": "选样空间修订为满足基本条件的所有 A 股和红筹企业发行的存托凭证",
+      "source": "国证指数公司 2024-08-09《指数修订公告》"
+    },
+    {
+      "index_name": "国证自由现金流指数",
+      "index_code": "980092.CNI",
+      "announce_date": "2024-08-09",
+      "effective_date": "2024-08-15",
+      "item_no": "3",
+      "revision_content": "选样方法重写：剔除日均成交额后20%、金融地产、ROE稳定性后10%，选取自由现金流/企业价值/近三年经营现金流为正，剔除经营现金流占比后30%，按自由现金流率选前100只",
+      "source": "国证指数公司 2024-08-09《指数修订公告》"
+    },
+    {
+      "index_name": "国证自由现金流指数",
+      "index_code": "980092.CNI",
+      "announce_date": "2024-08-09",
+      "effective_date": "2024-08-15",
+      "item_no": "4",
+      "revision_content": "样本定期调整规则修订为每季度调整一次",
+      "source": "国证指数公司 2024-08-09《指数修订公告》"
+    },
+    {
+      "index_name": "国证自由现金流指数",
+      "index_code": "980092.CNI",
+      "announce_date": "2024-08-09",
+      "effective_date": "2024-08-15",
+      "item_no": "5",
+      "revision_content": "权重规则修订为按样本自由现金流计算初始权重，单只样本权重不超过10%",
+      "source": "国证指数公司 2024-08-09《指数修订公告》"
+    },
+    {
+      "index_name": "国证价值100指数",
+      "index_code": "980081.CNI",
+      "announce_date": "2012-12-28",
+      "effective_date": "2012-12-28",
+      "item_no": "0",
+      "revision_content": "指数发布，原代码 CN6027",
+      "source": "国证指数公司指数档案 / Wind get_index_basicinfo"
+    },
+    {
+      "index_name": "国证价值100指数",
+      "index_code": "980081.CNI",
+      "announce_date": "2024-10-25",
+      "effective_date": "2024-10-29",
+      "item_no": "1",
+      "revision_content": "指数代码由 CN6027 修订为 980081，名称和简称分别修订为「国证价值100指数」「价值100」",
+      "source": "国证指数公司 2024-10-25《指数修订公告》"
+    },
+    {
+      "index_name": "国证价值100指数",
+      "index_code": "980081.CNI",
+      "announce_date": "2024-10-25",
+      "effective_date": "2024-10-29",
+      "item_no": "2",
+      "revision_content": "选样空间修订为全部 A 股和红筹企业发行的存托凭证",
+      "source": "国证指数公司 2024-10-25《指数修订公告》"
+    },
+    {
+      "index_name": "国证价值100指数",
+      "index_code": "980081.CNI",
+      "announce_date": "2024-10-25",
+      "effective_date": "2024-10-29",
+      "item_no": "3",
+      "revision_content": "选样方法重写：剔除成交额后20%、总市值后20%、净利润为负；剔除ROE(TTM)均值后20%、ROE波动率前20%、自由现金流率后50%；按市盈率倒数/股息率/自由现金流率标准化打分取前100",
+      "source": "国证指数公司 2024-10-25《指数修订公告》"
+    },
+    {
+      "index_name": "国证价值100指数",
+      "index_code": "980081.CNI",
+      "announce_date": "2024-10-25",
+      "effective_date": "2024-10-29",
+      "item_no": "4",
+      "revision_content": "样本定期调整规则修订为每季度调整一次",
+      "source": "国证指数公司 2024-10-25《指数修订公告》"
+    },
+    {
+      "index_name": "国证价值100指数",
+      "index_code": "980081.CNI",
+      "announce_date": "2024-10-25",
+      "effective_date": "2024-10-29",
+      "item_no": "5",
+      "revision_content": "缓冲区规则修订为每次样本调整数量不超过样本总数的50%",
+      "source": "国证指数公司 2024-10-25《指数修订公告》"
+    },
+    {
+      "index_name": "国证价值100指数",
+      "index_code": "980081.CNI",
+      "announce_date": "2024-10-25",
+      "effective_date": "2024-10-29",
+      "item_no": "6",
+      "revision_content": "权重规则修订为按调整后自由流通市值计算初始权重，单个国证二级行业不超过20%、单只样本不超过8%",
+      "source": "国证指数公司 2024-10-25《指数修订公告》"
+    },
+    {
+      "index_name": "中证800自由现金流指数",
+      "index_code": "932368.CSI",
+      "announce_date": "2024-12-11",
+      "effective_date": "2024-12-11",
+      "item_no": "0",
+      "revision_content": "指数正式发布（中证指数有限公司），50 只成份，自由现金流加权",
+      "source": "Wind get_index_basicinfo / 中证指数公司"
+    },
+    {
+      "index_name": "中证全指自由现金流指数",
+      "index_code": "932365.CSI",
+      "announce_date": "2024-12-11",
+      "effective_date": "2024-12-11",
+      "item_no": "0",
+      "revision_content": "指数正式发布（中证指数有限公司），100 只成份，自由现金流加权",
+      "source": "Wind get_index_basicinfo / 中证指数公司"
+    }
+  ]
+}

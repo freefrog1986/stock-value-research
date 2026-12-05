@@ -1,0 +1,27 @@
+{
+  "source": "Wind get_index_kline 全收益指数月K",
+  "code": "480081",
+  "metrics": {
+    "full": {
+      "start": "2012-12-31",
+      "end": "2026-12-02",
+      "ann_ret": 16.03,
+      "cum_ret": 702.0,
+      "pts": 8020.0,
+      "mdd": -32.84,
+      "mdd_peak": "2015-06-30",
+      "mdd_trough": "2016-02-29"
+    },
+    "ten": {
+      "start": "2016-12-30",
+      "end": "2026-12-02",
+      "ann_ret": 14.56,
+      "ann_vol": 18.49,
+      "mdd": -24.75,
+      "mdd_peak": "2018-01-31",
+      "mdd_trough": "2018-12-28",
+      "repair_months": 19,
+      "sharpe": 0.679
+    }
+  }
+}

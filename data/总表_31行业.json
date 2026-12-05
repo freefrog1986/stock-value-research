@@ -1,0 +1,2477 @@
+{
+  "thresholds": {
+    "size_min": 200,
+    "pos_max": 60,
+    "pb_max": 35,
+    "max_cycle": 2
+  },
+  "checks": [
+    "size:利润规模≥200亿",
+    "pos:利润位置≤60%（核心）",
+    "dir:2026利润同比<0",
+    "trend:降幅收窄或持平",
+    "pb:PB分位≤35%",
+    "tier:倍数≥2 或 CR3≥30（真分散一票剔除）",
+    "capex:开支涨+ROE涨=有效扩产，开支涨+ROE降=无效扩张(一票否决)",
+    "roe:年均ROE≥5%（<5%一票剔除）",
+    "div:股息率≥1.5%",
+    "policy:政策顺风（逆风一票否决，中性只可关注）"
+  ],
+  "reference": [
+    "vol_sd:利润波动强度",
+    "n_cycle:周期叠加个数"
+  ],
+  "note2": "周期位置是判断买卖时机的核心；波动强度与周期叠加只描述行业特征，不参与判定",
+  "note": "checks 字段中每个值为 [是否通过, 未通过原因]",
+  "rows": [
+    {
+      "industry": "银行",
+      "size_yi": 21098,
+      "biz": "服务金融",
+      "cycle_class": "顺金融周期",
+      "n_cycle": 1,
+      "vol_sd": 9.0,
+      "vol_level": "低波动",
+      "pos_pct": 100.0,
+      "pos_kind": "趋势高位",
+      "pos_level": "高位",
+      "y2025": 0.6,
+      "y2026": 3.5,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 49.0,
+      "pb_level": "中",
+      "tier": "中集中平分",
+      "cr3": 49.1,
+      "lead": 1.15,
+      "capex_yoy24": 8.4,
+      "capex_yoy25": 11.5,
+      "capex_grade": "红",
+      "capex_desc": "扩产+回报降(ROE9.8→8.8%)",
+      "roe_avg": 10.5,
+      "roe_last": 8.8,
+      "roe_grade": "绿",
+      "div_yield": 4.66,
+      "div_pct": 49.5,
+      "div_grade": "绿",
+      "policy": "弱",
+      "policy_type": "监管约束",
+      "policy_view": "中性",
+      "policy_direction": "点名",
+      "policy_nature": "混合",
+      "checks": {
+        "size": [
+          true,
+          "21,098亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "趋势高位 100%"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          false,
+          "PB49%>35%"
+        ],
+        "tier": [
+          true,
+          "中集中平分"
+        ],
+        "capex": [
+          false,
+          "扩产+回报降(ROE9.8→8.8%)"
+        ],
+        "roe": [
+          true,
+          "年均ROE 10.5%"
+        ],
+        "div": [
+          true,
+          "4.66%"
+        ],
+        "policy": [
+          false,
+          "中性·点名/混合"
+        ]
+      },
+      "verdict": "不买"
+    },
+    {
+      "industry": "非银金融",
+      "size_yi": 6369,
+      "biz": "服务金融",
+      "cycle_class": "顺金融周期",
+      "n_cycle": 1,
+      "vol_sd": 40.0,
+      "vol_level": "中波动",
+      "pos_pct": 73.0,
+      "pos_kind": "趋势高位",
+      "pos_level": "中高",
+      "y2025": 63.0,
+      "y2026": -24.5,
+      "direction": "跌",
+      "trend": "扩大",
+      "pb_pct": 3.0,
+      "pb_level": "低",
+      "tier": "中集中平分",
+      "cr3": 36.4,
+      "lead": 1.03,
+      "capex_yoy24": 12.9,
+      "capex_yoy25": -6.5,
+      "capex_grade": "橙",
+      "capex_desc": "开支转向/走平",
+      "roe_avg": 9.7,
+      "roe_last": 12.3,
+      "roe_grade": "绿",
+      "div_yield": 2.53,
+      "div_pct": 85.24,
+      "div_grade": "橙",
+      "policy": "中",
+      "policy_type": "监管与市场周期",
+      "policy_view": "顺风",
+      "policy_direction": "点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          true,
+          "6,369亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "趋势高位 73%"
+        ],
+        "dir": [
+          true,
+          "仍在下跌"
+        ],
+        "trend": [
+          false,
+          "降幅扩大"
+        ],
+        "pb": [
+          true,
+          "PB3%"
+        ],
+        "tier": [
+          true,
+          "中集中平分"
+        ],
+        "capex": [
+          true,
+          "开支转向/走平"
+        ],
+        "roe": [
+          true,
+          "年均ROE 9.7%"
+        ],
+        "div": [
+          true,
+          "2.53%"
+        ],
+        "policy": [
+          true,
+          "顺风·点名/扶持"
+        ]
+      },
+      "verdict": "再等"
+    },
+    {
+      "industry": "石油石化",
+      "size_yi": 2656,
+      "biz": "卖资源",
+      "cycle_class": "顺PPI",
+      "n_cycle": 1,
+      "vol_sd": 51.0,
+      "vol_level": "高波动",
+      "pos_pct": 99.0,
+      "pos_kind": "趋势高位",
+      "pos_level": "高位",
+      "y2025": -23.7,
+      "y2026": 30.4,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 54.0,
+      "pb_level": "中",
+      "tier": "强龙头",
+      "cr3": 83.7,
+      "lead": 2.45,
+      "capex_yoy24": -6.5,
+      "capex_yoy25": -5.1,
+      "capex_grade": "绿",
+      "capex_desc": "连续两年收缩",
+      "roe_avg": 8.5,
+      "roe_last": 9.0,
+      "roe_grade": "绿",
+      "div_yield": 3.7,
+      "div_pct": 66.25,
+      "div_grade": "绿",
+      "policy": "中",
+      "policy_type": "价格管制与产能",
+      "policy_view": "顺风",
+      "policy_direction": "点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          true,
+          "2,656亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "趋势高位 99%"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          false,
+          "PB54%>35%"
+        ],
+        "tier": [
+          true,
+          "强龙头"
+        ],
+        "capex": [
+          true,
+          "连续两年收缩"
+        ],
+        "roe": [
+          true,
+          "年均ROE 8.5%"
+        ],
+        "div": [
+          true,
+          "3.70%"
+        ],
+        "policy": [
+          true,
+          "顺风·点名/扶持"
+        ]
+      },
+      "verdict": "持有"
+    },
+    {
+      "industry": "基础化工",
+      "size_yi": 2449,
+      "biz": "做制造",
+      "cycle_class": "顺PPI",
+      "n_cycle": 1,
+      "vol_sd": 55.0,
+      "vol_level": "高波动",
+      "pos_pct": 100.0,
+      "pos_kind": "趋势高位",
+      "pos_level": "高位",
+      "y2025": -12.9,
+      "y2026": 32.1,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 16.0,
+      "pb_level": "低",
+      "tier": "真分散",
+      "cr3": 12.7,
+      "lead": 1.4,
+      "capex_yoy24": -14.9,
+      "capex_yoy25": -6.6,
+      "capex_grade": "绿",
+      "capex_desc": "连续两年收缩",
+      "roe_avg": 9.2,
+      "roe_last": 6.2,
+      "roe_grade": "绿",
+      "div_yield": 1.84,
+      "div_pct": 77.38,
+      "div_grade": "橙",
+      "policy": "中",
+      "policy_type": "产能管制与环保",
+      "policy_view": "中性",
+      "policy_direction": "点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          true,
+          "2,449亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "趋势高位 100%"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          true,
+          "PB16%"
+        ],
+        "tier": [
+          false,
+          "真分散"
+        ],
+        "capex": [
+          true,
+          "连续两年收缩"
+        ],
+        "roe": [
+          true,
+          "年均ROE 9.2%"
+        ],
+        "div": [
+          true,
+          "1.84%"
+        ],
+        "policy": [
+          false,
+          "中性·点名/扶持"
+        ]
+      },
+      "verdict": "持有"
+    },
+    {
+      "industry": "通信",
+      "size_yi": 1889,
+      "biz": "做制造",
+      "cycle_class": "顺CPI",
+      "n_cycle": 1,
+      "vol_sd": 93.0,
+      "vol_level": "高波动",
+      "pos_pct": 100.0,
+      "pos_kind": "周期高位",
+      "pos_level": "高位",
+      "y2025": 5.0,
+      "y2026": 4.8,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 47.0,
+      "pb_level": "中",
+      "tier": "强龙头",
+      "cr3": 51.4,
+      "lead": 2.48,
+      "capex_yoy24": -5.8,
+      "capex_yoy25": -4.0,
+      "capex_grade": "绿",
+      "capex_desc": "连续两年收缩",
+      "roe_avg": 5.2,
+      "roe_last": 9.1,
+      "roe_grade": "橙",
+      "div_yield": 2.58,
+      "div_pct": 76.97,
+      "div_grade": "橙",
+      "policy": "弱",
+      "policy_type": "数据与算力政策",
+      "policy_view": "顺风",
+      "policy_direction": "点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          true,
+          "1,889亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "周期高位 100%!"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          false,
+          "PB47%>35%"
+        ],
+        "tier": [
+          true,
+          "强龙头"
+        ],
+        "capex": [
+          true,
+          "连续两年收缩"
+        ],
+        "roe": [
+          true,
+          "年均ROE 5.2%"
+        ],
+        "div": [
+          true,
+          "2.58%"
+        ],
+        "policy": [
+          true,
+          "顺风·点名/扶持"
+        ]
+      },
+      "verdict": "规避"
+    },
+    {
+      "industry": "食品饮料",
+      "size_yi": 1733,
+      "biz": "卖品牌产品",
+      "cycle_class": "顺CPI/顺金融周期",
+      "n_cycle": 2,
+      "vol_sd": 12.0,
+      "vol_level": "低波动",
+      "pos_pct": 82.0,
+      "pos_kind": "趋势高位",
+      "pos_level": "中高",
+      "y2025": -13.8,
+      "y2026": -3.6,
+      "direction": "跌",
+      "trend": "收窄",
+      "pb_pct": 15.0,
+      "pb_level": "低",
+      "tier": "强龙头",
+      "cr3": 58.7,
+      "lead": 6.54,
+      "capex_yoy24": -7.3,
+      "capex_yoy25": -15.6,
+      "capex_grade": "绿",
+      "capex_desc": "连续两年收缩",
+      "roe_avg": 20.5,
+      "roe_last": 17.0,
+      "roe_grade": "绿",
+      "div_yield": 4.43,
+      "div_pct": 97.46,
+      "div_grade": "绿",
+      "policy": "弱",
+      "policy_type": "消费刺激与税收",
+      "policy_view": "中性",
+      "policy_direction": "未点名",
+      "policy_nature": "中性",
+      "checks": {
+        "size": [
+          true,
+          "1,733亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "趋势高位 82%"
+        ],
+        "dir": [
+          true,
+          "仍在下跌"
+        ],
+        "trend": [
+          true,
+          "降幅收窄"
+        ],
+        "pb": [
+          true,
+          "PB15%"
+        ],
+        "tier": [
+          true,
+          "强龙头"
+        ],
+        "capex": [
+          true,
+          "连续两年收缩"
+        ],
+        "roe": [
+          true,
+          "年均ROE 20.5%"
+        ],
+        "div": [
+          true,
+          "4.43%"
+        ],
+        "policy": [
+          false,
+          "中性·未点名/中性"
+        ]
+      },
+      "verdict": "关注"
+    },
+    {
+      "industry": "电力设备",
+      "size_yi": 1724,
+      "biz": "做制造",
+      "cycle_class": "顺PPI/顺金融周期",
+      "n_cycle": 2,
+      "vol_sd": 25.0,
+      "vol_level": "低波动",
+      "pos_pct": 84.0,
+      "pos_kind": "趋势高位",
+      "pos_level": "中高",
+      "y2025": -1.7,
+      "y2026": -8.0,
+      "direction": "跌",
+      "trend": "扩大",
+      "pb_pct": 19.0,
+      "pb_level": "低",
+      "tier": "寡头分散",
+      "cr3": 23.1,
+      "lead": 4.86,
+      "capex_yoy24": -21.7,
+      "capex_yoy25": -13.4,
+      "capex_grade": "绿",
+      "capex_desc": "连续两年收缩",
+      "roe_avg": 7.6,
+      "roe_last": 5.3,
+      "roe_grade": "橙",
+      "div_yield": 1.83,
+      "div_pct": 99.0,
+      "div_grade": "橙",
+      "policy": "中",
+      "policy_type": "补贴与强制装机",
+      "policy_view": "中性",
+      "policy_direction": "点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          true,
+          "1,724亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "趋势高位 84%"
+        ],
+        "dir": [
+          true,
+          "仍在下跌"
+        ],
+        "trend": [
+          false,
+          "降幅扩大"
+        ],
+        "pb": [
+          true,
+          "PB19%"
+        ],
+        "tier": [
+          true,
+          "寡头分散"
+        ],
+        "capex": [
+          true,
+          "连续两年收缩"
+        ],
+        "roe": [
+          true,
+          "年均ROE 7.6%"
+        ],
+        "div": [
+          true,
+          "1.83%"
+        ],
+        "policy": [
+          false,
+          "中性·点名/扶持"
+        ]
+      },
+      "verdict": "再等"
+    },
+    {
+      "industry": "电子",
+      "size_yi": 1659,
+      "biz": "做制造",
+      "cycle_class": "顺CPI/顺金融周期",
+      "n_cycle": 2,
+      "vol_sd": 25.0,
+      "vol_level": "中波动",
+      "pos_pct": 100.0,
+      "pos_kind": "周期高位",
+      "pos_level": "高位",
+      "y2025": 25.7,
+      "y2026": 73.0,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 95.0,
+      "pb_level": "高",
+      "tier": "寡头分散",
+      "cr3": 23.1,
+      "lead": 3.26,
+      "capex_yoy24": 6.3,
+      "capex_yoy25": 16.8,
+      "capex_grade": "绿",
+      "capex_desc": "扩产+回报升(ROE4.4→7.0%)",
+      "roe_avg": 6.6,
+      "roe_last": 7.0,
+      "roe_grade": "橙",
+      "div_yield": 0.6,
+      "div_pct": 27.21,
+      "div_grade": "红",
+      "policy": "中",
+      "policy_type": "产业政策与技术管制",
+      "policy_view": "顺风",
+      "policy_direction": "点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          true,
+          "1,659亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "周期高位 100%!"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          false,
+          "PB95%>35%"
+        ],
+        "tier": [
+          true,
+          "寡头分散"
+        ],
+        "capex": [
+          true,
+          "扩产+回报升(ROE4.4→7.0%)"
+        ],
+        "roe": [
+          true,
+          "年均ROE 6.6%"
+        ],
+        "div": [
+          false,
+          "0.60%"
+        ],
+        "policy": [
+          true,
+          "顺风·点名/扶持"
+        ]
+      },
+      "verdict": "规避"
+    },
+    {
+      "industry": "公用事业",
+      "size_yi": 1493,
+      "biz": "服务金融",
+      "cycle_class": "顺金融周期",
+      "n_cycle": 1,
+      "vol_sd": 33.0,
+      "vol_level": "中波动",
+      "pos_pct": 88.0,
+      "pos_kind": "趋势高位",
+      "pos_level": "高位",
+      "y2025": -7.4,
+      "y2026": -4.6,
+      "direction": "跌",
+      "trend": "持平",
+      "pb_pct": 28.0,
+      "pb_level": "低",
+      "tier": "寡头分散",
+      "cr3": 29.9,
+      "lead": 3.45,
+      "capex_yoy24": 10.4,
+      "capex_yoy25": 8.8,
+      "capex_grade": "橙",
+      "capex_desc": "扩产但回报平(ROE8.6%)",
+      "roe_avg": 7.2,
+      "roe_last": 8.6,
+      "roe_grade": "橙",
+      "div_yield": 2.72,
+      "div_pct": 74.0,
+      "div_grade": "橙",
+      "policy": "弱",
+      "policy_type": "价格管制",
+      "policy_view": "顺风",
+      "policy_direction": "点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          true,
+          "1,493亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "趋势高位 88%"
+        ],
+        "dir": [
+          true,
+          "仍在下跌"
+        ],
+        "trend": [
+          true,
+          "降幅持平"
+        ],
+        "pb": [
+          true,
+          "PB28%"
+        ],
+        "tier": [
+          true,
+          "寡头分散"
+        ],
+        "capex": [
+          true,
+          "扩产但回报平(ROE8.6%)"
+        ],
+        "roe": [
+          true,
+          "年均ROE 7.2%"
+        ],
+        "div": [
+          true,
+          "2.72%"
+        ],
+        "policy": [
+          true,
+          "顺风·点名/扶持"
+        ]
+      },
+      "verdict": "关注"
+    },
+    {
+      "industry": "医药生物",
+      "size_yi": 1479,
+      "biz": "卖品牌产品",
+      "cycle_class": "顺CPI/与周期基本无关",
+      "n_cycle": 2,
+      "vol_sd": 18.0,
+      "vol_level": "低波动",
+      "pos_pct": 84.0,
+      "pos_kind": "趋势高位",
+      "pos_level": "中高",
+      "y2025": 0.4,
+      "y2026": -1.2,
+      "direction": "跌",
+      "trend": "持平",
+      "pb_pct": 10.0,
+      "pb_level": "低",
+      "tier": "真分散",
+      "cr3": 18.9,
+      "lead": 1.31,
+      "capex_yoy24": -16.2,
+      "capex_yoy25": -9.6,
+      "capex_grade": "绿",
+      "capex_desc": "连续两年收缩",
+      "roe_avg": 8.7,
+      "roe_last": 6.1,
+      "roe_grade": "绿",
+      "div_yield": 1.82,
+      "div_pct": 93.16,
+      "div_grade": "橙",
+      "policy": "强",
+      "policy_type": "价格管制",
+      "policy_view": "中性",
+      "policy_direction": "点名",
+      "policy_nature": "混合",
+      "checks": {
+        "size": [
+          true,
+          "1,479亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "趋势高位 84%"
+        ],
+        "dir": [
+          true,
+          "仍在下跌"
+        ],
+        "trend": [
+          true,
+          "降幅持平"
+        ],
+        "pb": [
+          true,
+          "PB10%"
+        ],
+        "tier": [
+          false,
+          "真分散"
+        ],
+        "capex": [
+          true,
+          "连续两年收缩"
+        ],
+        "roe": [
+          true,
+          "年均ROE 8.7%"
+        ],
+        "div": [
+          true,
+          "1.82%"
+        ],
+        "policy": [
+          false,
+          "中性·点名/混合"
+        ]
+      },
+      "verdict": "持有"
+    },
+    {
+      "industry": "有色金属",
+      "size_yi": 1468,
+      "biz": "卖资源",
+      "cycle_class": "顺PPI",
+      "n_cycle": 1,
+      "vol_sd": 50.0,
+      "vol_level": "高波动",
+      "pos_pct": 100.0,
+      "pos_kind": "周期高位",
+      "pos_level": "高位",
+      "y2025": 23.6,
+      "y2026": 56.0,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 29.0,
+      "pb_level": "低",
+      "tier": "寡头分散",
+      "cr3": 26.1,
+      "lead": 2.49,
+      "capex_yoy24": -7.2,
+      "capex_yoy25": 7.4,
+      "capex_grade": "橙",
+      "capex_desc": "开支转向/走平",
+      "roe_avg": 9.8,
+      "roe_last": 14.5,
+      "roe_grade": "绿",
+      "div_yield": 1.8,
+      "div_pct": 83.82,
+      "div_grade": "橙",
+      "policy": "中",
+      "policy_type": "产能与储备管制",
+      "policy_view": "中性",
+      "policy_direction": "点名",
+      "policy_nature": "混合",
+      "checks": {
+        "size": [
+          true,
+          "1,468亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "周期高位 100%!"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          true,
+          "PB29%"
+        ],
+        "tier": [
+          true,
+          "寡头分散"
+        ],
+        "capex": [
+          true,
+          "开支转向/走平"
+        ],
+        "roe": [
+          true,
+          "年均ROE 9.8%"
+        ],
+        "div": [
+          true,
+          "1.80%"
+        ],
+        "policy": [
+          false,
+          "中性·点名/混合"
+        ]
+      },
+      "verdict": "规避"
+    },
+    {
+      "industry": "交通运输",
+      "size_yi": 1424,
+      "biz": "服务金融",
+      "cycle_class": "顺金融周期",
+      "n_cycle": 1,
+      "vol_sd": 23.0,
+      "vol_level": "低波动",
+      "pos_pct": 100.0,
+      "pos_kind": "趋势高位",
+      "pos_level": "高位",
+      "y2025": -8.2,
+      "y2026": 21.1,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 5.0,
+      "pb_level": "低",
+      "tier": "真分散",
+      "cr3": 22.3,
+      "lead": 1.03,
+      "capex_yoy24": 9.4,
+      "capex_yoy25": 8.3,
+      "capex_grade": "红",
+      "capex_desc": "扩产+回报降(ROE7.8→6.7%)",
+      "roe_avg": 6.7,
+      "roe_last": 6.7,
+      "roe_grade": "橙",
+      "div_yield": 3.5,
+      "div_pct": 88.54,
+      "div_grade": "绿",
+      "policy": "中",
+      "policy_type": "价格管制与运价管控",
+      "policy_view": "顺风",
+      "policy_direction": "点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          true,
+          "1,424亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "趋势高位 100%"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          true,
+          "PB5%"
+        ],
+        "tier": [
+          false,
+          "真分散"
+        ],
+        "capex": [
+          false,
+          "扩产+回报降(ROE7.8→6.7%)"
+        ],
+        "roe": [
+          true,
+          "年均ROE 6.7%"
+        ],
+        "div": [
+          true,
+          "3.50%"
+        ],
+        "policy": [
+          true,
+          "顺风·点名/扶持"
+        ]
+      },
+      "verdict": "不买"
+    },
+    {
+      "industry": "汽车",
+      "size_yi": 1342,
+      "biz": "做制造",
+      "cycle_class": "顺PPI/顺CPI/顺金融周期",
+      "n_cycle": 3,
+      "vol_sd": 32.0,
+      "vol_level": "中波动",
+      "pos_pct": 68.0,
+      "pos_kind": "趋势高位",
+      "pos_level": "中高",
+      "y2025": 5.1,
+      "y2026": -28.9,
+      "direction": "跌",
+      "trend": "扩大",
+      "pb_pct": 14.0,
+      "pb_level": "低",
+      "tier": "寡头分散",
+      "cr3": 24.2,
+      "lead": 3.59,
+      "capex_yoy24": -7.3,
+      "capex_yoy25": 23.4,
+      "capex_grade": "橙",
+      "capex_desc": "开支转向/走平",
+      "roe_avg": 7.0,
+      "roe_last": 8.1,
+      "roe_grade": "橙",
+      "div_yield": 2.24,
+      "div_pct": 71.53,
+      "div_grade": "橙",
+      "policy": "中",
+      "policy_type": "需求刺激与供给管制",
+      "policy_view": "中性",
+      "policy_direction": "点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          true,
+          "1,342亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "趋势高位 68%"
+        ],
+        "dir": [
+          true,
+          "仍在下跌"
+        ],
+        "trend": [
+          false,
+          "降幅扩大"
+        ],
+        "pb": [
+          true,
+          "PB14%"
+        ],
+        "tier": [
+          true,
+          "寡头分散"
+        ],
+        "capex": [
+          true,
+          "开支转向/走平"
+        ],
+        "roe": [
+          true,
+          "年均ROE 7.0%"
+        ],
+        "div": [
+          true,
+          "2.24%"
+        ],
+        "policy": [
+          false,
+          "中性·点名/扶持"
+        ]
+      },
+      "verdict": "再等"
+    },
+    {
+      "industry": "家用电器",
+      "size_yi": 1179,
+      "biz": "卖品牌产品",
+      "cycle_class": "顺PPI/顺CPI/顺金融周期",
+      "n_cycle": 3,
+      "vol_sd": 12.0,
+      "vol_level": "低波动",
+      "pos_pct": 91.0,
+      "pos_kind": "趋势高位",
+      "pos_level": "高位",
+      "y2025": 9.2,
+      "y2026": -9.0,
+      "direction": "跌",
+      "trend": "扩大",
+      "pb_pct": 26.0,
+      "pb_level": "低",
+      "tier": "强龙头",
+      "cr3": 57.2,
+      "lead": 3.12,
+      "capex_yoy24": 5.0,
+      "capex_yoy25": -2.5,
+      "capex_grade": "橙",
+      "capex_desc": "开支转向/走平",
+      "roe_avg": 16.3,
+      "roe_last": 13.9,
+      "roe_grade": "绿",
+      "div_yield": 3.97,
+      "div_pct": 97.45,
+      "div_grade": "绿",
+      "policy": "中",
+      "policy_type": "消费刺激与以旧换新",
+      "policy_view": "中性",
+      "policy_direction": "未点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          true,
+          "1,179亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "趋势高位 91%"
+        ],
+        "dir": [
+          true,
+          "仍在下跌"
+        ],
+        "trend": [
+          false,
+          "降幅扩大"
+        ],
+        "pb": [
+          true,
+          "PB26%"
+        ],
+        "tier": [
+          true,
+          "强龙头"
+        ],
+        "capex": [
+          true,
+          "开支转向/走平"
+        ],
+        "roe": [
+          true,
+          "年均ROE 16.3%"
+        ],
+        "div": [
+          true,
+          "3.97%"
+        ],
+        "policy": [
+          false,
+          "中性·未点名/扶持"
+        ]
+      },
+      "verdict": "再等"
+    },
+    {
+      "industry": "建筑装饰",
+      "size_yi": 960,
+      "biz": "做制造",
+      "cycle_class": "顺金融周期",
+      "n_cycle": 1,
+      "vol_sd": 25.0,
+      "vol_level": "中波动",
+      "pos_pct": 57.0,
+      "pos_kind": "底部",
+      "pos_level": "中下",
+      "y2025": -10.4,
+      "y2026": -7.8,
+      "direction": "跌",
+      "trend": "持平",
+      "pb_pct": 0.0,
+      "pb_level": "低",
+      "tier": "寡头分散",
+      "cr3": 25.1,
+      "lead": 2.03,
+      "capex_yoy24": -7.3,
+      "capex_yoy25": 3.2,
+      "capex_grade": "橙",
+      "capex_desc": "开支转向/走平",
+      "roe_avg": 8.4,
+      "roe_last": 5.0,
+      "roe_grade": "绿",
+      "div_yield": 3.57,
+      "div_pct": 99.78,
+      "div_grade": "绿",
+      "policy": "中",
+      "policy_type": "投资与债务政策",
+      "policy_view": "顺风",
+      "policy_direction": "点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          true,
+          "960亿（门槛200亿）"
+        ],
+        "pos": [
+          true,
+          "底部 57%"
+        ],
+        "dir": [
+          true,
+          "仍在下跌"
+        ],
+        "trend": [
+          true,
+          "降幅持平"
+        ],
+        "pb": [
+          true,
+          "PB0%"
+        ],
+        "tier": [
+          true,
+          "寡头分散"
+        ],
+        "capex": [
+          true,
+          "开支转向/走平"
+        ],
+        "roe": [
+          true,
+          "年均ROE 8.4%"
+        ],
+        "div": [
+          true,
+          "3.57%"
+        ],
+        "policy": [
+          true,
+          "顺风·点名/扶持"
+        ]
+      },
+      "verdict": "可买"
+    },
+    {
+      "industry": "煤炭",
+      "size_yi": 866,
+      "biz": "卖资源",
+      "cycle_class": "顺PPI",
+      "n_cycle": 1,
+      "vol_sd": 50.0,
+      "vol_level": "高波动",
+      "pos_pct": 53.0,
+      "pos_kind": "底部",
+      "pos_level": "中下",
+      "y2025": -39.0,
+      "y2026": 41.7,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 61.0,
+      "pb_level": "中",
+      "tier": "强龙头",
+      "cr3": 70.3,
+      "lead": 3.89,
+      "capex_yoy24": 28.6,
+      "capex_yoy25": -9.6,
+      "capex_grade": "橙",
+      "capex_desc": "开支转向/走平",
+      "roe_avg": 13.3,
+      "roe_last": 8.4,
+      "roe_grade": "绿",
+      "div_yield": 5.01,
+      "div_pct": 72.68,
+      "div_grade": "绿",
+      "policy": "中",
+      "policy_type": "产能与价格管制",
+      "policy_view": "逆风",
+      "policy_direction": "未点名",
+      "policy_nature": "管制",
+      "checks": {
+        "size": [
+          true,
+          "866亿（门槛200亿）"
+        ],
+        "pos": [
+          true,
+          "底部 53%"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          false,
+          "PB61%>35%"
+        ],
+        "tier": [
+          true,
+          "强龙头"
+        ],
+        "capex": [
+          true,
+          "开支转向/走平"
+        ],
+        "roe": [
+          true,
+          "年均ROE 13.3%"
+        ],
+        "div": [
+          true,
+          "5.01%"
+        ],
+        "policy": [
+          false,
+          "逆风·未点名/管制"
+        ]
+      },
+      "verdict": "不买"
+    },
+    {
+      "industry": "机械设备",
+      "size_yi": 813,
+      "biz": "做制造",
+      "cycle_class": "顺PPI",
+      "n_cycle": 1,
+      "vol_sd": 17.0,
+      "vol_level": "低波动",
+      "pos_pct": 100.0,
+      "pos_kind": "趋势高位",
+      "pos_level": "高位",
+      "y2025": 3.9,
+      "y2026": 3.8,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 62.0,
+      "pb_level": "中",
+      "tier": "真分散",
+      "cr3": 11.7,
+      "lead": 1.55,
+      "capex_yoy24": -4.0,
+      "capex_yoy25": 1.7,
+      "capex_grade": "橙",
+      "capex_desc": "开支转向/走平",
+      "roe_avg": 6.5,
+      "roe_last": 6.6,
+      "roe_grade": "橙",
+      "div_yield": 1.58,
+      "div_pct": 78.87,
+      "div_grade": "橙",
+      "policy": "中",
+      "policy_type": "设备更新与国产替代",
+      "policy_view": "顺风",
+      "policy_direction": "点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          true,
+          "813亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "趋势高位 100%"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          false,
+          "PB62%>35%"
+        ],
+        "tier": [
+          false,
+          "真分散"
+        ],
+        "capex": [
+          true,
+          "开支转向/走平"
+        ],
+        "roe": [
+          true,
+          "年均ROE 6.5%"
+        ],
+        "div": [
+          true,
+          "1.58%"
+        ],
+        "policy": [
+          true,
+          "顺风·点名/扶持"
+        ]
+      },
+      "verdict": "持有"
+    },
+    {
+      "industry": "计算机",
+      "size_yi": 553,
+      "biz": "做制造",
+      "cycle_class": "",
+      "n_cycle": 0,
+      "vol_sd": 19.0,
+      "vol_level": "低波动",
+      "pos_pct": 98.0,
+      "pos_kind": "趋势高位",
+      "pos_level": "高位",
+      "y2025": 5.2,
+      "y2026": 2.2,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 14.0,
+      "pb_level": "低",
+      "tier": "寡头分散",
+      "cr3": 15.1,
+      "lead": 2.08,
+      "capex_yoy24": -0.4,
+      "capex_yoy25": 2.5,
+      "capex_grade": "橙",
+      "capex_desc": "开支转向/走平",
+      "roe_avg": 3.3,
+      "roe_last": 2.6,
+      "roe_grade": "红",
+      "div_yield": 1.22,
+      "div_pct": 96.88,
+      "div_grade": "红",
+      "policy": "弱",
+      "policy_type": "信创与数据合规",
+      "policy_view": "顺风",
+      "policy_direction": "点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          true,
+          "553亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "趋势高位 98%"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          true,
+          "PB14%"
+        ],
+        "tier": [
+          true,
+          "寡头分散"
+        ],
+        "capex": [
+          true,
+          "开支转向/走平"
+        ],
+        "roe": [
+          false,
+          "年均ROE 3.3%<5%"
+        ],
+        "div": [
+          false,
+          "1.22%"
+        ],
+        "policy": [
+          true,
+          "顺风·点名/扶持"
+        ]
+      },
+      "verdict": "不买"
+    },
+    {
+      "industry": "农林牧渔",
+      "size_yi": 429,
+      "biz": "卖品牌产品",
+      "cycle_class": "顺CPI",
+      "n_cycle": 1,
+      "vol_sd": 108.0,
+      "vol_level": "高波动",
+      "pos_pct": 43.0,
+      "pos_kind": "底部",
+      "pos_level": "中下",
+      "y2025": 41.7,
+      "y2026": -22.7,
+      "direction": "跌",
+      "trend": "扩大",
+      "pb_pct": 7.0,
+      "pb_level": "低",
+      "tier": "中集中平分",
+      "cr3": 40.7,
+      "lead": 1.85,
+      "capex_yoy24": -22.0,
+      "capex_yoy25": -7.8,
+      "capex_grade": "绿",
+      "capex_desc": "连续两年收缩",
+      "roe_avg": 5.8,
+      "roe_last": 5.5,
+      "roe_grade": "橙",
+      "div_yield": 2.31,
+      "div_pct": 92.97,
+      "div_grade": "橙",
+      "policy": "中",
+      "policy_type": "价格调控与收储",
+      "policy_view": "顺风",
+      "policy_direction": "点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          true,
+          "429亿（门槛200亿）"
+        ],
+        "pos": [
+          true,
+          "底部 43%"
+        ],
+        "dir": [
+          true,
+          "仍在下跌"
+        ],
+        "trend": [
+          false,
+          "降幅扩大"
+        ],
+        "pb": [
+          true,
+          "PB7%"
+        ],
+        "tier": [
+          true,
+          "中集中平分"
+        ],
+        "capex": [
+          true,
+          "连续两年收缩"
+        ],
+        "roe": [
+          true,
+          "年均ROE 5.8%"
+        ],
+        "div": [
+          true,
+          "2.31%"
+        ],
+        "policy": [
+          true,
+          "顺风·点名/扶持"
+        ]
+      },
+      "verdict": "再等"
+    },
+    {
+      "industry": "传媒",
+      "size_yi": 347,
+      "biz": "做制造",
+      "cycle_class": "顺CPI/顺金融周期",
+      "n_cycle": 2,
+      "vol_sd": 21.0,
+      "vol_level": "低波动",
+      "pos_pct": 54.0,
+      "pos_kind": "底部",
+      "pos_level": "中下",
+      "y2025": 17.7,
+      "y2026": -21.6,
+      "direction": "跌",
+      "trend": "扩大",
+      "pb_pct": 10.0,
+      "pb_level": "低",
+      "tier": "真分散",
+      "cr3": 15.2,
+      "lead": 1.01,
+      "capex_yoy24": -15.1,
+      "capex_yoy25": -16.0,
+      "capex_grade": "绿",
+      "capex_desc": "连续两年收缩",
+      "roe_avg": 2.0,
+      "roe_last": 4.3,
+      "roe_grade": "红",
+      "div_yield": 2.59,
+      "div_pct": 92.12,
+      "div_grade": "橙",
+      "policy": "弱",
+      "policy_type": "内容与版号管制",
+      "policy_view": "逆风",
+      "policy_direction": "未点名",
+      "policy_nature": "管制",
+      "checks": {
+        "size": [
+          true,
+          "347亿（门槛200亿）"
+        ],
+        "pos": [
+          true,
+          "底部 54%"
+        ],
+        "dir": [
+          true,
+          "仍在下跌"
+        ],
+        "trend": [
+          false,
+          "降幅扩大"
+        ],
+        "pb": [
+          true,
+          "PB10%"
+        ],
+        "tier": [
+          false,
+          "真分散"
+        ],
+        "capex": [
+          true,
+          "连续两年收缩"
+        ],
+        "roe": [
+          false,
+          "年均ROE 2.0%<5%"
+        ],
+        "div": [
+          true,
+          "2.59%"
+        ],
+        "policy": [
+          false,
+          "逆风·未点名/管制"
+        ]
+      },
+      "verdict": "不买"
+    },
+    {
+      "industry": "国防军工",
+      "size_yi": 291,
+      "biz": "做制造",
+      "cycle_class": "",
+      "n_cycle": 0,
+      "vol_sd": 26.0,
+      "vol_level": "中波动",
+      "pos_pct": 100.0,
+      "pos_kind": "趋势高位",
+      "pos_level": "高位",
+      "y2025": 9.6,
+      "y2026": 67.0,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 32.0,
+      "pb_level": "低",
+      "tier": "真分散",
+      "cr3": 23.9,
+      "lead": 1.4,
+      "capex_yoy24": -10.7,
+      "capex_yoy25": -1.6,
+      "capex_grade": "绿",
+      "capex_desc": "连续两年收缩",
+      "roe_avg": 3.7,
+      "roe_last": 3.8,
+      "roe_grade": "红",
+      "div_yield": 0.73,
+      "div_pct": 99.42,
+      "div_grade": "红",
+      "policy": "强",
+      "policy_type": "订单与定价机制",
+      "policy_view": "顺风",
+      "policy_direction": "点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          true,
+          "291亿（门槛200亿）"
+        ],
+        "pos": [
+          false,
+          "趋势高位 100%"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          true,
+          "PB32%"
+        ],
+        "tier": [
+          false,
+          "真分散"
+        ],
+        "capex": [
+          true,
+          "连续两年收缩"
+        ],
+        "roe": [
+          false,
+          "年均ROE 3.7%<5%"
+        ],
+        "div": [
+          false,
+          "0.73%"
+        ],
+        "policy": [
+          true,
+          "顺风·点名/扶持"
+        ]
+      },
+      "verdict": "不买"
+    },
+    {
+      "industry": "轻工制造",
+      "size_yi": 252,
+      "biz": "卖品牌产品",
+      "cycle_class": "顺CPI",
+      "n_cycle": 1,
+      "vol_sd": 19.0,
+      "vol_level": "低波动",
+      "pos_pct": 57.0,
+      "pos_kind": "底部",
+      "pos_level": "中下",
+      "y2025": -16.8,
+      "y2026": -12.4,
+      "direction": "跌",
+      "trend": "收窄",
+      "pb_pct": 20.0,
+      "pb_level": "低",
+      "tier": "真分散",
+      "cr3": 17.6,
+      "lead": 1.99,
+      "capex_yoy24": -2.7,
+      "capex_yoy25": 9.9,
+      "capex_grade": "橙",
+      "capex_desc": "开支转向/走平",
+      "roe_avg": 6.5,
+      "roe_last": 3.8,
+      "roe_grade": "橙",
+      "div_yield": 3.04,
+      "div_pct": 99.76,
+      "div_grade": "绿",
+      "policy": "中",
+      "policy_type": "地产与消费政策",
+      "policy_view": "中性",
+      "policy_direction": "未点名",
+      "policy_nature": "中性",
+      "checks": {
+        "size": [
+          true,
+          "252亿（门槛200亿）"
+        ],
+        "pos": [
+          true,
+          "底部 57%"
+        ],
+        "dir": [
+          true,
+          "仍在下跌"
+        ],
+        "trend": [
+          true,
+          "降幅收窄"
+        ],
+        "pb": [
+          true,
+          "PB20%"
+        ],
+        "tier": [
+          false,
+          "真分散"
+        ],
+        "capex": [
+          true,
+          "开支转向/走平"
+        ],
+        "roe": [
+          true,
+          "年均ROE 6.5%"
+        ],
+        "div": [
+          true,
+          "3.04%"
+        ],
+        "policy": [
+          false,
+          "中性·未点名/中性"
+        ]
+      },
+      "verdict": "不买"
+    },
+    {
+      "industry": "房地产",
+      "size_yi": 241,
+      "biz": "服务金融",
+      "cycle_class": "顺PPI/顺金融周期",
+      "n_cycle": 2,
+      "vol_sd": 20.0,
+      "vol_level": "低波动",
+      "pos_pct": 0.0,
+      "pos_kind": "底部",
+      "pos_level": "底部",
+      "y2025": -28.3,
+      "y2026": -21.4,
+      "direction": "跌",
+      "trend": "收窄",
+      "pb_pct": 2.0,
+      "pb_level": "低",
+      "tier": "真分散",
+      "cr3": 21.7,
+      "lead": 1.08,
+      "capex_yoy24": -57.0,
+      "capex_yoy25": -33.9,
+      "capex_grade": "绿",
+      "capex_desc": "连续两年收缩",
+      "roe_avg": -0.6,
+      "roe_last": -15.5,
+      "roe_grade": "红",
+      "div_yield": 2.24,
+      "div_pct": 65.11,
+      "div_grade": "橙",
+      "policy": "强",
+      "policy_type": "需求与融资管制",
+      "policy_view": "逆风",
+      "policy_direction": "未点名",
+      "policy_nature": "管制",
+      "checks": {
+        "size": [
+          true,
+          "241亿（门槛200亿）"
+        ],
+        "pos": [
+          true,
+          "底部 0%"
+        ],
+        "dir": [
+          true,
+          "仍在下跌"
+        ],
+        "trend": [
+          true,
+          "降幅收窄"
+        ],
+        "pb": [
+          true,
+          "PB2%"
+        ],
+        "tier": [
+          false,
+          "真分散"
+        ],
+        "capex": [
+          true,
+          "连续两年收缩"
+        ],
+        "roe": [
+          false,
+          "年均ROE -0.6%<5%"
+        ],
+        "div": [
+          true,
+          "2.24%"
+        ],
+        "policy": [
+          false,
+          "逆风·未点名/管制"
+        ]
+      },
+      "verdict": "不买"
+    },
+    {
+      "industry": "钢铁",
+      "size_yi": 240,
+      "biz": "做制造",
+      "cycle_class": "顺PPI",
+      "n_cycle": 1,
+      "vol_sd": 97.0,
+      "vol_level": "高波动",
+      "pos_pct": 53.0,
+      "pos_kind": "底部",
+      "pos_level": "中下",
+      "y2025": -40.8,
+      "y2026": -13.6,
+      "direction": "跌",
+      "trend": "收窄",
+      "pb_pct": 15.0,
+      "pb_level": "低",
+      "tier": "中集中平分",
+      "cr3": 38.0,
+      "lead": 1.56,
+      "capex_yoy24": -14.0,
+      "capex_yoy25": -3.3,
+      "capex_grade": "绿",
+      "capex_desc": "连续两年收缩",
+      "roe_avg": 4.8,
+      "roe_last": 1.8,
+      "roe_grade": "红",
+      "div_yield": 2.72,
+      "div_pct": 45.32,
+      "div_grade": "橙",
+      "policy": "中",
+      "policy_type": "产能管制",
+      "policy_view": "逆风",
+      "policy_direction": "未点名",
+      "policy_nature": "管制",
+      "checks": {
+        "size": [
+          true,
+          "240亿（门槛200亿）"
+        ],
+        "pos": [
+          true,
+          "底部 53%"
+        ],
+        "dir": [
+          true,
+          "仍在下跌"
+        ],
+        "trend": [
+          true,
+          "降幅收窄"
+        ],
+        "pb": [
+          true,
+          "PB15%"
+        ],
+        "tier": [
+          true,
+          "中集中平分"
+        ],
+        "capex": [
+          true,
+          "连续两年收缩"
+        ],
+        "roe": [
+          false,
+          "年均ROE 4.8%<5%"
+        ],
+        "div": [
+          true,
+          "2.72%"
+        ],
+        "policy": [
+          false,
+          "逆风·未点名/管制"
+        ]
+      },
+      "verdict": "不买"
+    },
+    {
+      "industry": "建筑材料",
+      "size_yi": 207,
+      "biz": "做制造",
+      "cycle_class": "顺PPI",
+      "n_cycle": 1,
+      "vol_sd": 38.0,
+      "vol_level": "中波动",
+      "pos_pct": 30.0,
+      "pos_kind": "底部",
+      "pos_level": "中下",
+      "y2025": -24.5,
+      "y2026": 22.4,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 29.0,
+      "pb_level": "低",
+      "tier": "中集中平分",
+      "cr3": 32.6,
+      "lead": 1.31,
+      "capex_yoy24": -23.3,
+      "capex_yoy25": -23.4,
+      "capex_grade": "绿",
+      "capex_desc": "连续两年收缩",
+      "roe_avg": 10.3,
+      "roe_last": 1.6,
+      "roe_grade": "绿",
+      "div_yield": 3.41,
+      "div_pct": 82.86,
+      "div_grade": "绿",
+      "policy": "中",
+      "policy_type": "产能与需求管制",
+      "policy_view": "逆风",
+      "policy_direction": "未点名",
+      "policy_nature": "管制",
+      "checks": {
+        "size": [
+          true,
+          "207亿（门槛200亿）"
+        ],
+        "pos": [
+          true,
+          "底部 30%"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          true,
+          "PB29%"
+        ],
+        "tier": [
+          true,
+          "中集中平分"
+        ],
+        "capex": [
+          true,
+          "连续两年收缩"
+        ],
+        "roe": [
+          true,
+          "年均ROE 10.3%"
+        ],
+        "div": [
+          true,
+          "3.41%"
+        ],
+        "policy": [
+          false,
+          "逆风·未点名/管制"
+        ]
+      },
+      "verdict": "不买"
+    },
+    {
+      "industry": "纺织服饰",
+      "size_yi": 168,
+      "biz": "卖品牌产品",
+      "cycle_class": "顺CPI",
+      "n_cycle": 1,
+      "vol_sd": 36.0,
+      "vol_level": "中波动",
+      "pos_pct": 54.0,
+      "pos_kind": "底部",
+      "pos_level": "中下",
+      "y2025": 0.4,
+      "y2026": -10.0,
+      "direction": "跌",
+      "trend": "扩大",
+      "pb_pct": 11.0,
+      "pb_level": "低",
+      "tier": "真分散",
+      "cr3": 21.1,
+      "lead": 1.04,
+      "capex_yoy24": -16.9,
+      "capex_yoy25": -13.0,
+      "capex_grade": "绿",
+      "capex_desc": "连续两年收缩",
+      "roe_avg": 5.7,
+      "roe_last": 6.4,
+      "roe_grade": "橙",
+      "div_yield": 4.1,
+      "div_pct": 98.91,
+      "div_grade": "绿",
+      "policy": "中",
+      "policy_type": "出口与贸易政策",
+      "policy_view": "中性",
+      "policy_direction": "未点名",
+      "policy_nature": "中性",
+      "checks": {
+        "size": [
+          false,
+          "仅168亿<200亿"
+        ],
+        "pos": [
+          true,
+          "底部 54%"
+        ],
+        "dir": [
+          true,
+          "仍在下跌"
+        ],
+        "trend": [
+          false,
+          "降幅扩大"
+        ],
+        "pb": [
+          true,
+          "PB11%"
+        ],
+        "tier": [
+          false,
+          "真分散"
+        ],
+        "capex": [
+          true,
+          "连续两年收缩"
+        ],
+        "roe": [
+          true,
+          "年均ROE 5.7%"
+        ],
+        "div": [
+          true,
+          "4.10%"
+        ],
+        "policy": [
+          false,
+          "中性·未点名/中性"
+        ]
+      },
+      "verdict": "略过"
+    },
+    {
+      "industry": "商贸零售",
+      "size_yi": 142,
+      "biz": "卖品牌产品",
+      "cycle_class": "顺CPI",
+      "n_cycle": 1,
+      "vol_sd": 32.0,
+      "vol_level": "中波动",
+      "pos_pct": 38.0,
+      "pos_kind": "底部",
+      "pos_level": "中下",
+      "y2025": -14.1,
+      "y2026": 19.9,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 13.0,
+      "pb_level": "低",
+      "tier": "真分散",
+      "cr3": 26.8,
+      "lead": 1.52,
+      "capex_yoy24": -15.1,
+      "capex_yoy25": 9.7,
+      "capex_grade": "橙",
+      "capex_desc": "开支转向/走平",
+      "roe_avg": 2.1,
+      "roe_last": -2.9,
+      "roe_grade": "红",
+      "div_yield": 2.26,
+      "div_pct": 98.03,
+      "div_grade": "橙",
+      "policy": "中",
+      "policy_type": "消费促进与电商监管",
+      "policy_view": "中性",
+      "policy_direction": "未点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          false,
+          "仅142亿<200亿"
+        ],
+        "pos": [
+          true,
+          "底部 38%"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          true,
+          "PB13%"
+        ],
+        "tier": [
+          false,
+          "真分散"
+        ],
+        "capex": [
+          true,
+          "开支转向/走平"
+        ],
+        "roe": [
+          false,
+          "年均ROE 2.1%<5%"
+        ],
+        "div": [
+          true,
+          "2.26%"
+        ],
+        "policy": [
+          false,
+          "中性·未点名/扶持"
+        ]
+      },
+      "verdict": "略过"
+    },
+    {
+      "industry": "社会服务",
+      "size_yi": 135,
+      "biz": "卖品牌产品",
+      "cycle_class": "顺CPI/与周期基本无关",
+      "n_cycle": 2,
+      "vol_sd": 27.0,
+      "vol_level": "中波动",
+      "pos_pct": 65.0,
+      "pos_kind": "趋势高位",
+      "pos_level": "中高",
+      "y2025": -9.6,
+      "y2026": -7.9,
+      "direction": "跌",
+      "trend": "持平",
+      "pb_pct": 7.0,
+      "pb_level": "低",
+      "tier": "真分散",
+      "cr3": 15.0,
+      "lead": 1.25,
+      "capex_yoy24": -12.7,
+      "capex_yoy25": 4.0,
+      "capex_grade": "橙",
+      "capex_desc": "开支转向/走平",
+      "roe_avg": 2.7,
+      "roe_last": 4.3,
+      "roe_grade": "红",
+      "div_yield": 1.94,
+      "div_pct": 97.58,
+      "div_grade": "橙",
+      "policy": "强",
+      "policy_type": "准入与合规",
+      "policy_view": "逆风",
+      "policy_direction": "混合",
+      "policy_nature": "管制",
+      "checks": {
+        "size": [
+          false,
+          "仅135亿<200亿"
+        ],
+        "pos": [
+          false,
+          "趋势高位 65%"
+        ],
+        "dir": [
+          true,
+          "仍在下跌"
+        ],
+        "trend": [
+          true,
+          "降幅持平"
+        ],
+        "pb": [
+          true,
+          "PB7%"
+        ],
+        "tier": [
+          false,
+          "真分散"
+        ],
+        "capex": [
+          true,
+          "开支转向/走平"
+        ],
+        "roe": [
+          false,
+          "年均ROE 2.7%<5%"
+        ],
+        "div": [
+          true,
+          "1.94%"
+        ],
+        "policy": [
+          false,
+          "逆风·混合/管制"
+        ]
+      },
+      "verdict": "略过"
+    },
+    {
+      "industry": "环保",
+      "size_yi": 33,
+      "biz": "服务金融",
+      "cycle_class": "",
+      "n_cycle": 0,
+      "vol_sd": 34.0,
+      "vol_level": "中波动",
+      "pos_pct": 15.0,
+      "pos_kind": "底部",
+      "pos_level": "底部",
+      "y2025": 5.8,
+      "y2026": 2.6,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 0.0,
+      "pb_level": "低",
+      "tier": "真分散",
+      "cr3": 10.9,
+      "lead": 1.03,
+      "capex_yoy24": -0.6,
+      "capex_yoy25": -8.8,
+      "capex_grade": "绿",
+      "capex_desc": "连续两年收缩",
+      "roe_avg": 5.5,
+      "roe_last": 4.2,
+      "roe_grade": "橙",
+      "div_yield": 2.36,
+      "div_pct": 96.0,
+      "div_grade": "橙",
+      "policy": "中",
+      "policy_type": "财政付费与考核",
+      "policy_view": "顺风",
+      "policy_direction": "点名",
+      "policy_nature": "扶持",
+      "checks": {
+        "size": [
+          false,
+          "仅33亿<200亿"
+        ],
+        "pos": [
+          true,
+          "底部 15%"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          true,
+          "PB0%"
+        ],
+        "tier": [
+          false,
+          "真分散"
+        ],
+        "capex": [
+          true,
+          "连续两年收缩"
+        ],
+        "roe": [
+          true,
+          "年均ROE 5.5%"
+        ],
+        "div": [
+          true,
+          "2.36%"
+        ],
+        "policy": [
+          true,
+          "顺风·点名/扶持"
+        ]
+      },
+      "verdict": "略过"
+    },
+    {
+      "industry": "综合",
+      "size_yi": 19,
+      "biz": "服务金融",
+      "cycle_class": "",
+      "n_cycle": 0,
+      "vol_sd": 38.0,
+      "vol_level": "中波动",
+      "pos_pct": 59.0,
+      "pos_kind": "底部",
+      "pos_level": "中下",
+      "y2025": -1.8,
+      "y2026": 67.3,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 69.0,
+      "pb_level": "中",
+      "tier": "强龙头",
+      "cr3": 59.7,
+      "lead": 5.21,
+      "capex_yoy24": -8.4,
+      "capex_yoy25": 2.8,
+      "capex_grade": "橙",
+      "capex_desc": "开支转向/走平",
+      "roe_avg": -1.3,
+      "roe_last": -4.5,
+      "roe_grade": "红",
+      "div_yield": 1.16,
+      "div_pct": 84.44,
+      "div_grade": "红",
+      "policy": "弱",
+      "policy_type": "无统一政策",
+      "policy_view": "中性",
+      "policy_direction": "未点名",
+      "policy_nature": "无",
+      "checks": {
+        "size": [
+          false,
+          "仅19亿<200亿"
+        ],
+        "pos": [
+          true,
+          "底部 59%"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          false,
+          "PB69%>35%"
+        ],
+        "tier": [
+          true,
+          "强龙头"
+        ],
+        "capex": [
+          true,
+          "开支转向/走平"
+        ],
+        "roe": [
+          false,
+          "年均ROE -1.3%<5%"
+        ],
+        "div": [
+          false,
+          "1.16%"
+        ],
+        "policy": [
+          false,
+          "中性·未点名/无"
+        ]
+      },
+      "verdict": "略过"
+    },
+    {
+      "industry": "美容护理",
+      "size_yi": 12,
+      "biz": "卖品牌产品",
+      "cycle_class": "顺CPI",
+      "n_cycle": 1,
+      "vol_sd": 71.0,
+      "vol_level": "高波动",
+      "pos_pct": 49.0,
+      "pos_kind": "底部",
+      "pos_level": "中下",
+      "y2025": -62.7,
+      "y2026": 48.2,
+      "direction": "涨",
+      "trend": "—",
+      "pb_pct": 9.0,
+      "pb_level": "低",
+      "tier": "真分散",
+      "cr3": 26.7,
+      "lead": 1.29,
+      "capex_yoy24": 18.8,
+      "capex_yoy25": -21.3,
+      "capex_grade": "橙",
+      "capex_desc": "开支转向/走平",
+      "roe_avg": 9.1,
+      "roe_last": 7.6,
+      "roe_grade": "绿",
+      "div_yield": 2.72,
+      "div_pct": 95.3,
+      "div_grade": "橙",
+      "policy": "中",
+      "policy_type": "合规与监管",
+      "policy_view": "逆风",
+      "policy_direction": "未点名",
+      "policy_nature": "管制",
+      "checks": {
+        "size": [
+          false,
+          "仅12亿<200亿"
+        ],
+        "pos": [
+          true,
+          "底部 49%"
+        ],
+        "dir": [
+          false,
+          "已转正"
+        ],
+        "trend": [
+          true,
+          "—"
+        ],
+        "pb": [
+          true,
+          "PB9%"
+        ],
+        "tier": [
+          false,
+          "真分散"
+        ],
+        "capex": [
+          true,
+          "开支转向/走平"
+        ],
+        "roe": [
+          true,
+          "年均ROE 9.1%"
+        ],
+        "div": [
+          true,
+          "2.72%"
+        ],
+        "policy": [
+          false,
+          "逆风·未点名/管制"
+        ]
+      },
+      "verdict": "略过"
+    }
+  ]
+}

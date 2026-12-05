@@ -1,0 +1,139 @@
+{
+  "source": "Wind get_index_fundamentals",
+  "report_date": "2026-12-02",
+  "count": 100,
+  "top10": 56.15,
+  "max_weight": 10.3513,
+  "sectors": [
+    {
+      "sector": "汽车",
+      "weight_pct": 15.77,
+      "count": 9
+    },
+    {
+      "sector": "通信",
+      "weight_pct": 14.27,
+      "count": 2
+    },
+    {
+      "sector": "石油石化",
+      "weight_pct": 10.62,
+      "count": 2
+    },
+    {
+      "sector": "家用电器",
+      "weight_pct": 7.67,
+      "count": 3
+    },
+    {
+      "sector": "交通运输",
+      "weight_pct": 7.62,
+      "count": 9
+    },
+    {
+      "sector": "有色金属",
+      "weight_pct": 5.99,
+      "count": 3
+    },
+    {
+      "sector": "电力设备",
+      "weight_pct": 5.35,
+      "count": 5
+    },
+    {
+      "sector": "电子",
+      "weight_pct": 4.3,
+      "count": 2
+    },
+    {
+      "sector": "煤炭",
+      "weight_pct": 4.3,
+      "count": 3
+    },
+    {
+      "sector": "建筑装饰",
+      "weight_pct": 4.27,
+      "count": 6
+    },
+    {
+      "sector": "医药生物",
+      "weight_pct": 3.88,
+      "count": 13
+    },
+    {
+      "sector": "钢铁",
+      "weight_pct": 3.64,
+      "count": 4
+    },
+    {
+      "sector": "机械设备",
+      "weight_pct": 2.79,
+      "count": 8
+    },
+    {
+      "sector": "国防军工",
+      "weight_pct": 2.08,
+      "count": 1
+    },
+    {
+      "sector": "基础化工",
+      "weight_pct": 1.67,
+      "count": 4
+    },
+    {
+      "sector": "纺织服饰",
+      "weight_pct": 1.22,
+      "count": 4
+    },
+    {
+      "sector": "公用事业",
+      "weight_pct": 0.83,
+      "count": 3
+    },
+    {
+      "sector": "传媒",
+      "weight_pct": 0.78,
+      "count": 3
+    },
+    {
+      "sector": "环保",
+      "weight_pct": 0.76,
+      "count": 3
+    },
+    {
+      "sector": "商贸零售",
+      "weight_pct": 0.62,
+      "count": 3
+    },
+    {
+      "sector": "社会服务",
+      "weight_pct": 0.48,
+      "count": 1
+    },
+    {
+      "sector": "建筑材料",
+      "weight_pct": 0.27,
+      "count": 2
+    },
+    {
+      "sector": "轻工制造",
+      "weight_pct": 0.27,
+      "count": 3
+    },
+    {
+      "sector": "农林牧渔",
+      "weight_pct": 0.23,
+      "count": 2
+    },
+    {
+      "sector": "房地产",
+      "weight_pct": 0.17,
+      "count": 1
+    },
+    {
+      "sector": "食品饮料",
+      "weight_pct": 0.13,
+      "count": 1
+    }
+  ]
+}

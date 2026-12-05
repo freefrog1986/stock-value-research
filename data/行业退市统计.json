@@ -1,0 +1,1976 @@
+{
+  "source": "Wind Alice search_stocks（已退市摘牌，申万一级行业 + 摘牌日期）；当前家数为 Wind 最新申万各行业上市公司数量",
+  "period": "2015-2026",
+  "total": 99,
+  "by_industry": {
+    "房地产": [
+      {
+        "code": "000024.SZ",
+        "date": "2015-12-30",
+        "industry": "房地产",
+        "year": 2015
+      },
+      {
+        "code": "000502.SZ",
+        "date": "2022-06-27",
+        "industry": "房地产",
+        "year": 2022
+      },
+      {
+        "code": "000540.SZ",
+        "date": "2023-06-30",
+        "industry": "房地产",
+        "year": 2023
+      },
+      {
+        "code": "000671.SZ",
+        "date": "2023-08-16",
+        "industry": "房地产",
+        "year": 2023
+      },
+      {
+        "code": "000961.SZ",
+        "date": "2024-07-11",
+        "industry": "房地产",
+        "year": 2024
+      },
+      {
+        "code": "600077.SH",
+        "date": "2023-07-25",
+        "industry": "房地产",
+        "year": 2023
+      },
+      {
+        "code": "600466.SH",
+        "date": "2023-06-06",
+        "industry": "房地产",
+        "year": 2023
+      },
+      {
+        "code": "600647.SH",
+        "date": "2024-07-03",
+        "industry": "房地产",
+        "year": 2024
+      }
+    ],
+    "社会服务": [
+      {
+        "code": "000033.SZ",
+        "date": "2017-07-07",
+        "industry": "社会服务",
+        "year": 2017
+      },
+      {
+        "code": "000613.SZ",
+        "date": "2022-06-29",
+        "industry": "社会服务",
+        "year": 2022
+      },
+      {
+        "code": "600555.SH",
+        "date": "2022-07-13",
+        "industry": "社会服务",
+        "year": 2022
+      },
+      {
+        "code": "002751.SZ",
+        "date": "2023-07-13",
+        "industry": "社会服务",
+        "year": 2023
+      },
+      {
+        "code": "300089.SZ",
+        "date": "2023-07-13",
+        "industry": "社会服务",
+        "year": 2023
+      },
+      {
+        "code": "002621.SZ",
+        "date": "2024-08-05",
+        "industry": "社会服务",
+        "year": 2024
+      }
+    ],
+    "非银金融": [
+      {
+        "code": "000562.SZ",
+        "date": "2015-01-26",
+        "industry": "非银金融",
+        "year": 2015
+      },
+      {
+        "code": "300023.SZ",
+        "date": "2022-06-29",
+        "industry": "非银金融",
+        "year": 2022
+      },
+      {
+        "code": "600093.SH",
+        "date": "2022-06-23",
+        "industry": "非银金融",
+        "year": 2022
+      },
+      {
+        "code": "600695.SH",
+        "date": "2022-06-14",
+        "industry": "非银金融",
+        "year": 2022
+      },
+      {
+        "code": "000616.SZ",
+        "date": "2023-08-23",
+        "industry": "非银金融",
+        "year": 2023
+      },
+      {
+        "code": "300309.SZ",
+        "date": "2023-05-30",
+        "industry": "非银金融",
+        "year": 2023
+      },
+      {
+        "code": "600139.SH",
+        "date": "2023-03-27",
+        "industry": "非银金融",
+        "year": 2023
+      },
+      {
+        "code": "601059.SH",
+        "date": "2026-10-19",
+        "industry": "非银金融",
+        "year": 2026
+      },
+      {
+        "code": "000627.SZ",
+        "date": "2025-09-30",
+        "industry": "非银金融",
+        "year": 2025
+      }
+    ],
+    "通信": [
+      {
+        "code": "000748.SZ",
+        "date": "2017-01-18",
+        "industry": "通信",
+        "year": 2017
+      },
+      {
+        "code": "600680.SH",
+        "date": "2019-05-23",
+        "industry": "通信",
+        "year": 2019
+      },
+      {
+        "code": "002359.SZ",
+        "date": "2021-07-23",
+        "industry": "通信",
+        "year": 2021
+      },
+      {
+        "code": "000836.SZ",
+        "date": "2024-08-12",
+        "industry": "通信",
+        "year": 2024
+      },
+      {
+        "code": "600804.SH",
+        "date": "2025-07-03",
+        "industry": "通信",
+        "year": 2025
+      }
+    ],
+    "综合": [
+      {
+        "code": "002018.SZ",
+        "date": "2019-11-01",
+        "industry": "综合",
+        "year": 2019
+      },
+      {
+        "code": "600175.SH",
+        "date": "2020-08-14",
+        "industry": "综合",
+        "year": 2020
+      },
+      {
+        "code": "300208.SZ",
+        "date": "2025-07-21",
+        "industry": "综合",
+        "year": 2025
+      },
+      {
+        "code": "600070.SH",
+        "date": "2025-04-30",
+        "industry": "综合",
+        "year": 2025
+      }
+    ],
+    "农林牧渔": [
+      {
+        "code": "002477.SZ",
+        "date": "2019-10-16",
+        "industry": "农林牧渔",
+        "year": 2019
+      },
+      {
+        "code": "002604.SZ",
+        "date": "2020-07-15",
+        "industry": "农林牧渔",
+        "year": 2020
+      },
+      {
+        "code": "002505.SZ",
+        "date": "2024-08-30",
+        "industry": "农林牧渔",
+        "year": 2024
+      }
+    ],
+    "电力设备": [
+      {
+        "code": "300372.SZ",
+        "date": "2017-08-28",
+        "industry": "电力设备",
+        "year": 2017
+      },
+      {
+        "code": "600401.SH",
+        "date": "2019-07-12",
+        "industry": "电力设备",
+        "year": 2019
+      },
+      {
+        "code": "601558.SH",
+        "date": "2020-07-02",
+        "industry": "电力设备",
+        "year": 2020
+      },
+      {
+        "code": "000982.SZ",
+        "date": "2024-08-12",
+        "industry": "电力设备",
+        "year": 2024
+      },
+      {
+        "code": "002665.SZ",
+        "date": "2024-08-26",
+        "industry": "电力设备",
+        "year": 2024
+      },
+      {
+        "code": "300356.SZ",
+        "date": "2023-07-13",
+        "industry": "电力设备",
+        "year": 2023
+      },
+      {
+        "code": "600290.SH",
+        "date": "2024-01-16",
+        "industry": "电力设备",
+        "year": 2024
+      },
+      {
+        "code": "300116.SZ",
+        "date": "2024-07-25",
+        "industry": "电力设备",
+        "year": 2024
+      }
+    ],
+    "传媒": [
+      {
+        "code": "600832.SH",
+        "date": "2015-05-20",
+        "industry": "传媒",
+        "year": 2015
+      },
+      {
+        "code": "000835.SZ",
+        "date": "2022-05-23",
+        "industry": "传媒",
+        "year": 2022
+      },
+      {
+        "code": "002464.SZ",
+        "date": "2022-06-28",
+        "industry": "传媒",
+        "year": 2022
+      },
+      {
+        "code": "600652.SH",
+        "date": "2022-06-21",
+        "industry": "传媒",
+        "year": 2022
+      },
+      {
+        "code": "002113.SZ",
+        "date": "2023-08-11",
+        "industry": "传媒",
+        "year": 2023
+      },
+      {
+        "code": "600242.SH",
+        "date": "2023-06-29",
+        "industry": "传媒",
+        "year": 2023
+      }
+    ],
+    "国防军工": [
+      {
+        "code": "000687.SZ",
+        "date": "2022-06-17",
+        "industry": "国防军工",
+        "year": 2022
+      },
+      {
+        "code": "832317.BJ",
+        "date": "2022-04-26",
+        "industry": "国防军工",
+        "year": 2022
+      },
+      {
+        "code": "002013.SZ",
+        "date": "2023-03-17",
+        "industry": "国防军工",
+        "year": 2023
+      },
+      {
+        "code": "000638.SZ",
+        "date": "2026-06-03",
+        "industry": "国防军工",
+        "year": 2026
+      }
+    ],
+    "机械设备": [
+      {
+        "code": "002147.SZ",
+        "date": "2022-06-23",
+        "industry": "机械设备",
+        "year": 2022
+      },
+      {
+        "code": "300064.SZ",
+        "date": "2022-06-27",
+        "industry": "机械设备",
+        "year": 2022
+      },
+      {
+        "code": "300216.SZ",
+        "date": "2020-09-16",
+        "industry": "机械设备",
+        "year": 2020
+      },
+      {
+        "code": "600421.SH",
+        "date": "2026-06-26",
+        "industry": "机械设备",
+        "year": 2026
+      },
+      {
+        "code": "000584.SZ",
+        "date": "2025-07-11",
+        "industry": "机械设备",
+        "year": 2025
+      }
+    ],
+    "汽车": [
+      {
+        "code": "002684.SZ",
+        "date": "2022-06-27",
+        "industry": "汽车",
+        "year": 2022
+      },
+      {
+        "code": "601258.SH",
+        "date": "2023-06-30",
+        "industry": "汽车",
+        "year": 2023
+      }
+    ],
+    "环保": [
+      {
+        "code": "300156.SZ",
+        "date": "2020-08-25",
+        "industry": "环保",
+        "year": 2020
+      },
+      {
+        "code": "300362.SZ",
+        "date": "2021-08-30",
+        "industry": "环保",
+        "year": 2021
+      },
+      {
+        "code": "603603.SH",
+        "date": "2024-04-25",
+        "industry": "环保",
+        "year": 2024
+      },
+      {
+        "code": "605081.SH",
+        "date": "2026-07-03",
+        "industry": "环保",
+        "year": 2026
+      },
+      {
+        "code": "300262.SZ",
+        "date": "2024-08-19",
+        "industry": "环保",
+        "year": 2024
+      }
+    ],
+    "建筑装饰": [
+      {
+        "code": "600068.SH",
+        "date": "2021-09-13",
+        "industry": "建筑装饰",
+        "year": 2021
+      },
+      {
+        "code": "300029.SZ",
+        "date": "2026-07-10",
+        "industry": "建筑装饰",
+        "year": 2026
+      },
+      {
+        "code": "603388.SH",
+        "date": "2025-12-05",
+        "industry": "建筑装饰",
+        "year": 2025
+      }
+    ],
+    "纺织服饰": [
+      {
+        "code": "600086.SH",
+        "date": "2021-03-17",
+        "industry": "纺织服饰",
+        "year": 2021
+      },
+      {
+        "code": "300526.SZ",
+        "date": "2023-07-12",
+        "industry": "纺织服饰",
+        "year": 2023
+      },
+      {
+        "code": "002731.SZ",
+        "date": "2026-11-13",
+        "industry": "纺织服饰",
+        "year": 2026
+      },
+      {
+        "code": "002087.SZ",
+        "date": "2024-06-28",
+        "industry": "纺织服饰",
+        "year": 2024
+      },
+      {
+        "code": "603555.SH",
+        "date": "2024-03-29",
+        "industry": "纺织服饰",
+        "year": 2024
+      }
+    ],
+    "商贸零售": [
+      {
+        "code": "600247.SH",
+        "date": "2021-03-22",
+        "industry": "商贸零售",
+        "year": 2021
+      },
+      {
+        "code": "600891.SH",
+        "date": "2021-05-12",
+        "industry": "商贸零售",
+        "year": 2021
+      },
+      {
+        "code": "000861.SZ",
+        "date": "2024-09-18",
+        "industry": "商贸零售",
+        "year": 2024
+      },
+      {
+        "code": "600306.SH",
+        "date": "2024-06-26",
+        "industry": "商贸零售",
+        "year": 2024
+      }
+    ],
+    "交通运输": [
+      {
+        "code": "600317.SH",
+        "date": "2021-01-29",
+        "industry": "交通运输",
+        "year": 2021
+      }
+    ],
+    "石油石化": [
+      {
+        "code": "600856.SH",
+        "date": "2022-06-22",
+        "industry": "石油石化",
+        "year": 2022
+      }
+    ],
+    "建筑材料": [
+      {
+        "code": "000023.SZ",
+        "date": "2024-09-02",
+        "industry": "建筑材料",
+        "year": 2024
+      }
+    ],
+    "医药生物": [
+      {
+        "code": "000150.SZ",
+        "date": "2023-06-09",
+        "industry": "医药生物",
+        "year": 2023
+      },
+      {
+        "code": "002433.SZ",
+        "date": "2024-07-05",
+        "industry": "医药生物",
+        "year": 2024
+      },
+      {
+        "code": "300273.SZ",
+        "date": "2023-07-06",
+        "industry": "医药生物",
+        "year": 2023
+      },
+      {
+        "code": "600781.SH",
+        "date": "2023-06-28",
+        "industry": "医药生物",
+        "year": 2023
+      },
+      {
+        "code": "300391.SZ",
+        "date": "2026-04-13",
+        "industry": "医药生物",
+        "year": 2026
+      },
+      {
+        "code": "300108.SZ",
+        "date": "2025-05-29",
+        "industry": "医药生物",
+        "year": 2025
+      },
+      {
+        "code": "300630.SZ",
+        "date": "2025-05-22",
+        "industry": "医药生物",
+        "year": 2025
+      },
+      {
+        "code": "002435.SZ",
+        "date": "2024-08-15",
+        "industry": "医药生物",
+        "year": 2024
+      }
+    ],
+    "电子": [
+      {
+        "code": "002288.SZ",
+        "date": "2024-08-19",
+        "industry": "电子",
+        "year": 2024
+      },
+      {
+        "code": "000413.SZ",
+        "date": "2024-10-11",
+        "industry": "电子",
+        "year": 2024
+      }
+    ],
+    "基础化工": [
+      {
+        "code": "002341.SZ",
+        "date": "2024-08-23",
+        "industry": "基础化工",
+        "year": 2024
+      },
+      {
+        "code": "600277.SH",
+        "date": "2024-07-18",
+        "industry": "基础化工",
+        "year": 2024
+      },
+      {
+        "code": "002002.SZ",
+        "date": "2024-03-18",
+        "industry": "基础化工",
+        "year": 2024
+      }
+    ],
+    "有色金属": [
+      {
+        "code": "002502.SZ",
+        "date": "2024-09-05",
+        "industry": "有色金属",
+        "year": 2024
+      },
+      {
+        "code": "600311.SH",
+        "date": "2023-03-27",
+        "industry": "有色金属",
+        "year": 2023
+      }
+    ],
+    "计算机": [
+      {
+        "code": "002898.SZ",
+        "date": "2026-07-17",
+        "industry": "计算机",
+        "year": 2026
+      },
+      {
+        "code": "300379.SZ",
+        "date": "2026-01-22",
+        "industry": "计算机",
+        "year": 2026
+      },
+      {
+        "code": "600225.SH",
+        "date": "2025-03-06",
+        "industry": "计算机",
+        "year": 2025
+      },
+      {
+        "code": "300799.SZ",
+        "date": "2024-07-29",
+        "industry": "计算机",
+        "year": 2024
+      }
+    ]
+  },
+  "stats": [
+    {
+      "industry": "综合",
+      "delisted": "4",
+      "current": "20",
+      "base": "24",
+      "delist_rate": "16.67",
+      "y2024": "0",
+      "y2025": "2",
+      "y2026": "0",
+      "recent": "2",
+      "forced": "4",
+      "active": "0",
+      "jun_jul": "1"
+    },
+    {
+      "industry": "非银金融",
+      "delisted": "9",
+      "current": "78",
+      "base": "87",
+      "delist_rate": "10.34",
+      "y2024": "0",
+      "y2025": "1",
+      "y2026": "1",
+      "recent": "2",
+      "forced": "7",
+      "active": "2",
+      "jun_jul": "3"
+    },
+    {
+      "industry": "房地产",
+      "delisted": "8",
+      "current": "95",
+      "base": "103",
+      "delist_rate": "7.77",
+      "y2024": "2",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "2",
+      "forced": "7",
+      "active": "1",
+      "jun_jul": "6"
+    },
+    {
+      "industry": "社会服务",
+      "delisted": "6",
+      "current": "86",
+      "base": "92",
+      "delist_rate": "6.52",
+      "y2024": "1",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "1",
+      "forced": "6",
+      "active": "0",
+      "jun_jul": "5"
+    },
+    {
+      "industry": "纺织服饰",
+      "delisted": "5",
+      "current": "107",
+      "base": "112",
+      "delist_rate": "4.46",
+      "y2024": "2",
+      "y2025": "0",
+      "y2026": "1",
+      "recent": "3",
+      "forced": "5",
+      "active": "0",
+      "jun_jul": "2"
+    },
+    {
+      "industry": "传媒",
+      "delisted": "6",
+      "current": "130",
+      "base": "136",
+      "delist_rate": "4.41",
+      "y2024": "0",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "0",
+      "forced": "5",
+      "active": "1",
+      "jun_jul": "3"
+    },
+    {
+      "industry": "商贸零售",
+      "delisted": "4",
+      "current": "100",
+      "base": "104",
+      "delist_rate": "3.85",
+      "y2024": "2",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "2",
+      "forced": "4",
+      "active": "0",
+      "jun_jul": "1"
+    },
+    {
+      "industry": "通信",
+      "delisted": "5",
+      "current": "128",
+      "base": "133",
+      "delist_rate": "3.76",
+      "y2024": "1",
+      "y2025": "1",
+      "y2026": "0",
+      "recent": "2",
+      "forced": "5",
+      "active": "0",
+      "jun_jul": "2"
+    },
+    {
+      "industry": "环保",
+      "delisted": "5",
+      "current": "134",
+      "base": "139",
+      "delist_rate": "3.6",
+      "y2024": "2",
+      "y2025": "0",
+      "y2026": "1",
+      "recent": "3",
+      "forced": "5",
+      "active": "0",
+      "jun_jul": "1"
+    },
+    {
+      "industry": "国防军工",
+      "delisted": "4",
+      "current": "141",
+      "base": "145",
+      "delist_rate": "2.76",
+      "y2024": "0",
+      "y2025": "0",
+      "y2026": "1",
+      "recent": "1",
+      "forced": "3",
+      "active": "1",
+      "jun_jul": "2"
+    },
+    {
+      "industry": "农林牧渔",
+      "delisted": "3",
+      "current": "113",
+      "base": "116",
+      "delist_rate": "2.59",
+      "y2024": "1",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "1",
+      "forced": "3",
+      "active": "0",
+      "jun_jul": "1"
+    },
+    {
+      "industry": "石油石化",
+      "delisted": "1",
+      "current": "48",
+      "base": "49",
+      "delist_rate": "2.04",
+      "y2024": "0",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "0",
+      "forced": "1",
+      "active": "0",
+      "jun_jul": "1"
+    },
+    {
+      "industry": "建筑装饰",
+      "delisted": "3",
+      "current": "156",
+      "base": "159",
+      "delist_rate": "1.89",
+      "y2024": "0",
+      "y2025": "1",
+      "y2026": "1",
+      "recent": "2",
+      "forced": "2",
+      "active": "1",
+      "jun_jul": "1"
+    },
+    {
+      "industry": "电力设备",
+      "delisted": "8",
+      "current": "418",
+      "base": "426",
+      "delist_rate": "1.88",
+      "y2024": "4",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "4",
+      "forced": "8",
+      "active": "0",
+      "jun_jul": "4"
+    },
+    {
+      "industry": "医药生物",
+      "delisted": "8",
+      "current": "509",
+      "base": "517",
+      "delist_rate": "1.55",
+      "y2024": "2",
+      "y2025": "2",
+      "y2026": "1",
+      "recent": "5",
+      "forced": "8",
+      "active": "0",
+      "jun_jul": "4"
+    },
+    {
+      "industry": "有色金属",
+      "delisted": "2",
+      "current": "147",
+      "base": "149",
+      "delist_rate": "1.34",
+      "y2024": "1",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "1",
+      "forced": "2",
+      "active": "0",
+      "jun_jul": "0"
+    },
+    {
+      "industry": "建筑材料",
+      "delisted": "1",
+      "current": "76",
+      "base": "77",
+      "delist_rate": "1.3",
+      "y2024": "1",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "1",
+      "forced": "1",
+      "active": "0",
+      "jun_jul": "0"
+    },
+    {
+      "industry": "计算机",
+      "delisted": "4",
+      "current": "358",
+      "base": "362",
+      "delist_rate": "1.1",
+      "y2024": "1",
+      "y2025": "1",
+      "y2026": "2",
+      "recent": "4",
+      "forced": "4",
+      "active": "0",
+      "jun_jul": "2"
+    },
+    {
+      "industry": "机械设备",
+      "delisted": "5",
+      "current": "620",
+      "base": "625",
+      "delist_rate": "0.8",
+      "y2024": "0",
+      "y2025": "1",
+      "y2026": "1",
+      "recent": "2",
+      "forced": "5",
+      "active": "0",
+      "jun_jul": "4"
+    },
+    {
+      "industry": "交通运输",
+      "delisted": "1",
+      "current": "128",
+      "base": "129",
+      "delist_rate": "0.78",
+      "y2024": "0",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "0",
+      "forced": "0",
+      "active": "1",
+      "jun_jul": "0"
+    },
+    {
+      "industry": "基础化工",
+      "delisted": "3",
+      "current": "452",
+      "base": "455",
+      "delist_rate": "0.66",
+      "y2024": "3",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "3",
+      "forced": "3",
+      "active": "0",
+      "jun_jul": "1"
+    },
+    {
+      "industry": "汽车",
+      "delisted": "2",
+      "current": "327",
+      "base": "329",
+      "delist_rate": "0.61",
+      "y2024": "0",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "0",
+      "forced": "2",
+      "active": "0",
+      "jun_jul": "2"
+    },
+    {
+      "industry": "电子",
+      "delisted": "2",
+      "current": "522",
+      "base": "524",
+      "delist_rate": "0.38",
+      "y2024": "2",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "2",
+      "forced": "2",
+      "active": "0",
+      "jun_jul": "0"
+    },
+    {
+      "industry": "轻工制造",
+      "delisted": "0",
+      "current": "168",
+      "base": "168",
+      "delist_rate": "0.0",
+      "y2024": "0",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "0",
+      "forced": "0",
+      "active": "0",
+      "jun_jul": "0"
+    },
+    {
+      "industry": "公用事业",
+      "delisted": "0",
+      "current": "139",
+      "base": "139",
+      "delist_rate": "0.0",
+      "y2024": "0",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "0",
+      "forced": "0",
+      "active": "0",
+      "jun_jul": "0"
+    },
+    {
+      "industry": "食品饮料",
+      "delisted": "0",
+      "current": "128",
+      "base": "128",
+      "delist_rate": "0.0",
+      "y2024": "0",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "0",
+      "forced": "0",
+      "active": "0",
+      "jun_jul": "0"
+    },
+    {
+      "industry": "家用电器",
+      "delisted": "0",
+      "current": "103",
+      "base": "103",
+      "delist_rate": "0.0",
+      "y2024": "0",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "0",
+      "forced": "0",
+      "active": "0",
+      "jun_jul": "0"
+    },
+    {
+      "industry": "钢铁",
+      "delisted": "0",
+      "current": "44",
+      "base": "44",
+      "delist_rate": "0.0",
+      "y2024": "0",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "0",
+      "forced": "0",
+      "active": "0",
+      "jun_jul": "0"
+    },
+    {
+      "industry": "银行",
+      "delisted": "0",
+      "current": "42",
+      "base": "42",
+      "delist_rate": "0.0",
+      "y2024": "0",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "0",
+      "forced": "0",
+      "active": "0",
+      "jun_jul": "0"
+    },
+    {
+      "industry": "煤炭",
+      "delisted": "0",
+      "current": "33",
+      "base": "33",
+      "delist_rate": "0.0",
+      "y2024": "0",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "0",
+      "forced": "0",
+      "active": "0",
+      "jun_jul": "0"
+    },
+    {
+      "industry": "美容护理",
+      "delisted": "0",
+      "current": "32",
+      "base": "32",
+      "delist_rate": "0.0",
+      "y2024": "0",
+      "y2025": "0",
+      "y2026": "0",
+      "recent": "0",
+      "forced": "0",
+      "active": "0",
+      "jun_jul": "0"
+    }
+  ],
+  "rows": [
+    {
+      "code": "600317.SH",
+      "date": "2021-01-29",
+      "industry": "交通运输",
+      "year": "2021",
+      "name": "营口港",
+      "type": "主动退市",
+      "month": "01"
+    },
+    {
+      "code": "600832.SH",
+      "date": "2015-05-20",
+      "industry": "传媒",
+      "year": "2015",
+      "name": "东方明珠",
+      "type": "主动退市",
+      "month": "05"
+    },
+    {
+      "code": "000835.SZ",
+      "date": "2022-05-23",
+      "industry": "传媒",
+      "year": "2022",
+      "name": "",
+      "type": "强制退市",
+      "month": "05"
+    },
+    {
+      "code": "600652.SH",
+      "date": "2022-06-21",
+      "industry": "传媒",
+      "year": "2022",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "002464.SZ",
+      "date": "2022-06-28",
+      "industry": "传媒",
+      "year": "2022",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "600242.SH",
+      "date": "2023-06-29",
+      "industry": "传媒",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "002113.SZ",
+      "date": "2023-08-11",
+      "industry": "传媒",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "002477.SZ",
+      "date": "2019-10-16",
+      "industry": "农林牧渔",
+      "year": "2019",
+      "name": "",
+      "type": "强制退市",
+      "month": "10"
+    },
+    {
+      "code": "002604.SZ",
+      "date": "2020-07-15",
+      "industry": "农林牧渔",
+      "year": "2020",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "002505.SZ",
+      "date": "2024-08-30",
+      "industry": "农林牧渔",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "000150.SZ",
+      "date": "2023-06-09",
+      "industry": "医药生物",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "600781.SH",
+      "date": "2023-06-28",
+      "industry": "医药生物",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "300273.SZ",
+      "date": "2023-07-06",
+      "industry": "医药生物",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "002433.SZ",
+      "date": "2024-07-05",
+      "industry": "医药生物",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "002435.SZ",
+      "date": "2024-08-15",
+      "industry": "医药生物",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "300630.SZ",
+      "date": "2025-05-22",
+      "industry": "医药生物",
+      "year": "2025",
+      "name": "",
+      "type": "强制退市",
+      "month": "05"
+    },
+    {
+      "code": "300108.SZ",
+      "date": "2025-05-29",
+      "industry": "医药生物",
+      "year": "2025",
+      "name": "",
+      "type": "强制退市",
+      "month": "05"
+    },
+    {
+      "code": "300391.SZ",
+      "date": "2026-04-13",
+      "industry": "医药生物",
+      "year": "2026",
+      "name": "",
+      "type": "强制退市",
+      "month": "04"
+    },
+    {
+      "code": "600247.SH",
+      "date": "2021-03-22",
+      "industry": "商贸零售",
+      "year": "2021",
+      "name": "",
+      "type": "强制退市",
+      "month": "03"
+    },
+    {
+      "code": "600891.SH",
+      "date": "2021-05-12",
+      "industry": "商贸零售",
+      "year": "2021",
+      "name": "",
+      "type": "强制退市",
+      "month": "05"
+    },
+    {
+      "code": "600306.SH",
+      "date": "2024-06-26",
+      "industry": "商贸零售",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "000861.SZ",
+      "date": "2024-09-18",
+      "industry": "商贸零售",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "09"
+    },
+    {
+      "code": "832317.BJ",
+      "date": "2022-04-26",
+      "industry": "国防军工",
+      "year": "2022",
+      "name": "",
+      "type": "强制退市",
+      "month": "04"
+    },
+    {
+      "code": "000687.SZ",
+      "date": "2022-06-17",
+      "industry": "国防军工",
+      "year": "2022",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "002013.SZ",
+      "date": "2023-03-17",
+      "industry": "国防军工",
+      "year": "2023",
+      "name": "中航机电",
+      "type": "主动退市",
+      "month": "03"
+    },
+    {
+      "code": "000638.SZ",
+      "date": "2026-06-03",
+      "industry": "国防军工",
+      "year": "2026",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "002002.SZ",
+      "date": "2024-03-18",
+      "industry": "基础化工",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "03"
+    },
+    {
+      "code": "600277.SH",
+      "date": "2024-07-18",
+      "industry": "基础化工",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "002341.SZ",
+      "date": "2024-08-23",
+      "industry": "基础化工",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "000023.SZ",
+      "date": "2024-09-02",
+      "industry": "建筑材料",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "09"
+    },
+    {
+      "code": "600068.SH",
+      "date": "2021-09-13",
+      "industry": "建筑装饰",
+      "year": "2021",
+      "name": "葛洲坝",
+      "type": "主动退市",
+      "month": "09"
+    },
+    {
+      "code": "603388.SH",
+      "date": "2025-12-05",
+      "industry": "建筑装饰",
+      "year": "2025",
+      "name": "",
+      "type": "强制退市",
+      "month": "12"
+    },
+    {
+      "code": "300029.SZ",
+      "date": "2026-07-10",
+      "industry": "建筑装饰",
+      "year": "2026",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "000024.SZ",
+      "date": "2015-12-30",
+      "industry": "房地产",
+      "year": "2015",
+      "name": "招商地产",
+      "type": "主动退市",
+      "month": "12"
+    },
+    {
+      "code": "000502.SZ",
+      "date": "2022-06-27",
+      "industry": "房地产",
+      "year": "2022",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "600466.SH",
+      "date": "2023-06-06",
+      "industry": "房地产",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "000540.SZ",
+      "date": "2023-06-30",
+      "industry": "房地产",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "600077.SH",
+      "date": "2023-07-25",
+      "industry": "房地产",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "000671.SZ",
+      "date": "2023-08-16",
+      "industry": "房地产",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "600647.SH",
+      "date": "2024-07-03",
+      "industry": "房地产",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "000961.SZ",
+      "date": "2024-07-11",
+      "industry": "房地产",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "600311.SH",
+      "date": "2023-03-27",
+      "industry": "有色金属",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "03"
+    },
+    {
+      "code": "002502.SZ",
+      "date": "2024-09-05",
+      "industry": "有色金属",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "09"
+    },
+    {
+      "code": "300216.SZ",
+      "date": "2020-09-16",
+      "industry": "机械设备",
+      "year": "2020",
+      "name": "",
+      "type": "强制退市",
+      "month": "09"
+    },
+    {
+      "code": "002147.SZ",
+      "date": "2022-06-23",
+      "industry": "机械设备",
+      "year": "2022",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "300064.SZ",
+      "date": "2022-06-27",
+      "industry": "机械设备",
+      "year": "2022",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "000584.SZ",
+      "date": "2025-07-11",
+      "industry": "机械设备",
+      "year": "2025",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "600421.SH",
+      "date": "2026-06-26",
+      "industry": "机械设备",
+      "year": "2026",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "002684.SZ",
+      "date": "2022-06-27",
+      "industry": "汽车",
+      "year": "2022",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "601258.SH",
+      "date": "2023-06-30",
+      "industry": "汽车",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "300156.SZ",
+      "date": "2020-08-25",
+      "industry": "环保",
+      "year": "2020",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "300362.SZ",
+      "date": "2021-08-30",
+      "industry": "环保",
+      "year": "2021",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "603603.SH",
+      "date": "2024-04-25",
+      "industry": "环保",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "04"
+    },
+    {
+      "code": "300262.SZ",
+      "date": "2024-08-19",
+      "industry": "环保",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "605081.SH",
+      "date": "2026-07-03",
+      "industry": "环保",
+      "year": "2026",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "300372.SZ",
+      "date": "2017-08-28",
+      "industry": "电力设备",
+      "year": "2017",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "600401.SH",
+      "date": "2019-07-12",
+      "industry": "电力设备",
+      "year": "2019",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "601558.SH",
+      "date": "2020-07-02",
+      "industry": "电力设备",
+      "year": "2020",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "300356.SZ",
+      "date": "2023-07-13",
+      "industry": "电力设备",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "600290.SH",
+      "date": "2024-01-16",
+      "industry": "电力设备",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "01"
+    },
+    {
+      "code": "300116.SZ",
+      "date": "2024-07-25",
+      "industry": "电力设备",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "000982.SZ",
+      "date": "2024-08-12",
+      "industry": "电力设备",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "002665.SZ",
+      "date": "2024-08-26",
+      "industry": "电力设备",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "002288.SZ",
+      "date": "2024-08-19",
+      "industry": "电子",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "000413.SZ",
+      "date": "2024-10-11",
+      "industry": "电子",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "10"
+    },
+    {
+      "code": "600856.SH",
+      "date": "2022-06-22",
+      "industry": "石油石化",
+      "year": "2022",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "000033.SZ",
+      "date": "2017-07-07",
+      "industry": "社会服务",
+      "year": "2017",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "000613.SZ",
+      "date": "2022-06-29",
+      "industry": "社会服务",
+      "year": "2022",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "600555.SH",
+      "date": "2022-07-13",
+      "industry": "社会服务",
+      "year": "2022",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "002751.SZ",
+      "date": "2023-07-13",
+      "industry": "社会服务",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "300089.SZ",
+      "date": "2023-07-13",
+      "industry": "社会服务",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "002621.SZ",
+      "date": "2024-08-05",
+      "industry": "社会服务",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "600086.SH",
+      "date": "2021-03-17",
+      "industry": "纺织服饰",
+      "year": "2021",
+      "name": "",
+      "type": "强制退市",
+      "month": "03"
+    },
+    {
+      "code": "300526.SZ",
+      "date": "2023-07-12",
+      "industry": "纺织服饰",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "603555.SH",
+      "date": "2024-03-29",
+      "industry": "纺织服饰",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "03"
+    },
+    {
+      "code": "002087.SZ",
+      "date": "2024-06-28",
+      "industry": "纺织服饰",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "002731.SZ",
+      "date": "2026-11-13",
+      "industry": "纺织服饰",
+      "year": "2026",
+      "name": "",
+      "type": "强制退市",
+      "month": "11"
+    },
+    {
+      "code": "002018.SZ",
+      "date": "2019-11-01",
+      "industry": "综合",
+      "year": "2019",
+      "name": "",
+      "type": "强制退市",
+      "month": "11"
+    },
+    {
+      "code": "600175.SH",
+      "date": "2020-08-14",
+      "industry": "综合",
+      "year": "2020",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "600070.SH",
+      "date": "2025-04-30",
+      "industry": "综合",
+      "year": "2025",
+      "name": "",
+      "type": "强制退市",
+      "month": "04"
+    },
+    {
+      "code": "300208.SZ",
+      "date": "2025-07-21",
+      "industry": "综合",
+      "year": "2025",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "300799.SZ",
+      "date": "2024-07-29",
+      "industry": "计算机",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "600225.SH",
+      "date": "2025-03-06",
+      "industry": "计算机",
+      "year": "2025",
+      "name": "",
+      "type": "强制退市",
+      "month": "03"
+    },
+    {
+      "code": "300379.SZ",
+      "date": "2026-01-22",
+      "industry": "计算机",
+      "year": "2026",
+      "name": "",
+      "type": "强制退市",
+      "month": "01"
+    },
+    {
+      "code": "002898.SZ",
+      "date": "2026-07-17",
+      "industry": "计算机",
+      "year": "2026",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "000748.SZ",
+      "date": "2017-01-18",
+      "industry": "通信",
+      "year": "2017",
+      "name": "",
+      "type": "强制退市",
+      "month": "01"
+    },
+    {
+      "code": "600680.SH",
+      "date": "2019-05-23",
+      "industry": "通信",
+      "year": "2019",
+      "name": "",
+      "type": "强制退市",
+      "month": "05"
+    },
+    {
+      "code": "002359.SZ",
+      "date": "2021-07-23",
+      "industry": "通信",
+      "year": "2021",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "000836.SZ",
+      "date": "2024-08-12",
+      "industry": "通信",
+      "year": "2024",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "600804.SH",
+      "date": "2025-07-03",
+      "industry": "通信",
+      "year": "2025",
+      "name": "",
+      "type": "强制退市",
+      "month": "07"
+    },
+    {
+      "code": "000562.SZ",
+      "date": "2015-01-26",
+      "industry": "非银金融",
+      "year": "2015",
+      "name": "宏源证券",
+      "type": "主动退市",
+      "month": "01"
+    },
+    {
+      "code": "600695.SH",
+      "date": "2022-06-14",
+      "industry": "非银金融",
+      "year": "2022",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "600093.SH",
+      "date": "2022-06-23",
+      "industry": "非银金融",
+      "year": "2022",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "300023.SZ",
+      "date": "2022-06-29",
+      "industry": "非银金融",
+      "year": "2022",
+      "name": "",
+      "type": "强制退市",
+      "month": "06"
+    },
+    {
+      "code": "600139.SH",
+      "date": "2023-03-27",
+      "industry": "非银金融",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "03"
+    },
+    {
+      "code": "300309.SZ",
+      "date": "2023-05-30",
+      "industry": "非银金融",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "05"
+    },
+    {
+      "code": "000616.SZ",
+      "date": "2023-08-23",
+      "industry": "非银金融",
+      "year": "2023",
+      "name": "",
+      "type": "强制退市",
+      "month": "08"
+    },
+    {
+      "code": "000627.SZ",
+      "date": "2025-09-30",
+      "industry": "非银金融",
+      "year": "2025",
+      "name": "",
+      "type": "强制退市",
+      "month": "09"
+    },
+    {
+      "code": "601059.SH",
+      "date": "2026-10-19",
+      "industry": "非银金融",
+      "year": "2026",
+      "name": "信达证券",
+      "type": "主动退市",
+      "month": "10"
+    }
+  ]
+}

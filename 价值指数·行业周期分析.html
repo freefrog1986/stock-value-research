@@ -1,0 +1,363 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>价值指数 · 行业周期分析</title><style>
+
+:root{--ink:#12181f;--ink2:#3d4a57;--ink3:#6b7885;--line:#e3e8ee;--bg:#f6f7f9;--card:#fff;--navy:#1b3a5c;--teal:#0f766e;--amber:#b45309;--down:#b91c1c;--up:#15803d;--pale:#f0f3f7}
+*{box-sizing:border-box}
+body{margin:0;padding-left:252px;background:var(--bg);color:var(--ink);font:15px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 26px 70px}
+header{background:linear-gradient(135deg,#12283f,#1b3a5c 55%,#22506f);color:#fff;padding:30px 26px 24px;margin-bottom:18px}
+header .inner{max-width:1120px;margin:0 auto}
+.kicker{font-size:12px;letter-spacing:.2em;color:#8fb3cc;margin-bottom:10px}
+h1{font-size:25px;line-height:1.25;margin:0 0 10px}
+header p{color:#c6d6e3;margin:0;font-size:14px}
+header .meta{margin-top:15px;font-size:12.5px;color:#93b0c6;border-top:1px solid rgba(255,255,255,.14);padding-top:11px}
+h2{font-size:21px;margin:36px 0 4px;scroll-margin-top:20px}
+h2 .num{color:var(--teal);font-weight:700;margin-right:10px;font-variant-numeric:tabular-nums}
+h3{font-size:16px;margin:24px 0 6px;color:var(--navy)}
+.lab{font-size:14px;font-weight:600;color:var(--navy);margin:20px 0 6px}
+h3.sec{font-size:15.5px;margin:30px 0 6px;color:var(--navy);padding-left:11px;border-left:3px solid var(--teal);scroll-margin-top:20px}
+.sub{color:var(--ink3);font-size:13.5px;margin:0 0 14px}
+.sidebar{position:fixed;left:0;top:0;bottom:0;width:252px;background:linear-gradient(178deg,#12283f 0%,#1b3a5c 58%,#20476a 100%);border-right:1px solid #2e5377;overflow-y:auto;padding:20px 14px 34px;z-index:20;color:#dbe7f1}
+.sidebar .brand{font-size:13px;font-weight:700;color:#fff;padding:0 6px 13px;border-bottom:1px solid rgba(255,255,255,.16);margin-bottom:13px}
+.sidebar .leaf{display:block;padding:5px 8px 5px 14px;font-size:12px;color:#b9d0e2;border-radius:6px;line-height:1.5;text-decoration:none;transition:.12s}
+.sidebar .leaf:hover{background:rgba(255,255,255,.12);color:#fff}
+.sidebar .leaf.on{background:rgba(45,212,175,.16);color:#8df3d8;font-weight:600;box-shadow:inset 3px 0 0 #34d3ad}
+.sidebar .leaf.dim{opacity:.38;pointer-events:none}
+.sidebar .subleaf{display:block;padding:4px 8px 4px 26px;font-size:11.5px;color:#9fc0d8;border-radius:6px;line-height:1.5;text-decoration:none;transition:.12s}
+.sidebar .subleaf:hover{background:rgba(255,255,255,.12);color:#fff}
+.sidebar .grp{font-size:11px;color:#8fb4d2;letter-spacing:.09em;font-weight:600;padding:14px 7px 5px;border-top:1px solid rgba(255,255,255,.14);margin-top:12px}
+.concl{background:#fff;border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:12px;padding:17px 21px;margin:16px 0 8px}
+.concl .lead{font-size:16.5px;line-height:1.7;margin:0}
+.concl .lead strong{color:var(--navy)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 16px}
+.card .t{font-size:13px;font-weight:600;color:var(--ink2)}
+.card .v{font-size:20px;font-weight:700;margin:5px 0;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--navy)}
+.card .v.good{color:var(--teal)}.card .v.warn{color:var(--amber)}
+.card .n{font-size:11.5px;color:var(--ink3)}
+.card .d{font-size:12.5px;color:var(--ink2);margin-top:8px;border-top:1px dashed var(--line);padding-top:8px;line-height:1.6}
+.chart{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 19px 13px;margin:16px 0}
+.chart .ct{font-size:14px;font-weight:700;color:var(--navy);margin:0 0 2px}
+.chart .cs{font-size:12px;color:var(--ink3);margin:0 0 12px}
+.bar{display:flex;align-items:center;gap:10px;margin:9px 0;font-size:12.5px}
+.bar .bl{width:170px;flex:none;color:var(--ink2);text-align:right}
+.bar .bt{flex:1;background:#eef2f7;border-radius:4px;height:19px;overflow:hidden}
+.bar .bf{height:100%;border-radius:4px}
+.bar .bv{width:66px;flex:none;text-align:right;font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
+.chart .cap{font-size:11.8px;color:var(--ink3);line-height:1.7;margin:11px 0 0;border-top:1px dashed var(--line);padding-top:8px}
+.spark{width:100%;height:190px;display:block;margin:8px 0 4px}
+.spark .grid{stroke:#e3e8ee;stroke-width:1}
+.spark .line{fill:none;stroke:var(--navy);stroke-width:2;stroke-linejoin:round}
+.spark .area{fill:rgba(27,58,92,.08)}
+.spark .lbl{font-size:10px;fill:var(--ink3)}
+.spark .mark{fill:var(--down)}
+.spark .markline{stroke:var(--down);stroke-width:1;stroke-dasharray:3 3}
+.kv{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.kv .cell{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kv .cell .k{font-size:12px;color:var(--ink3)}
+.kv .cell .v{font-size:19px;font-weight:700;color:var(--navy);font-variant-numeric:tabular-nums;margin:2px 0}
+.kv .cell .n{font-size:11px;color:var(--ink3);line-height:1.5}
+@media(max-width:900px){.kv{grid-template-columns:1fr}}
+.bank td{background:#fff4f4}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:12.8px;margin:12px 0}
+th{background:var(--pale);color:var(--ink2);font-weight:600;text-align:center;padding:9px 8px;font-size:11.8px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child,th.l,td.l{text-align:left}
+td{padding:9px 8px;border-top:1px solid var(--line);text-align:center;font-variant-numeric:tabular-nums}
+tr:hover td{background:#fafbfc}
+.ok{color:var(--up);font-weight:700}.no{color:var(--down);font-weight:700}.part{color:var(--amber);font-weight:700}
+.box{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:10px;padding:14px 18px;margin:14px 0}
+.box.warn{border-left-color:var(--amber)}
+.box h4{margin:0 0 5px;font-size:14px}
+.box p{margin:5px 0;font-size:13.5px;color:var(--ink2)}
+ol,ul{padding-left:21px;margin:9px 0}li{margin:6px 0}
+.walk{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 18px;margin:12px 0}
+.step{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line)}
+.step:last-child{border-bottom:0}
+.step .sn{flex:none;width:23px;height:23px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.step b{font-size:13.5px;color:var(--ink);font-weight:600;line-height:1.6}
+.box .eg{display:block;font-size:12.3px;color:var(--ink3);line-height:1.7}
+.step .eg{display:block;font-size:12.3px;color:var(--ink3);line-height:1.7;margin-top:2px}
+.tag{display:inline-block;padding:1px 7px;border-radius:5px;font-size:11px;font-weight:600;background:#eaf0f7;color:var(--navy)}
+.tag.g{background:#e8f4f1;color:var(--teal)}
+.tag.a{background:#fdf0e6;color:var(--amber)}
+footer{margin-top:46px;padding-top:16px;border-top:1px solid var(--line);color:var(--ink3);font-size:12.3px;line-height:1.85}
+.crumb{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:9px 13px;margin:13px 0;font-size:12.5px;line-height:1.8;color:#c6d6e3}
+.crumb a{color:#8fd0ff;text-decoration:none;border-bottom:1px dotted #8fd0ff}
+.crumb .cur{color:#8df3d8;font-weight:700}
+.dirgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:11px;margin:14px 0}
+.dircard{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:13px 15px}
+.dircard .lv{display:inline-block;font-size:11px;color:var(--teal);border:1px solid var(--teal);border-radius:4px;padding:1px 6px;margin-bottom:6px}
+.dircard.off{opacity:.45}
+.dircard.off .lv{color:var(--ink3);border-color:var(--ink3)}
+.dircard .t{font-size:14px;font-weight:700;margin-bottom:4px}
+.dircard .d{font-size:11.8px;color:var(--ink2);line-height:1.6}
+.muted{color:var(--ink3);font-size:12.5px}
+
+
+.navgroup{margin:0}
+.navrow{display:flex;align-items:center}
+.navrow .leaf{flex:1;min-width:0}
+.navfold{flex:none;width:21px;height:21px;margin-right:4px;padding:0;border:0;background:transparent;color:#9fc0d8;cursor:pointer;font-size:11px;line-height:1;transition:transform .16s ease,color .12s}
+.navfold:hover{color:#fff}
+.navgroup.folded .navfold{transform:rotate(-90deg)}
+.navgroup.folded .navkids{display:none}
+/* 侧栏折叠把手 */
+.navtoggle{position:fixed;top:15px;left:238px;z-index:40;width:30px;height:30px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:#12283f;color:#cfe3f2;cursor:pointer;font-size:16px;font-weight:700;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.2);transition:left .22s ease,transform .16s ease;user-select:none}
+.navtoggle:hover{background:#22506f;color:#fff;transform:scale(1.07)}
+.sidebar{transition:transform .22s ease}
+body{transition:padding-left .22s ease}
+body.nav-collapsed{padding-left:0}
+body.nav-collapsed .sidebar{transform:translateX(-100%)}
+body.nav-collapsed .navtoggle{left:14px}
+
+.chgwall{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:2px 16px;margin:12px 0}
+.chgyear{padding:11px 0;border-bottom:1px dashed var(--line)}
+.chgyear:last-child{border-bottom:0}
+.chgyear .yh{font-size:13.5px;font-weight:700;color:var(--navy);margin-bottom:6px}
+.chgyear .yh .meta{font-weight:400;color:var(--ink3);font-size:11.8px;margin-left:9px}
+.chgrow{display:flex;gap:10px;align-items:flex-start;margin:4px 0;font-size:12px;line-height:1.9}
+.chgrow .d{flex:none;width:28px;font-weight:700;color:var(--navy)}
+.chgrow .d.out{color:var(--ink3)}
+.chips{display:flex;flex-wrap:wrap;gap:3px 5px}
+.chip{display:inline-block;border-radius:4px;padding:0 6px;font-size:11.8px;white-space:nowrap;line-height:1.8}
+.chip.in{background:#eaf0f7;color:var(--navy)}
+.chip.out{background:#f2f4f7;color:var(--ink2)}
+
+.chip.low{background:#f7f9fb;color:var(--ink3);border:1px solid #eef1f5}
+@media(max-width:900px){.chgrow{display:block}.chgrow .d{width:auto;display:inline-block;margin-right:6px}}
+@media(max-width:900px){body{padding-left:0}.sidebar{position:static;width:auto;border-right:0;border-bottom:1px solid #2e5377;max-height:230px}.wrap{padding:0 14px 50px}.cards{grid-template-columns:1fr}}
+
+@media(max-width:900px){.navtoggle{left:auto;right:14px;top:12px}body.nav-collapsed .navtoggle{left:auto;right:14px}body.nav-collapsed .sidebar{display:none;transform:none}header{padding-top:48px}}
+
+
+/* 周期分析宽表：三维度列加宽换行 */
+table th,table td{vertical-align:top}
+table th.l{white-space:nowrap}
+</style></head><body>
+
+<div class="sidebar">
+  <div class="brand">A股价值投资研究 · 行业周期专项</div>
+  <a class="leaf" href="#s00">00 报告体系目录</a>
+  <a class="leaf" href="#s01">01 这份报告回答什么</a>
+  <a class="leaf" href="#s02">02 周期位置怎么判断</a>
+  <a class="leaf" href="#s03">03 价值100 的行业周期位置</a>
+  <a class="leaf" href="#s04">04 行业在价值指数体系中的普遍性</a>
+  <a class="leaf" href="#s05">05 案例：食品饮料的利润变化</a>
+  <div class="grp">相关报告</div>
+  <a class="leaf" href="./价值投资ETF·选股规则.html">价值投资指数 · 逐一分析</a>
+  <div class="grp">其他层级 · 待建</div>
+  <a class="leaf dim">总纲 · 全体系入口</a>
+  <a class="leaf dim">低估值行业横向比较</a>
+</div>
+
+<header><div class="inner">
+  <div class="kicker">第 3 层 · 行业专项</div>
+  <h1>价值指数 · 行业周期分析</h1>
+  <p>指数里的行业，现在处在周期的哪一段——这是判断「便宜是机会还是陷阱」的关键一步</p>
+  <div class="meta">数据截止：行业估值分位 2026-12-02 · 盈利数据 2026 年三季报（截至 2026-11-03 前后） · 报告日期 2026-12-02</div>
+</div></header>
+
+<div class="wrap">
+
+<div class="crumb">
+  <a href="./价值投资ETF·选股规则.html">价值投资指数 · 逐一分析</a> › 行业周期专项 › <span class="cur">行业周期分析</span>
+</div>
+
+<h2 id="s00"><span class="num">00</span>报告体系目录</h2>
+<div class="cards">
+  <div class="card"><div class="t">① 本报告位置</div><div class="v" style="font-size:17px">第 3 层 · 行业专项</div><div class="n">独立于指数逐个分析</div><div class="d">主报告讲「指数怎么挑、现在贵不贵」，本报告讲「行业在周期哪一段」。</div></div>
+  <div class="card"><div class="t">② 上级报告</div><div class="v" style="font-size:16px">价值投资指数 · 逐一分析</div><div class="n">5 个指数 · 9 章</div><div class="d">红利低波、价值100、国证自由现金流、中证800与全指自由现金流。</div></div>
+  <div class="card"><div class="t">③ 核心问题</div><div class="v" style="font-size:17px">贵还是便宜，取决于周期</div><div class="n">周期底部的行业</div><div class="d">估值便宜往往不是机会，因为利润还没起来。</div></div>
+</div>
+<div class="box">
+  <p>本报告的所有结论都基于公开数据与行业研报，不构成买卖建议。周期位置是定性判断，每个行业都列出判断依据（A 盈利水平 / B 估值水平 / C 边际方向三列），可逐条复核。</p>
+</div>
+
+<h2 id="s01"><span class="num">01</span>这份报告回答什么</h2>
+<p class="sub">一章只讲一件事：这份报告的边界在哪。</p>
+<div class="cards">
+  <div class="card"><div class="t">① 回答</div><div class="v" style="font-size:17px">周期位置</div><div class="n">行业盈利在周期的哪一段</div><div class="d">每个行业给出：现在在哪、往哪走、结论是什么。</div></div>
+  <div class="card"><div class="t">② 不回答</div><div class="v" style="font-size:17px">选哪只股票</div><div class="n">个股层面不在范围内</div><div class="d">本报告只到行业层面，成份股分析见各指数章。</div></div>
+  <div class="card"><div class="t">③ 覆盖</div><div class="v">23 个行业</div><div class="n">国证价值100 全部行业</div><div class="d">并附五指数行业普遍性横向对照。</div></div>
+</div>
+
+<h2 id="s02"><span class="num">02</span>周期位置怎么判断</h2>
+<p class="sub">这一节只讲方法：凭什么说一个行业在周期的哪一段。</p>
+<div class="box">
+  <h4>三个维度，缺一不可</h4>
+  <p>判断一个行业在周期哪一段，用三个维度交叉验证，<strong>而不是只看利润涨跌</strong>：</p>
+  <ul>
+    <li><strong>A 盈利水平</strong>——利润同比是高位、接近零还是转负亏损？这是「现在在哪」。</li>
+    <li><strong>B 估值水平</strong>——PE-TTM 与 PB 的历史百分位。这是「市场预期到哪了」，分位低说明市场已经在定价盈利会变差。</li>
+    <li><strong>C 边际方向</strong>——利润增速的环比变化方向、关键商品价格的走势。这是「往哪走」，<strong>底部必须有 C 指向改善，否则只是「跌到一半」</strong>。</li>
+  </ul>
+  <p><strong>关键区分：「估值低」不等于「周期底部」。</strong>只有 A 显示盈利已接近最差、且 C 显示边际改善或已企稳，才判为周期底部。B 低只说明便宜——市场预期它盈利要回落时，估值分位同样会很低，这恰恰是<strong>风险信号</strong>。</p>
+  <p class="muted" style="margin-top:6px">数据来源：PE/PB 历史百分位取自乐咕乐股「申万行业滚动/静态市盈率、市净率、股息率」一览表（2026-12-02，剔除亏损股的市值加权口径）；盈利数据取自 Wind 三季报汇总与各券商 2026Q3 行业总结（截至 2026-11-03 前后）。</p>
+</div>
+<div class="box warn">
+  <h4>一个反例，说明为什么不能只看利润</h4>
+  <p>有色金属 2026 年前三季利润 <strong>+70%</strong>，看起来是景气高点；但它的 PE 历史分位只有 <strong>0.55%</strong>——12 年最低区间。市场在定价「利润要塌下来」。而 11 月沪铜单周跌 12.13%、沪铝跌 5.45%，印证了这个预期。</p>
+  <p>反过来，钢铁 Q3 利润由盈转亏、19 家钢企亏损，PE 分位却高达 69.8%——因为利润太薄，PE 失真，这时要看 PB（分位仅 14.6%）。<strong>周期股上，PB 往往比 PE 更可靠。</strong></p>
+</div>
+
+<h2 id="s03"><span class="num">03</span>价值100 的行业周期位置</h2>
+<p class="sub">以国证价值100 为样本（23 个申万一级行业全覆盖），因为它的行业分布最集中、周期暴露最明显。</p>
+<div class="cards">
+  <div class="card"><div class="t">① 真正在底部</div><div class="v good">钢铁 · 建筑材料</div><div class="n">合计权重 4.24%</div><div class="d">Q3 由盈转亏、PB 低于 1 倍——但 C 维度还没转好。</div></div>
+  <div class="card"><div class="t">② 最大的变量</div><div class="v">家电 20.72%</div><div class="n">A 差 / B 中低 / C 改善</div><div class="d">利润连降三季，但铜铝回落、Q4 低基数，成本端开始松动。</div></div>
+  <div class="card"><div class="t">③ 最容易被误读的</div><div class="v warn">有色 7.21%</div><div class="n">PE 分位仅 0.55%</div><div class="d">估值在 12 年最低，但利润增速在降——这不是底部，是顶部信号。</div></div>
+</div>
+<div class="chart">
+  <p class="ct">各行业权重、估值分位与周期位置</p>
+  <p class="cs">条长＝该行业在国证价值100 中的权重；右侧＝PE/PB 历史百分位；颜色＝周期位置</p>
+  <svg viewBox="0 0 1000 706" style="width:100%;height:auto" xmlns="http://www.w3.org/2000/svg"><text x="118" y="21" text-anchor="end" font-size="11.5" fill="#3d4a57">银行</text><rect x="128" y="8" width="430.0" height="16" fill="#7c3aed" rx="3"/><text x="566.0" y="20" font-size="11" fill="#12181f">21.74%</text><text x="990" y="20" text-anchor="end" font-size="9.5" fill="#6b7885">PE99% PB49%</text><text x="118" y="51" text-anchor="end" font-size="11.5" fill="#3d4a57">家用电器</text><rect x="128" y="38" width="409.8" height="16" fill="#0f766e" rx="3"/><text x="545.8" y="50" font-size="11" fill="#12181f">20.72%</text><text x="990" y="50" text-anchor="end" font-size="9.5" fill="#6b7885">PE45% PB26%</text><text x="118" y="81" text-anchor="end" font-size="11.5" fill="#3d4a57">汽车</text><rect x="128" y="68" width="192.5" height="16" fill="#b45309" rx="3"/><text x="328.5" y="80" font-size="11" fill="#12181f">9.73%</text><text x="990" y="80" text-anchor="end" font-size="9.5" fill="#6b7885">PE52% PB14%</text><text x="118" y="111" text-anchor="end" font-size="11.5" fill="#3d4a57">有色金属</text><rect x="128" y="98" width="142.6" height="16" fill="#b91c1c" rx="3"/><text x="278.6" y="110" font-size="11" fill="#12181f">7.21%</text><text x="990" y="110" text-anchor="end" font-size="9.5" fill="#6b7885">PE1% PB29%</text><text x="118" y="141" text-anchor="end" font-size="11.5" fill="#3d4a57">交通运输</text><rect x="128" y="128" width="91.0" height="16" fill="#9fb3c6" rx="3"/><text x="227.0" y="140" font-size="11" fill="#12181f">4.60%</text><text x="990" y="140" text-anchor="end" font-size="9.5" fill="#6b7885">PE26% PB5%</text><text x="118" y="171" text-anchor="end" font-size="11.5" fill="#3d4a57">通信</text><rect x="128" y="158" width="88.6" height="16" fill="#9fb3c6" rx="3"/><text x="224.6" y="170" font-size="11" fill="#12181f">4.48%</text><text x="990" y="170" text-anchor="end" font-size="9.5" fill="#6b7885">PE29% PB47%</text><text x="118" y="201" text-anchor="end" font-size="11.5" fill="#3d4a57">建筑装饰</text><rect x="128" y="188" width="86.6" height="16" fill="#b45309" rx="3"/><text x="222.6" y="200" font-size="11" fill="#12181f">4.38%</text><text x="990" y="200" text-anchor="end" font-size="9.5" fill="#6b7885">PE66% PB0%</text><text x="118" y="231" text-anchor="end" font-size="11.5" fill="#3d4a57">钢铁</text><rect x="128" y="218" width="66.7" height="16" fill="#15803d" rx="3"/><text x="202.7" y="230" font-size="11" fill="#12181f">3.37%</text><text x="990" y="230" text-anchor="end" font-size="9.5" fill="#6b7885">PE70% PB15%</text><text x="118" y="261" text-anchor="end" font-size="11.5" fill="#3d4a57">基础化工</text><rect x="128" y="248" width="66.1" height="16" fill="#b91c1c" rx="3"/><text x="202.1" y="260" font-size="11" fill="#12181f">3.34%</text><text x="990" y="260" text-anchor="end" font-size="9.5" fill="#6b7885">PE18% PB16%</text><text x="118" y="291" text-anchor="end" font-size="11.5" fill="#3d4a57">公用事业</text><rect x="128" y="278" width="58.2" height="16" fill="#9fb3c6" rx="3"/><text x="194.2" y="290" font-size="11" fill="#12181f">2.94%</text><text x="990" y="290" text-anchor="end" font-size="9.5" fill="#6b7885">PE77% PB28%</text><text x="118" y="321" text-anchor="end" font-size="11.5" fill="#3d4a57">机械设备</text><rect x="128" y="308" width="49.8" height="16" fill="#9fb3c6" rx="3"/><text x="185.8" y="320" font-size="11" fill="#12181f">2.52%</text><text x="990" y="320" text-anchor="end" font-size="9.5" fill="#6b7885">PE63% PB62%</text><text x="118" y="351" text-anchor="end" font-size="11.5" fill="#3d4a57">医药生物</text><rect x="128" y="338" width="48.7" height="16" fill="#3f9c8f" rx="3"/><text x="184.7" y="350" font-size="11" fill="#12181f">2.46%</text><text x="990" y="350" text-anchor="end" font-size="9.5" fill="#6b7885">PE12% PB10%</text><text x="118" y="381" text-anchor="end" font-size="11.5" fill="#3d4a57">纺织服饰</text><rect x="128" y="368" width="44.1" height="16" fill="#3f9c8f" rx="3"/><text x="180.1" y="380" font-size="11" fill="#12181f">2.23%</text><text x="990" y="380" text-anchor="end" font-size="9.5" fill="#6b7885">PE35% PB11%</text><text x="118" y="411" text-anchor="end" font-size="11.5" fill="#3d4a57">石油石化</text><rect x="128" y="398" width="43.7" height="16" fill="#b91c1c" rx="3"/><text x="179.7" y="410" font-size="11" fill="#12181f">2.21%</text><text x="990" y="410" text-anchor="end" font-size="9.5" fill="#6b7885">PE32% PB54%</text><text x="118" y="441" text-anchor="end" font-size="11.5" fill="#3d4a57">传媒</text><rect x="128" y="428" width="32.2" height="16" fill="#9fb3c6" rx="3"/><text x="168.2" y="440" font-size="11" fill="#12181f">1.63%</text><text x="990" y="440" text-anchor="end" font-size="9.5" fill="#6b7885">PE29% PB10%</text><text x="118" y="471" text-anchor="end" font-size="11.5" fill="#3d4a57">轻工制造</text><rect x="128" y="458" width="23.7" height="16" fill="#3f9c8f" rx="3"/><text x="159.7" y="470" font-size="11" fill="#12181f">1.20%</text><text x="990" y="470" text-anchor="end" font-size="9.5" fill="#6b7885">PE27% PB20%</text><text x="118" y="501" text-anchor="end" font-size="11.5" fill="#3d4a57">商贸零售</text><rect x="128" y="488" width="22.7" height="16" fill="#9fb3c6" rx="3"/><text x="158.7" y="500" font-size="11" fill="#12181f">1.15%</text><text x="990" y="500" text-anchor="end" font-size="9.5" fill="#6b7885">PE17% PB13%</text><text x="118" y="531" text-anchor="end" font-size="11.5" fill="#3d4a57">电力设备</text><rect x="128" y="518" width="22.2" height="16" fill="#3f9c8f" rx="3"/><text x="158.2" y="530" font-size="11" fill="#12181f">1.12%</text><text x="990" y="530" text-anchor="end" font-size="9.5" fill="#6b7885">PE7% PB19%</text><text x="118" y="561" text-anchor="end" font-size="11.5" fill="#3d4a57">环保</text><rect x="128" y="548" width="18.0" height="16" fill="#3f9c8f" rx="3"/><text x="154.0" y="560" font-size="11" fill="#12181f">0.91%</text><text x="990" y="560" text-anchor="end" font-size="9.5" fill="#6b7885">PE2% PB0%</text><text x="118" y="591" text-anchor="end" font-size="11.5" fill="#3d4a57">煤炭</text><rect x="128" y="578" width="17.8" height="16" fill="#b45309" rx="3"/><text x="153.8" y="590" font-size="11" fill="#12181f">0.90%</text><text x="990" y="590" text-anchor="end" font-size="9.5" fill="#6b7885">PE64% PB61%</text><text x="118" y="621" text-anchor="end" font-size="11.5" fill="#3d4a57">建筑材料</text><rect x="128" y="608" width="17.2" height="16" fill="#15803d" rx="3"/><text x="153.2" y="620" font-size="11" fill="#12181f">0.87%</text><text x="990" y="620" text-anchor="end" font-size="9.5" fill="#6b7885">PE82% PB29%</text><text x="118" y="651" text-anchor="end" font-size="11.5" fill="#3d4a57">计算机</text><rect x="128" y="638" width="3.8" height="16" fill="#9fb3c6" rx="3"/><text x="139.8" y="650" font-size="11" fill="#12181f">0.19%</text><text x="990" y="650" text-anchor="end" font-size="9.5" fill="#6b7885">PE8% PB14%</text><text x="118" y="681" text-anchor="end" font-size="11.5" fill="#3d4a57">食品饮料</text><rect x="128" y="668" width="2.4" height="16" fill="#9fb3c6" rx="3"/><text x="138.4" y="680" font-size="11" fill="#12181f">0.12%</text><text x="990" y="680" text-anchor="end" font-size="9.5" fill="#6b7885">PE23% PB15%</text></svg>
+  <p class="cap">口径：权重为 Wind 指数成份股权重（2026-12-02，申万一级）；PE/PB 分位取自乐咕乐股（2026-12-02）；周期位置为三维判据综合判断。完整数据见 data/价值100_行业周期位置.csv 与 data/sw_industry_valuation_percentile.csv。</p>
+</div>
+<p class="lab">周期底部 · 盈利已到底 · 2 个行业 · 合计 4.24%</p>
+<table>
+  <thead><tr><th class="l">行业</th><th class="l">权重</th><th class="l">PE-TTM</th><th class="l">PE 分位</th><th class="l">PB 分位</th><th class="l">A 盈利水平</th><th class="l">B 估值水平</th><th class="l">C 边际方向</th><th class="l">结论</th></tr></thead>
+  <tbody>
+    <tr><td class="l"></td><td>3.37%</td><td>20.1</td><td>69.8%</td><td>14.6%</td><td class="l">差（前三季 −93.8%，Q3 由盈转亏）</td><td class="l">PB 14.6% 低位，PE 69.8% 偏高（利润太薄导致 PE 失真）</td><td class="l">仍偏弱：Q4 吨钢利润预计弱于 Q3</td><td class="l"><span class="tag" style="background:#15803d1a;color:#15803d;border:1px solid #15803d55">周期底部</span></td></tr>
+    <tr><td class="l"></td><td>0.87%</td><td>23.4</td><td>81.6%</td><td>29.0%</td><td class="l">差（水泥前三季 −78.12%，建材 45 家亏损）</td><td class="l">PE 81.6% 偏高、PB 29.0%（同样受利润薄影响）</td><td class="l">水泥价格仍在低位，未见回升</td><td class="l"><span class="tag" style="background:#15803d1a;color:#15803d;border:1px solid #15803d55">周期底部</span></td></tr>
+  </tbody>
+</table>
+
+<p class="lab">接近底部 · 拐点待验证 · 6 个行业 · 合计 28.64%</p>
+<table>
+  <thead><tr><th class="l">行业</th><th class="l">权重</th><th class="l">PE-TTM</th><th class="l">PE 分位</th><th class="l">PB 分位</th><th class="l">A 盈利水平</th><th class="l">B 估值水平</th><th class="l">C 边际方向</th><th class="l">结论</th></tr></thead>
+  <tbody>
+    <tr><td class="l"></td><td>20.72%</td><td>16.2</td><td>45.4%</td><td>25.5%</td><td class="l">差（前三季 −8.4%，Q3 −12.7%，降幅在扩大）</td><td class="l">PE 45.4%、PB 25.5% 中低位</td><td class="l">改善中：铜铝 11 月回落、Q4 低基数 + 外销排产 +16%</td><td class="l"><span class="tag" style="background:#0f766e1a;color:#0f766e;border:1px solid #0f766e55">接近底部</span></td></tr>
+    <tr><td class="l"></td><td>2.46%</td><td>25.4</td><td>11.7%</td><td>10.4%</td><td class="l">分化（CXO 景气回暖，传统药企仍承压）</td><td class="l">PE 11.7%、PB 10.4% 低位</td><td class="l">CXO 在手订单增长、上调指引</td><td class="l"><span class="tag" style="background:#3f9c8f1a;color:#3f9c8f;border:1px solid #3f9c8f55">底部区域</span></td></tr>
+    <tr><td class="l"></td><td>2.23%</td><td>19.5</td><td>34.6%</td><td>11.3%</td><td class="l">弱</td><td class="l">PE 34.6%、PB 11.3% 低位</td><td class="l">成交热度升温、出口链较强</td><td class="l"><span class="tag" style="background:#3f9c8f1a;color:#3f9c8f;border:1px solid #3f9c8f55">底部区域</span></td></tr>
+    <tr><td class="l"></td><td>1.20%</td><td>21.1</td><td>26.7%</td><td>19.7%</td><td class="l">很差（家居前三季收入 −10.5%、归母 −49.9%）</td><td class="l">PE 26.7%、PB 19.7% 低位</td><td class="l">未见改善</td><td class="l"><span class="tag" style="background:#3f9c8f1a;color:#3f9c8f;border:1px solid #3f9c8f55">底部区域（家居）</span></td></tr>
+    <tr><td class="l"></td><td>1.12%</td><td>20.1</td><td>7.4%</td><td>18.6%</td><td class="l">分化</td><td class="l">PE 7.4%、PB 18.6% 极低位</td><td class="l">主动补库存方向之一</td><td class="l"><span class="tag" style="background:#3f9c8f1a;color:#3f9c8f;border:1px solid #3f9c8f55">底部区域</span></td></tr>
+    <tr><td class="l"></td><td>0.91%</td><td>16.0</td><td>1.6%</td><td>0.5%</td><td class="l">弱（成本刚性放大利润压力）</td><td class="l">PE 1.65%、PB 0.49% 极低位</td><td class="l">未见改善</td><td class="l"><span class="tag" style="background:#3f9c8f1a;color:#3f9c8f;border:1px solid #3f9c8f55">底部区域</span></td></tr>
+  </tbody>
+</table>
+
+<p class="lab">盈利下行 · 还没到底 · 2 个行业 · 合计 14.11%</p>
+<table>
+  <thead><tr><th class="l">行业</th><th class="l">权重</th><th class="l">PE-TTM</th><th class="l">PE 分位</th><th class="l">PB 分位</th><th class="l">A 盈利水平</th><th class="l">B 估值水平</th><th class="l">C 边际方向</th><th class="l">结论</th></tr></thead>
+  <tbody>
+    <tr><td class="l"></td><td>9.73%</td><td>21.2</td><td>51.9%</td><td>13.9%</td><td class="l">很差（行业归母同比 −70.75%）</td><td class="l">PE 51.9%、PB 13.9% 中位</td><td class="l">仍在恶化：9 月产量降幅扩大</td><td class="l"><span class="tag" style="background:#b453091a;color:#b45309;border:1px solid #b4530955">盈利下行中</span></td></tr>
+    <tr><td class="l"></td><td>4.38%</td><td>10.6</td><td>65.8%</td><td>0.3%</td><td class="l">很差（前三季 −30.0%，Q3 −41.2% 且降幅扩大）</td><td class="l">PE 65.8%、PB 0.32%（破净极值）</td><td class="l">未见改善信号</td><td class="l"><span class="tag" style="background:#b453091a;color:#b45309;border:1px solid #b4530955">盈利深度下行</span></td></tr>
+  </tbody>
+</table>
+
+<p class="lab">盈利高位 · 估值已隐含回落 · 3 个行业 · 合计 12.76%</p>
+<table>
+  <thead><tr><th class="l">行业</th><th class="l">权重</th><th class="l">PE-TTM</th><th class="l">PE 分位</th><th class="l">PB 分位</th><th class="l">A 盈利水平</th><th class="l">B 估值水平</th><th class="l">C 边际方向</th><th class="l">结论</th></tr></thead>
+  <tbody>
+    <tr><td class="l"></td><td>7.21%</td><td>12.0</td><td>0.6%</td><td>29.1%</td><td class="l">很高（前三季 +70%，Q3 单季降到 +40%）</td><td class="l">PE 0.55%（12年最低区间）、PB 29.1%</td><td class="l">已转弱：11 月沪铜单周 −12.13%、沪铝 −5.45%</td><td class="l"><span class="tag" style="background:#b91c1c1a;color:#b91c1c;border:1px solid #b91c1c55">盈利高位·价格回落</span></td></tr>
+    <tr><td class="l"></td><td>3.34%</td><td>18.1</td><td>18.2%</td><td>16.4%</td><td class="l">高（前三季 +25.2%，毛利率 +1pct）</td><td class="l">PE 18.2%、PB 16.4% 低位</td><td class="l">继续改善：25/34 子行业毛利率提升</td><td class="l"><span class="tag" style="background:#b91c1c1a;color:#b91c1c;border:1px solid #b91c1c55">景气上行</span></td></tr>
+    <tr><td class="l"></td><td>2.21%</td><td>12.2</td><td>32.2%</td><td>54.1%</td><td class="l">高（前三季 +30%，靠原油 60→100 美元）</td><td class="l">PE 32.2%、PB 54.1%</td><td class="l">取决于油价，2027 年基数极高</td><td class="l"><span class="tag" style="background:#b91c1c1a;color:#b91c1c;border:1px solid #b91c1c55">盈利高位·价格回落</span></td></tr>
+  </tbody>
+</table>
+
+<p class="lab">平稳 / 稳态非周期 · 10 个行业 · 合计 40.27%</p>
+<table>
+  <thead><tr><th class="l">行业</th><th class="l">权重</th><th class="l">PE-TTM</th><th class="l">PE 分位</th><th class="l">PB 分位</th><th class="l">A 盈利水平</th><th class="l">B 估值水平</th><th class="l">C 边际方向</th><th class="l">结论</th></tr></thead>
+  <tbody>
+    <tr><td class="l"></td><td>21.74%</td><td>7.9</td><td>98.5%</td><td>49.0%</td><td class="l">平稳（前三季 +4%）</td><td class="l">PE 98.5% 极高分位、PB 49.1%</td><td class="l">净息差仍缓慢下行、坏账未抬头</td><td class="l"><span class="tag" style="background:#7c3aed1a;color:#7c3aed;border:1px solid #7c3aed55">稳态·非周期</span></td></tr>
+    <tr><td class="l"></td><td>4.60%</td><td>13.3</td><td>25.6%</td><td>4.6%</td><td class="l">平稳（盈利预期上修）</td><td class="l">PE 25.6%、PB 4.6% 低位</td><td class="l">稳定</td><td class="l"><span class="tag" style="background:#9fb3c61a;color:#9fb3c6;border:1px solid #9fb3c655">平稳</span></td></tr>
+    <tr><td class="l"></td><td>4.48%</td><td>23.2</td><td>29.4%</td><td>47.4%</td><td class="l">平稳（盈利预期上修）</td><td class="l">PE 29.4%、PB 47.4%</td><td class="l">稳定</td><td class="l"><span class="tag" style="background:#9fb3c61a;color:#9fb3c6;border:1px solid #9fb3c655">平稳</span></td></tr>
+    <tr><td class="l"></td><td>2.94%</td><td>22.8</td><td>76.6%</td><td>28.3%</td><td class="l">平稳（煤价回落利好成本，电价未改善）</td><td class="l">PE 76.6% 偏高、PB 28.3%</td><td class="l">平稳</td><td class="l"><span class="tag" style="background:#9fb3c61a;color:#9fb3c6;border:1px solid #9fb3c655">平稳</span></td></tr>
+    <tr><td class="l"></td><td>2.52%</td><td>31.6</td><td>62.7%</td><td>62.1%</td><td class="l">弱（收入 +10%、毛利 +12%、净利 <+4%）</td><td class="l">PE 62.7%、PB 62.1%</td><td class="l">财务费用高企吞噬利润</td><td class="l"><span class="tag" style="background:#9fb3c61a;color:#9fb3c6;border:1px solid #9fb3c655">收入增利润不增</span></td></tr>
+    <tr><td class="l"></td><td>1.63%</td><td>23.3</td><td>29.3%</td><td>10.5%</td><td class="l">平稳（出版发行类为主）</td><td class="l">PE 29.3%、PB 10.5% 低位</td><td class="l">平稳</td><td class="l"><span class="tag" style="background:#9fb3c61a;color:#9fb3c6;border:1px solid #9fb3c655">平稳</span></td></tr>
+    <tr><td class="l"></td><td>1.15%</td><td>19.4</td><td>16.9%</td><td>13.3%</td><td class="l">平稳</td><td class="l">PE 16.9%、PB 13.3% 低位</td><td class="l">平稳</td><td class="l"><span class="tag" style="background:#9fb3c61a;color:#9fb3c6;border:1px solid #9fb3c655">平稳</span></td></tr>
+    <tr><td class="l"></td><td>0.90%</td><td>15.8</td><td>63.7%</td><td>60.8%</td><td class="l">高（前三季 +20%，Q3 单季更快）</td><td class="l">PE 63.7%、PB 60.8% 偏高</td><td class="l">煤价随油价走强</td><td class="l"><span class="tag" style="background:#b453091a;color:#b45309;border:1px solid #b4530955">盈利偏高</span></td></tr>
+    <tr><td class="l"></td><td>0.19%</td><td>36.6</td><td>8.3%</td><td>14.2%</td><td class="l">平稳</td><td class="l">PE 8.3%、PB 14.2% 低位</td><td class="l">平稳</td><td class="l"><span class="tag" style="background:#9fb3c61a;color:#9fb3c6;border:1px solid #9fb3c655">平稳</span></td></tr>
+    <tr><td class="l"></td><td>0.12%</td><td>22.4</td><td>22.7%</td><td>15.0%</td><td class="l">平稳</td><td class="l">PE 22.7%、PB 15.0% 低位</td><td class="l">平稳</td><td class="l"><span class="tag" style="background:#9fb3c61a;color:#9fb3c6;border:1px solid #9fb3c655">平稳</span></td></tr>
+  </tbody>
+</table>
+
+
+<div class="box warn">
+  <h4>三个要提醒的点</h4>
+  <p><strong>一、底部行业权重不大。</strong>真正处在周期底部特征的是钢铁（3.37%）和建筑材料（0.87%），合计不到 5%。指数的大头是银行和家电——银行是稳态不是周期，家电是「盈利已到底、拐点待验证」。所以这个指数当前<strong>不是「买在周期底部」的组合</strong>，而是「买在便宜+稳」。</p>
+  <p><strong>二、家电是最大的变量。</strong>它占 20.72%，Q3 归母净利润同比 −12.7%、毛利率同比降 1.09pct，是明确的下滑。但铜、铝 11 月已从高位回落（长江现货铜 11 月 18 日 10.78 万元/吨，较 9 月高点跌 3.5%），成本端开始松动；11-12 月外销排产同比 +16%、+12.9%。机构共识是「Q4 边际改善」，但对「拐点是否已至」有分歧——<strong>需要跟踪三件事：空调内销增速能否转正、毛利率能否止跌、汇兑损失能否收窄</strong>。</p>
+  <p><strong>三、有色的低估值是警告，不是机会。</strong>它的 PE 分位只有 0.55%，是 12 年最低区间，看起来「便宜到不行」。但把它和盈利放一起看：前三季利润 +70%、Q3 单季增速已从七成降到四成，11 月沪铜单周跌 12.13%、沪铝跌 5.45%。<strong>低 PE 分位是市场在定价「利润要塌下来」</strong>——等利润真塌了，PE 会瞬间变高。这就是周期股最容易踩的坑：<strong>利润在高位时 PE 最低</strong>。</p>
+</div>
+<div class="box">
+  <p><strong>怎么用这个结论</strong>：如果买价值100 的理由是「便宜」，那要清楚便宜来自哪里——银行（21.7%）的便宜是<strong>稳态的低估值</strong>（虽然 PE 分位 98.5% 很高，但那是市场偏好抬升带来的重估，不是周期风险），家电（20.7%）的便宜是<strong>利润跌下来的结果</strong>，钢铁建材（4.2%）的便宜是<strong>真的周期底部</strong>。前两者不需要等反转，第三者要等盈利回升才见效。</p>
+</div>
+
+<h2 id="s04"><span class="num">04</span>行业在价值指数体系中的普遍性</h2>
+<p class="sub">这一节把五个价值指数的行业权重叠在一起看：哪些行业是整个价值指数体系的共同暴露。</p>
+<div class="chart">
+  <p class="ct">五个价值指数的行业权重合计（前 15）</p>
+  <p class="cs">条长＝该行业在五个指数中的权重直接相加；右侧＝出现在几个指数里</p>
+  <svg viewBox="0 0 1000 794" style="width:100%;height:auto" xmlns="http://www.w3.org/2000/svg"><text x="112" y="18" text-anchor="end" font-size="11.5" fill="#3d4a57">银行</text><rect x="122" y="6" width="380.0" height="14" fill="#1b3a5c" rx="3"/><text x="510.0" y="17" font-size="10.5" fill="#12181f">76.3%</text><text x="990" y="17" text-anchor="end" font-size="9.5" fill="#6b7885">2/5 个指数</text><text x="112" y="44" text-anchor="end" font-size="11.5" fill="#3d4a57">汽车</text><rect x="122" y="32" width="283.9" height="14" fill="#1b3a5c" rx="3"/><text x="413.9" y="43" font-size="10.5" fill="#12181f">57.0%</text><text x="990" y="43" text-anchor="end" font-size="9.5" fill="#6b7885">4/5 个指数</text><text x="112" y="70" text-anchor="end" font-size="11.5" fill="#3d4a57">家用电器</text><rect x="122" y="58" width="239.6" height="14" fill="#1b3a5c" rx="3"/><text x="369.6" y="69" font-size="10.5" fill="#12181f">48.1%</text><text x="990" y="69" text-anchor="end" font-size="9.5" fill="#6b7885">5/5 个指数</text><text x="112" y="96" text-anchor="end" font-size="11.5" fill="#3d4a57">石油石化</text><rect x="122" y="84" width="185.8" height="14" fill="#1b3a5c" rx="3"/><text x="315.8" y="95" font-size="10.5" fill="#12181f">37.3%</text><text x="990" y="95" text-anchor="end" font-size="9.5" fill="#6b7885">5/5 个指数</text><text x="112" y="122" text-anchor="end" font-size="11.5" fill="#3d4a57">通信</text><rect x="122" y="110" width="179.4" height="14" fill="#1b3a5c" rx="3"/><text x="309.4" y="121" font-size="10.5" fill="#12181f">36.0%</text><text x="990" y="121" text-anchor="end" font-size="9.5" fill="#6b7885">5/5 个指数</text><text x="112" y="148" text-anchor="end" font-size="11.5" fill="#3d4a57">有色金属</text><rect x="122" y="136" width="152.3" height="14" fill="#1b3a5c" rx="3"/><text x="282.3" y="147" font-size="10.5" fill="#12181f">30.6%</text><text x="990" y="147" text-anchor="end" font-size="9.5" fill="#6b7885">4/5 个指数</text><text x="112" y="174" text-anchor="end" font-size="11.5" fill="#3d4a57">交通运输</text><rect x="122" y="162" width="150.4" height="14" fill="#1b3a5c" rx="3"/><text x="280.4" y="173" font-size="10.5" fill="#12181f">30.2%</text><text x="990" y="173" text-anchor="end" font-size="9.5" fill="#6b7885">5/5 个指数</text><text x="112" y="200" text-anchor="end" font-size="11.5" fill="#3d4a57">电力设备</text><rect x="122" y="188" width="111.9" height="14" fill="#1b3a5c" rx="3"/><text x="241.9" y="199" font-size="10.5" fill="#12181f">22.4%</text><text x="990" y="199" text-anchor="end" font-size="9.5" fill="#6b7885">4/5 个指数</text><text x="112" y="226" text-anchor="end" font-size="11.5" fill="#3d4a57">医药生物</text><rect x="122" y="214" width="97.0" height="14" fill="#1b3a5c" rx="3"/><text x="227.0" y="225" font-size="10.5" fill="#12181f">19.5%</text><text x="990" y="225" text-anchor="end" font-size="9.5" fill="#6b7885">5/5 个指数</text><text x="112" y="252" text-anchor="end" font-size="11.5" fill="#3d4a57">食品饮料</text><rect x="122" y="240" width="82.0" height="14" fill="#1b3a5c" rx="3"/><text x="212.0" y="251" font-size="10.5" fill="#12181f">16.5%</text><text x="990" y="251" text-anchor="end" font-size="9.5" fill="#6b7885">4/5 个指数</text><text x="112" y="278" text-anchor="end" font-size="11.5" fill="#3d4a57">钢铁</text><rect x="122" y="266" width="80.0" height="14" fill="#1b3a5c" rx="3"/><text x="210.0" y="277" font-size="10.5" fill="#12181f">16.1%</text><text x="990" y="277" text-anchor="end" font-size="9.5" fill="#6b7885">5/5 个指数</text><text x="112" y="304" text-anchor="end" font-size="11.5" fill="#3d4a57">建筑装饰</text><rect x="122" y="292" width="77.4" height="14" fill="#1b3a5c" rx="3"/><text x="207.4" y="303" font-size="10.5" fill="#12181f">15.5%</text><text x="990" y="303" text-anchor="end" font-size="9.5" fill="#6b7885">4/5 个指数</text><text x="112" y="330" text-anchor="end" font-size="11.5" fill="#3d4a57">基础化工</text><rect x="122" y="318" width="66.7" height="14" fill="#1b3a5c" rx="3"/><text x="196.7" y="329" font-size="10.5" fill="#12181f">13.4%</text><text x="990" y="329" text-anchor="end" font-size="9.5" fill="#6b7885">5/5 个指数</text><text x="112" y="356" text-anchor="end" font-size="11.5" fill="#3d4a57">传媒</text><rect x="122" y="344" width="66.6" height="14" fill="#1b3a5c" rx="3"/><text x="196.6" y="355" font-size="10.5" fill="#12181f">13.4%</text><text x="990" y="355" text-anchor="end" font-size="9.5" fill="#6b7885">5/5 个指数</text><text x="112" y="382" text-anchor="end" font-size="11.5" fill="#3d4a57">煤炭</text><rect x="122" y="370" width="56.8" height="14" fill="#1b3a5c" rx="3"/><text x="186.8" y="381" font-size="10.5" fill="#12181f">11.4%</text><text x="990" y="381" text-anchor="end" font-size="9.5" fill="#6b7885">4/5 个指数</text></svg>
+  <p class="cap">口径：五个指数同一行业的权重直接相加，不同指数间存在重复成分，<strong>不是组合权重</strong>，仅用于看行业在价值指数体系中的普遍性。数据见 data/五指数_行业权重汇总.csv。</p>
+</div>
+<div class="cards">
+  <div class="card"><div class="t">① 共同底仓</div><div class="v">家电 · 通信 · 交通运输</div><div class="n">5 个指数全都有</div><div class="d">家电合计 48.09%，是价值指数体系最普遍的暴露。</div></div>
+  <div class="card"><div class="t">② 分化最明显</div><div class="v" style="font-size:18px">银行 vs 有色</div><div class="n">银行只见于 2 个，合计却 76.26%</div><div class="d">红利低波与价值100 重仓银行，自由现金流系则完全排除。</div></div>
+  <div class="card"><div class="t">③ 周期暴露</div><div class="v warn">有色 30.57%</div><div class="n">4 个指数有，13 只成份股</div><div class="d">价值100 与中证800 权重最高，也最需要盯商品价格。</div></div>
+</div>
+<div class="box">
+  <p><strong>这个横向对照的用处</strong>：当某个行业在多个指数里同时出现且权重都不低时（比如家电 48.09%），它的景气变化会同时影响多条产品线。反过来，银行在红利低波里是核心仓、在自由现金流系里则完全不存在——<strong>这是选产品时比选行业更重要的信息</strong>。</p>
+</div>
+
+<h2 id="s05"><span class="num">05</span>案例：食品饮料的利润变化</h2>
+<p class="sub">这一节用食品饮料做个完整案例：从利润曲线看到周期位置。</p>
+<div class="box">
+  <p><strong>为什么单独讲它</strong>：食品饮料在国证价值100 里只有维维股份 1 只、权重 0.12%，跟行业整体差得远；但它在中证800自由现金流指数里权重 15.19%、在中证全指里也有出现，是价值指数体系里常见的一个行业。同时它的利润曲线是这轮最完整的一次「下台阶—企稳」样本。</p>
+</div>
+<p class="lab">申万食品饮料一级行业 · 归母净利润与增速</p>
+<div class="chart">
+  <p class="ct">利润四年走势：2024 见顶，2025 深度调整</p>
+  <p class="cs">柱＝归母净利润合计（亿元，左轴）· 折线＝同比增速（右轴）· 数据日 2026-12-02</p>
+  <svg viewBox="0 0 1000 340" style="width:100%;height:auto" xmlns="http://www.w3.org/2000/svg"><line x1="60" y1="24.0" x2="850" y2="24.0" stroke="#e3e8ee"/><text x="52" y="28.0" text-anchor="end" font-size="11" fill="#6b7885">2,561</text><line x1="60" y1="89.5" x2="850" y2="89.5" stroke="#e3e8ee"/><text x="52" y="93.5" text-anchor="end" font-size="11" fill="#6b7885">2,263</text><line x1="60" y1="155.0" x2="850" y2="155.0" stroke="#e3e8ee"/><text x="52" y="159.0" text-anchor="end" font-size="11" fill="#6b7885">1,964</text><line x1="60" y1="220.5" x2="850" y2="220.5" stroke="#e3e8ee"/><text x="52" y="224.5" text-anchor="end" font-size="11" fill="#6b7885">1,666</text><line x1="60" y1="286.0" x2="850" y2="286.0" stroke="#e3e8ee"/><text x="52" y="290.0" text-anchor="end" font-size="11" fill="#6b7885">1,367</text><text x="52" y="16" text-anchor="end" font-size="10.5" fill="#8a95a1">亿元</text><rect x="107.4" y="201.3" width="102.7" height="84.7" fill="#1b3a5c" rx="3"/><text x="158.8" y="193.3" text-anchor="middle" font-size="12.5" font-weight="700" fill="#12181f">1,753</text><text x="158.8" y="306.0" text-anchor="middle" font-size="12" fill="#3d4a57">2022</text><rect x="304.9" y="134.7" width="102.7" height="151.3" fill="#1b3a5c" rx="3"/><text x="356.2" y="126.7" text-anchor="middle" font-size="12.5" font-weight="700" fill="#12181f">2,057</text><text x="356.2" y="306.0" text-anchor="middle" font-size="12" fill="#3d4a57">2023</text><rect x="502.4" y="109.7" width="102.7" height="176.3" fill="#1b3a5c" rx="3"/><text x="553.8" y="101.7" text-anchor="middle" font-size="12.5" font-weight="700" fill="#12181f">2,171</text><text x="553.8" y="306.0" text-anchor="middle" font-size="12" fill="#3d4a57">2024</text><rect x="699.9" y="194.3" width="102.7" height="91.7" fill="#b91c1c" rx="3"/><text x="751.2" y="186.3" text-anchor="middle" font-size="12.5" font-weight="700" fill="#12181f">1,785</text><text x="751.2" y="306.0" text-anchor="middle" font-size="12" fill="#3d4a57">2025</text><text x="868.0" y="306.0" text-anchor="middle" font-size="12" fill="#3d4a57">2026Q1</text><polyline points="356.2,66.2 553.8,125.9 751.2,248.1" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-linejoin="round"/><circle cx="356.2" cy="66.2" r="4.5" fill="#0f766e" stroke="#fff" stroke-width="1.5"/><text x="356.2" y="55.2" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f766e">+16.9%</text><circle cx="553.8" cy="125.9" r="4.5" fill="#0f766e" stroke="#fff" stroke-width="1.5"/><text x="553.8" y="114.9" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f766e">+5.6%</text><circle cx="751.2" cy="248.1" r="4.5" fill="#0f766e" stroke="#fff" stroke-width="1.5"/><text x="751.2" y="237.1" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f766e">-17.8%</text><text x="860" y="28.0" font-size="11" fill="#0f766e">+25%</text><text x="860" y="93.5" font-size="11" fill="#0f766e">+12%</text><text x="860" y="159.0" font-size="11" fill="#0f766e">+0%</text><text x="860" y="224.5" font-size="11" fill="#0f766e">-12%</text><text x="860" y="290.0" font-size="11" fill="#0f766e">-25%</text><text x="860" y="16" font-size="10.5" fill="#0f766e">同比</text><rect x="60" y="326" width="12" height="12" fill="#1b3a5c" rx="2"/><text x="77" y="336" font-size="11" fill="#3d4a57">归母净利润（亿元）</text><line x1="210" y1="332" x2="232" y2="332" stroke="#0f766e" stroke-width="2.5"/><circle cx="221" cy="332" r="4" fill="#0f766e"/><text x="238" y="336" font-size="11" fill="#3d4a57">同比增速（右轴）</text></svg>
+  <p class="cap">口径：申万食品饮料一级行业，归母净利润合计。数据来自 Wind「A股概念板块表」与万联证券行业研报，两套口径的归母净利润一致（2024 年 2170.53 vs 2169.71，差 0.04%）；营收口径略有差异（10529.78 vs 10884.71，差 3.4%），故以归母为主。序列见 data/食品饮料_行业利润.csv。</p>
+</div>
+<div class="cards">
+  <div class="card"><div class="t">① 顶在哪</div><div class="v">2024 年</div><div class="n">归母 2170.5 亿 · +5.6%</div><div class="d">增速已从 2023 年的 +16.9% 腰斩到 +5.6%。</div></div>
+  <div class="card"><div class="t">② 跌多深</div><div class="v warn">2025 −17.8%</div><div class="n">归母 1785.4 亿</div><div class="d">Q4 单季营收 −30%、净利 −46%，是全年最惨一段。</div></div>
+  <div class="card"><div class="t">③ 拐点信号</div><div class="v good">2026Q1 +3.2%</div><div class="n">营收 +3.48%、净利 +3.24%</div><div class="d">由负转正，白酒降幅从 −18.1% 收窄到 −0.69%。</div></div>
+</div>
+<p class="lab">2025 年内部严重分化：一条线收缩，一条线扩张</p>
+<div class="chart">
+  <p class="ct">细分赛道 2025 年增速</p>
+  <p class="cs">深色＝营收同比，浅色＝归母净利润同比；中线为 0%</p>
+  <svg viewBox="0 0 1000 276" style="width:100%;height:auto" xmlns="http://www.w3.org/2000/svg"><line x1="380" y1="4" x2="380" y2="268" stroke="#b6c0cb" stroke-width="1.2"/><text x="380" y="275" text-anchor="middle" font-size="10" fill="#9aa5b1">0%</text><text x="96" y="25" text-anchor="end" font-size="12.5" fill="#3d4a57">预制菜</text><rect x="380.0" y="10" width="254.8" height="14" fill="#15803d" rx="2" opacity=".9"/><text x="642.8" y="21" font-size="11" text-anchor="start" fill="#12181f">+27.3%</text><text x="388" y="38" font-size="10" fill="#c3ccd5">净利 —</text><text x="96" y="67" text-anchor="end" font-size="12.5" fill="#3d4a57">软饮料</text><rect x="380.0" y="52" width="103.3" height="14" fill="#15803d" rx="2" opacity=".9"/><text x="491.3" y="63" font-size="11" text-anchor="start" fill="#12181f">+11.1%</text><rect x="380.0" y="71" width="204.4" height="11" fill="#15803d" rx="2" opacity=".45"/><text x="592.4" y="80" font-size="10.5" text-anchor="start" fill="#3d4a57">净利 +21.9%</text><text x="96" y="109" text-anchor="end" font-size="12.5" fill="#3d4a57">零食</text><rect x="380.0" y="94" width="28.0" height="14" fill="#0f766e" rx="2" opacity=".9"/><text x="416.0" y="105" font-size="11" text-anchor="start" fill="#12181f">+3.0%</text><text x="388" y="122" font-size="10" fill="#c3ccd5">净利 —</text><text x="96" y="151" text-anchor="end" font-size="12.5" fill="#3d4a57">调味品</text><text x="388" y="147" font-size="10.5" fill="#b6c0cb">营收 —</text><text x="388" y="164" font-size="10" fill="#c3ccd5">净利 —</text><text x="96" y="193" text-anchor="end" font-size="12.5" fill="#3d4a57">乳制品</text><text x="388" y="189" font-size="10.5" fill="#b6c0cb">营收 —</text><rect x="304.3" y="197" width="75.7" height="11" fill="#b91c1c" rx="2" opacity=".45"/><text x="296.3" y="206" font-size="10.5" text-anchor="end" fill="#3d4a57">净利 -8.1%</text><text x="96" y="235" text-anchor="end" font-size="12.5" fill="#3d4a57">白酒</text><rect x="210.8" y="220" width="169.2" height="14" fill="#b91c1c" rx="2" opacity=".9"/><text x="202.8" y="231" font-size="11" text-anchor="end" fill="#12181f">-18.1%</text><rect x="155.1" y="239" width="224.9" height="11" fill="#b91c1c" rx="2" opacity=".45"/><text x="147.1" y="248" font-size="10.5" text-anchor="end" fill="#3d4a57">净利 -24.1%</text></svg>
+  <p class="cap">口径：2025 年各细分板块全年同比。预制菜 +27.3% 为市场规模增速；软饮料收入 +11.07%、净利 +21.9%；白酒营收 −18.13%、归母 −24.10%，产量 354.9 万千升、同比 −12.1%、连续第九年下滑；休闲零食市场规模 11804 亿元，增速回落至 2%~3%；乳制品净利 −8.11%。</p>
+</div>
+<div class="box">
+  <h4>怎么看这条曲线</h4>
+  <p><strong>这是一次典型的「利润下台阶」，不是衰退</strong>。2022-2024 年行业利润从 1753 亿涨到 2171 亿，2025 年跌回 1785 亿——几乎回到 2022 年的水平。跌幅主要来自白酒：它一家就贡献了 1266 亿利润、占全行业 71%，营收 −18.13%、净利 −24.10%。</p>
+  <p><strong>真正的信号在 2026Q1</strong>：行业整体营收 +3.48%、净利 +3.24%，结束了连续下滑；白酒降幅从 2025 全年的 −18.13% 收窄到 −0.69%。这是<strong>边际改善的实证</strong>，而不是靠估值便宜推断的。</p>
+  <p><strong>但修复会很不均衡</strong>：大众品这条线（软饮料 +11.07%、预制菜 +27.3%、零食 +2%~3%）本来就在增长，它们靠品类创新和渠道变革拿增量；白酒靠的是报表出清，国泰海通判断「底部特征渐明与业绩兑现之间还有距离」——价盘和库存的修复比报表慢。</p>
+  <p class="muted" style="margin-top:6px">口径说明：本节为行业整体口径，不代表任何指数的实际暴露。</p>
+</div>
+
+<h2 id="sA"><span class="num">A</span>数据来源与截止日</h2>
+<table>
+  <thead><tr><th class="l">数据项</th><th class="l">来源</th><th class="l">截止日 / 口径</th></tr></thead>
+  <tbody>
+    <tr><td class="l">行业估值分位</td><td class="l">乐咕乐股「申万行业滚动/静态市盈率、市净率、股息率」一览表</td><td class="l">2026-12-02，全 31 个申万一级行业；剔除亏损股的市值加权口径</td></tr>
+    <tr><td class="l">行业盈利数据</td><td class="l">Wind 三季报汇总（A股概念板块表）+ 各券商 2026Q3 行业总结</td><td class="l">2026 年三季报，截至 2026-11-03 前后</td></tr>
+    <tr><td class="l">行业权重</td><td class="l">Wind get_index_fundamentals（指数成份股权重）</td><td class="l">2026-12-02，申万一级；价值100 为 100 只成份股 / 23 个行业</td></tr>
+    <tr><td class="l">商品价格</td><td class="l">南京证券、华源证券有色金属周报；Mysteel 指数评述</td><td class="l">2026-11-16 至 11-29</td></tr>
+    <tr><td class="l">食品饮料利润</td><td class="l">Wind A股概念板块表 + 万联证券行业研报</td><td class="l">2022-2025 年度 + 2026Q1；归母口径两源一致</td></tr>
+    <tr><td class="l">数据文件</td><td class="l">本项目 data 目录</td><td class="l">价值100_行业周期位置、sw_industry_valuation_percentile、五指数_行业权重汇总、食品饮料_行业利润（含 CSV/JSON 双份）</td></tr>
+  </tbody>
+</table>
+
+<h2 id="sB"><span class="num">B</span>口径说明</h2>
+<div class="box warn">
+  <h4>周期位置判断的局限</h4>
+  <p>① <strong>周期位置是定性判断</strong>，依据三季报利润同比方向与幅度、毛利率变化、以及券商对供需和商品价格的描述，不构成买卖建议。</p>
+  <p>② <strong>行业口径 ≠ 指数暴露</strong>。本报告以国证价值100 为样本分析周期位置，但价值100 只是五个价值指数之一。判断某个具体产品的周期风险，要看它自己成份股的行业分布。</p>
+  <p>③ <strong>PE 在周期底会失真</strong>。利润接近零时 PE 会变得很高（钢铁 69.8%），此时应看 PB（14.6%）。本报告已在 B 维度同时给出 PE 与 PB。</p>
+  <p>④ <strong>盈利数据是季报口径</strong>，有一到两个月的滞后；2026Q1 数据截至 2026-11-03 前后，与报告日存在时间差。</p>
+</div>
+<div class="box">
+  <p><strong>与主报告的关系</strong>：指数的估值温度、编制规则、成份股与调样历史，见 <a href="./价值投资ETF·选股规则.html">价值投资指数 · 逐一分析</a>。本报告只回答「行业在周期哪一段」这一个问题，两份报告互不重复。</p>
+</div>
+
+<footer>
+  <p><strong>免责声明</strong>：本报告基于公开数据与公开行业研报，仅供参考，不构成投资建议。市场有风险，投资需谨慎。任何投资决策应结合个人风险承受能力、资金状况和投资目标独立判断，必要时咨询持牌专业机构。过往表现不预示未来收益。</p>
+  <p>项目：A股股票投资研究 · 价值指数行业周期专项 · 第 3 层 · 生成于 2026-12-02</p>
+</footer>
+
+</div></body></html>

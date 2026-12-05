@@ -1,0 +1,636 @@
+{
+  "source": "Wind 指数成份股历史快照（4 期：2022-12-19 / 2023-12-18 / 2024-12-16 / 2025-12-15）",
+  "note": "times=公司出现在几期名单中；periods=1/2/3/4 分别对应四个快照日",
+  "distribution": {
+    "4": 17,
+    "3": 8,
+    "2": 29,
+    "1": 50
+  },
+  "rows": [
+    {
+      "name": "中信银行",
+      "wind_code": "601998",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "中国建筑",
+      "wind_code": "601668",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "中国石油",
+      "wind_code": "601857",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "中国银行",
+      "wind_code": "601988",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "交通银行",
+      "wind_code": "601328",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "农业银行",
+      "wind_code": "601288",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "华夏银行",
+      "wind_code": "600015",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "南京银行",
+      "wind_code": "601009",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "安徽建工",
+      "wind_code": "600502",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "山东高速",
+      "wind_code": "600350",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "工商银行",
+      "wind_code": "601398",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "建设银行",
+      "wind_code": "601939",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "成都银行",
+      "wind_code": "601838",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "江苏银行",
+      "wind_code": "600919",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "渝农商行",
+      "wind_code": "601077",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "邮储银行",
+      "wind_code": "601658",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "长沙银行",
+      "wind_code": "601577",
+      "times": 4,
+      "periods": "1234"
+    },
+    {
+      "name": "中文传媒",
+      "wind_code": "600373",
+      "times": 3,
+      "periods": "123"
+    },
+    {
+      "name": "兴业银行",
+      "wind_code": "601166",
+      "times": 3,
+      "periods": "123"
+    },
+    {
+      "name": "凤凰传媒",
+      "wind_code": "601928",
+      "times": 3,
+      "periods": "124"
+    },
+    {
+      "name": "北京银行",
+      "wind_code": "601169",
+      "times": 3,
+      "periods": "234"
+    },
+    {
+      "name": "民生银行",
+      "wind_code": "600016",
+      "times": 3,
+      "periods": "234"
+    },
+    {
+      "name": "洪城环境",
+      "wind_code": "600461",
+      "times": 3,
+      "periods": "124"
+    },
+    {
+      "name": "苏州银行",
+      "wind_code": "002966",
+      "times": 3,
+      "periods": "234"
+    },
+    {
+      "name": "隧道股份",
+      "wind_code": "600820",
+      "times": 3,
+      "periods": "234"
+    },
+    {
+      "name": "万和电气",
+      "wind_code": "002543",
+      "times": 2,
+      "periods": "23"
+    },
+    {
+      "name": "三维化学",
+      "wind_code": "002469",
+      "times": 2,
+      "periods": "34"
+    },
+    {
+      "name": "上海银行",
+      "wind_code": "601229",
+      "times": 2,
+      "periods": "34"
+    },
+    {
+      "name": "中国国贸",
+      "wind_code": "600007",
+      "times": 2,
+      "periods": "34"
+    },
+    {
+      "name": "中国平安",
+      "wind_code": "601318",
+      "times": 2,
+      "periods": "34"
+    },
+    {
+      "name": "中国石化",
+      "wind_code": "600028",
+      "times": 2,
+      "periods": "12"
+    },
+    {
+      "name": "中国神华",
+      "wind_code": "601088",
+      "times": 2,
+      "periods": "12"
+    },
+    {
+      "name": "中国移动",
+      "wind_code": "600941",
+      "times": 2,
+      "periods": "34"
+    },
+    {
+      "name": "中粮糖业",
+      "wind_code": "600737",
+      "times": 2,
+      "periods": "34"
+    },
+    {
+      "name": "亚太科技",
+      "wind_code": "002540",
+      "times": 2,
+      "periods": "23"
+    },
+    {
+      "name": "兖矿能源",
+      "wind_code": "600188",
+      "times": 2,
+      "periods": "12"
+    },
+    {
+      "name": "华能蒙电",
+      "wind_code": "600863",
+      "times": 2,
+      "periods": "24"
+    },
+    {
+      "name": "华菱钢铁",
+      "wind_code": "000932",
+      "times": 2,
+      "periods": "12"
+    },
+    {
+      "name": "厦门国贸",
+      "wind_code": "600755",
+      "times": 2,
+      "periods": "12"
+    },
+    {
+      "name": "厦门象屿",
+      "wind_code": "600057",
+      "times": 2,
+      "periods": "12"
+    },
+    {
+      "name": "厦门银行",
+      "wind_code": "601187",
+      "times": 2,
+      "periods": "34"
+    },
+    {
+      "name": "嘉化能源",
+      "wind_code": "600273",
+      "times": 2,
+      "periods": "12"
+    },
+    {
+      "name": "四川路桥",
+      "wind_code": "600039",
+      "times": 2,
+      "periods": "23"
+    },
+    {
+      "name": "招商银行",
+      "wind_code": "600036",
+      "times": 2,
+      "periods": "34"
+    },
+    {
+      "name": "格力电器",
+      "wind_code": "000651",
+      "times": 2,
+      "periods": "14"
+    },
+    {
+      "name": "梅花生物",
+      "wind_code": "600873",
+      "times": 2,
+      "periods": "24"
+    },
+    {
+      "name": "江苏金租",
+      "wind_code": "600901",
+      "times": 2,
+      "periods": "12"
+    },
+    {
+      "name": "江阴银行",
+      "wind_code": "002807",
+      "times": 2,
+      "periods": "34"
+    },
+    {
+      "name": "沪农商行",
+      "wind_code": "601825",
+      "times": 2,
+      "periods": "34"
+    },
+    {
+      "name": "淮北矿业",
+      "wind_code": "600985",
+      "times": 2,
+      "periods": "23"
+    },
+    {
+      "name": "航民股份",
+      "wind_code": "600987",
+      "times": 2,
+      "periods": "12"
+    },
+    {
+      "name": "重庆银行",
+      "wind_code": "601963",
+      "times": 2,
+      "periods": "34"
+    },
+    {
+      "name": "长江传媒",
+      "wind_code": "600757",
+      "times": 2,
+      "periods": "14"
+    },
+    {
+      "name": "雅戈尔",
+      "wind_code": "600177",
+      "times": 2,
+      "periods": "13"
+    },
+    {
+      "name": "万年青",
+      "wind_code": "000789",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "上海建工",
+      "wind_code": "600170",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "中信特钢",
+      "wind_code": "000708",
+      "times": 1,
+      "periods": "4"
+    },
+    {
+      "name": "中南传媒",
+      "wind_code": "601098",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "中南股份",
+      "wind_code": "000717",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "中国海油",
+      "wind_code": "600938",
+      "times": 1,
+      "periods": "4"
+    },
+    {
+      "name": "中远海发",
+      "wind_code": "601866",
+      "times": 1,
+      "periods": "2"
+    },
+    {
+      "name": "伟星股份",
+      "wind_code": "002003",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "兰花科创",
+      "wind_code": "600123",
+      "times": 1,
+      "periods": "2"
+    },
+    {
+      "name": "分众传媒",
+      "wind_code": "002027",
+      "times": 1,
+      "periods": "3"
+    },
+    {
+      "name": "华旺科技",
+      "wind_code": "605377",
+      "times": 1,
+      "periods": "3"
+    },
+    {
+      "name": "华润江中",
+      "wind_code": "600750",
+      "times": 1,
+      "periods": "4"
+    },
+    {
+      "name": "南京高科",
+      "wind_code": "600064",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "南钢股份",
+      "wind_code": "600282",
+      "times": 1,
+      "periods": "3"
+    },
+    {
+      "name": "君正集团",
+      "wind_code": "601216",
+      "times": 1,
+      "periods": "3"
+    },
+    {
+      "name": "周大生",
+      "wind_code": "002867",
+      "times": 1,
+      "periods": "3"
+    },
+    {
+      "name": "塔牌集团",
+      "wind_code": "002233",
+      "times": 1,
+      "periods": "4"
+    },
+    {
+      "name": "大秦铁路",
+      "wind_code": "601006",
+      "times": 1,
+      "periods": "3"
+    },
+    {
+      "name": "威孚高科",
+      "wind_code": "000581",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "宁夏建材",
+      "wind_code": "600449",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "宁沪高速",
+      "wind_code": "600377",
+      "times": 1,
+      "periods": "3"
+    },
+    {
+      "name": "宝钢股份",
+      "wind_code": "600019",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "富森美",
+      "wind_code": "002818",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "平安银行",
+      "wind_code": "000001",
+      "times": 1,
+      "periods": "4"
+    },
+    {
+      "name": "建发股份",
+      "wind_code": "600153",
+      "times": 1,
+      "periods": "3"
+    },
+    {
+      "name": "开滦股份",
+      "wind_code": "600997",
+      "times": 1,
+      "periods": "2"
+    },
+    {
+      "name": "张家港行",
+      "wind_code": "002839",
+      "times": 1,
+      "periods": "4"
+    },
+    {
+      "name": "招商公路",
+      "wind_code": "001965",
+      "times": 1,
+      "periods": "3"
+    },
+    {
+      "name": "新奥股份",
+      "wind_code": "600803",
+      "times": 1,
+      "periods": "4"
+    },
+    {
+      "name": "新钢股份",
+      "wind_code": "600782",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "昊华能源",
+      "wind_code": "601101",
+      "times": 1,
+      "periods": "2"
+    },
+    {
+      "name": "济川药业",
+      "wind_code": "600566",
+      "times": 1,
+      "periods": "4"
+    },
+    {
+      "name": "浙商中拓",
+      "wind_code": "000906",
+      "times": 1,
+      "periods": "2"
+    },
+    {
+      "name": "海螺水泥",
+      "wind_code": "600585",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "爱施德",
+      "wind_code": "002416",
+      "times": 1,
+      "periods": "2"
+    },
+    {
+      "name": "盘江股份",
+      "wind_code": "600395",
+      "times": 1,
+      "periods": "2"
+    },
+    {
+      "name": "神马股份",
+      "wind_code": "600810",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "粤高速A",
+      "wind_code": "000429",
+      "times": 1,
+      "periods": "4"
+    },
+    {
+      "name": "美的集团",
+      "wind_code": "000333",
+      "times": 1,
+      "periods": "4"
+    },
+    {
+      "name": "苏泊尔",
+      "wind_code": "002032",
+      "times": 1,
+      "periods": "3"
+    },
+    {
+      "name": "蓝天燃气",
+      "wind_code": "605368",
+      "times": 1,
+      "periods": "2"
+    },
+    {
+      "name": "鄂尔多斯",
+      "wind_code": "600295",
+      "times": 1,
+      "periods": "2"
+    },
+    {
+      "name": "金洲管道",
+      "wind_code": "002443",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "金隅冀东",
+      "wind_code": "000401",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "陆家嘴",
+      "wind_code": "600663",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "陕西煤业",
+      "wind_code": "601225",
+      "times": 1,
+      "periods": "3"
+    },
+    {
+      "name": "陕鼓动力",
+      "wind_code": "601369",
+      "times": 1,
+      "periods": "4"
+    },
+    {
+      "name": "青岛港",
+      "wind_code": "601298",
+      "times": 1,
+      "periods": "2"
+    },
+    {
+      "name": "鲁西化工",
+      "wind_code": "000830",
+      "times": 1,
+      "periods": "1"
+    },
+    {
+      "name": "齐鲁银行",
+      "wind_code": "601665",
+      "times": 1,
+      "periods": "4"
+    }
+  ]
+}

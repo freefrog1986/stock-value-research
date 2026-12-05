@@ -1,0 +1,256 @@
+{
+  "as_of": "2026-12-01",
+  "source": "Wind Alice · get_financial_data / get_index_fundamentals",
+  "universe": "申万一级行业（31 个）",
+  "definition": "分位 = 当前估值在近 10 年日频序列中的百分位，数值越小越接近历史低位",
+  "rows": [
+    {
+      "windcode": "801010.SI",
+      "industry": "农林牧渔",
+      "pe_ttm": 84.24,
+      "pb_lf": 2.35,
+      "pe_pct_10y": 89.1179,
+      "pb_pct_10y": 9.5631
+    },
+    {
+      "windcode": "801030.SI",
+      "industry": "基础化工",
+      "pe_ttm": 21.39,
+      "pb_lf": 1.81,
+      "pe_pct_10y": 43.1575,
+      "pb_pct_10y": 21.4757
+    },
+    {
+      "windcode": "801040.SI",
+      "industry": "钢铁",
+      "pe_ttm": 33.83,
+      "pb_lf": 0.88,
+      "pe_pct_10y": 89.4477,
+      "pb_pct_10y": 10.8821
+    },
+    {
+      "windcode": "801050.SI",
+      "industry": "有色金属",
+      "pe_ttm": 12.55,
+      "pb_lf": 2.24,
+      "pe_pct_10y": 0.5359,
+      "pb_pct_10y": 37.3866
+    },
+    {
+      "windcode": "801080.SI",
+      "industry": "电子",
+      "pe_ttm": 39.53,
+      "pb_lf": 4.53,
+      "pe_pct_10y": 37.8813,
+      "pb_pct_10y": 83.5944
+    },
+    {
+      "windcode": "801110.SI",
+      "industry": "家用电器",
+      "pe_ttm": 15.99,
+      "pb_lf": 2.32,
+      "pe_pct_10y": 60.3462,
+      "pb_pct_10y": 14.8392
+    },
+    {
+      "windcode": "801120.SI",
+      "industry": "食品饮料",
+      "pe_ttm": 23.06,
+      "pb_lf": 3.48,
+      "pe_pct_10y": 27.0816,
+      "pb_pct_10y": 5.6472
+    },
+    {
+      "windcode": "801130.SI",
+      "industry": "纺织服饰",
+      "pe_ttm": 23.77,
+      "pb_lf": 1.64,
+      "pe_pct_10y": 42.4567,
+      "pb_pct_10y": 13.85
+    },
+    {
+      "windcode": "801140.SI",
+      "industry": "轻工制造",
+      "pe_ttm": 32.32,
+      "pb_lf": 1.6,
+      "pe_pct_10y": 83.2234,
+      "pb_pct_10y": 7.9555
+    },
+    {
+      "windcode": "801150.SI",
+      "industry": "医药生物",
+      "pe_ttm": 28.88,
+      "pb_lf": 2.4,
+      "pe_pct_10y": 26.958,
+      "pb_pct_10y": 5.6884
+    },
+    {
+      "windcode": "801160.SI",
+      "industry": "公用事业",
+      "pe_ttm": 24.7,
+      "pb_lf": 1.52,
+      "pe_pct_10y": 75.3092,
+      "pb_pct_10y": 33.8005
+    },
+    {
+      "windcode": "801170.SI",
+      "industry": "交通运输",
+      "pe_ttm": 15.71,
+      "pb_lf": 1.16,
+      "pe_pct_10y": 31.6983,
+      "pb_pct_10y": 1.5664
+    },
+    {
+      "windcode": "801180.SI",
+      "industry": "房地产",
+      "pe_ttm": 10.82,
+      "pb_lf": 0.71,
+      "pe_pct_10y": 36.8096,
+      "pb_pct_10y": 10.676
+    },
+    {
+      "windcode": "801200.SI",
+      "industry": "商贸零售",
+      "pe_ttm": 29.75,
+      "pb_lf": 1.48,
+      "pe_pct_10y": 49.9588,
+      "pb_pct_10y": 26.1748
+    },
+    {
+      "windcode": "801210.SI",
+      "industry": "社会服务",
+      "pe_ttm": 39.25,
+      "pb_lf": 2.31,
+      "pe_pct_10y": 31.4509,
+      "pb_pct_10y": 3.2152
+    },
+    {
+      "windcode": "801230.SI",
+      "industry": "综合",
+      "pe_ttm": 61.86,
+      "pb_lf": 1.9,
+      "pe_pct_10y": 84.089,
+      "pb_pct_10y": 52.8854
+    },
+    {
+      "windcode": "801710.SI",
+      "industry": "建筑材料",
+      "pe_ttm": 29.91,
+      "pb_lf": 1.27,
+      "pe_pct_10y": 83.3883,
+      "pb_pct_10y": 18.0544
+    },
+    {
+      "windcode": "801720.SI",
+      "industry": "建筑装饰",
+      "pe_ttm": 14.35,
+      "pb_lf": 0.62,
+      "pe_pct_10y": 82.1517,
+      "pb_pct_10y": 1.0717
+    },
+    {
+      "windcode": "801730.SI",
+      "industry": "电力设备",
+      "pe_ttm": 22.88,
+      "pb_lf": 2.14,
+      "pe_pct_10y": 13.479,
+      "pb_pct_10y": 18.7964
+    },
+    {
+      "windcode": "801740.SI",
+      "industry": "国防军工",
+      "pe_ttm": 50.66,
+      "pb_lf": 2.72,
+      "pe_pct_10y": 9.1509,
+      "pb_pct_10y": 30.9975
+    },
+    {
+      "windcode": "801750.SI",
+      "industry": "计算机",
+      "pe_ttm": 55.15,
+      "pb_lf": 3.29,
+      "pe_pct_10y": 40.9728,
+      "pb_pct_10y": 24.0313
+    },
+    {
+      "windcode": "801760.SI",
+      "industry": "传媒",
+      "pe_ttm": 34.83,
+      "pb_lf": 2.39,
+      "pe_pct_10y": 42.4567,
+      "pb_pct_10y": 40.5606
+    },
+    {
+      "windcode": "801770.SI",
+      "industry": "通信",
+      "pe_ttm": 30.23,
+      "pb_lf": 3.64,
+      "pe_pct_10y": 18.6727,
+      "pb_pct_10y": 85.9439
+    },
+    {
+      "windcode": "801780.SI",
+      "industry": "银行",
+      "pe_ttm": 6.79,
+      "pb_lf": 0.54,
+      "pe_pct_10y": 71.6818,
+      "pb_pct_10y": 38.0874
+    },
+    {
+      "windcode": "801790.SI",
+      "industry": "非银金融",
+      "pe_ttm": 11.34,
+      "pb_lf": 1.02,
+      "pe_pct_10y": 3.9159,
+      "pb_pct_10y": 6.1006
+    },
+    {
+      "windcode": "801880.SI",
+      "industry": "汽车",
+      "pe_ttm": 24.55,
+      "pb_lf": 1.93,
+      "pe_pct_10y": 45.3833,
+      "pb_pct_10y": 27.1228
+    },
+    {
+      "windcode": "801890.SI",
+      "industry": "机械设备",
+      "pe_ttm": 35.18,
+      "pb_lf": 2.67,
+      "pe_pct_10y": 71.9291,
+      "pb_pct_10y": 66.4468
+    },
+    {
+      "windcode": "801950.SI",
+      "industry": "煤炭",
+      "pe_ttm": 16.14,
+      "pb_lf": 1.46,
+      "pe_pct_10y": 81.3608,
+      "pb_pct_10y": 69.5796
+    },
+    {
+      "windcode": "801960.SI",
+      "industry": "石油石化",
+      "pe_ttm": 13.59,
+      "pb_lf": 1.28,
+      "pe_pct_10y": 21.4845,
+      "pb_pct_10y": 27.9472
+    },
+    {
+      "windcode": "801970.SI",
+      "industry": "环保",
+      "pe_ttm": 21.49,
+      "pb_lf": 1.32,
+      "pe_pct_10y": 34.2268,
+      "pb_pct_10y": 6.9662
+    },
+    {
+      "windcode": "801980.SI",
+      "industry": "美容护理",
+      "pe_ttm": 25.74,
+      "pb_lf": 2.11,
+      "pe_pct_10y": 1.2778,
+      "pb_pct_10y": 0.2885
+    }
+  ]
+}

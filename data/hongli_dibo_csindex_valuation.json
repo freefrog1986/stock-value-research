@@ -1,0 +1,11 @@
+{
+  "source": "中证指数公司官网 data-service/perf/indexCsiDsPe",
+  "trade_date": "2026-12-02",
+  "weighting_pe": 8.76,
+  "pe_10y_percentile": 80.46,
+  "samples_10y": 2569,
+  "median_10y": 6.97,
+  "min_10y": 4.63,
+  "max_10y": 14.61,
+  "note": "官网字段名为 peg；与Wind加权PE(TTM) 9.27倍/79.2%分位高度吻合，按股息率加权口径"
+}

@@ -1,0 +1,101 @@
+{
+  "source": "Wind get_index_fundamentals（指数成份股加权口径）",
+  "trade_date": "2026-12-02",
+  "index": "H30269.CSI 中证红利低波动指数",
+  "sectors": [
+    {
+      "sector": "银行",
+      "weight_pct": 54.522,
+      "count": 25
+    },
+    {
+      "sector": "建筑装饰",
+      "weight_pct": 6.055,
+      "count": 4
+    },
+    {
+      "sector": "医药生物",
+      "weight_pct": 4.756,
+      "count": 2
+    },
+    {
+      "sector": "石油石化",
+      "weight_pct": 4.692,
+      "count": 2
+    },
+    {
+      "sector": "家用电器",
+      "weight_pct": 4.203,
+      "count": 2
+    },
+    {
+      "sector": "交通运输",
+      "weight_pct": 3.946,
+      "count": 2
+    },
+    {
+      "sector": "公用事业",
+      "weight_pct": 3.899,
+      "count": 2
+    },
+    {
+      "sector": "传媒",
+      "weight_pct": 3.145,
+      "count": 2
+    },
+    {
+      "sector": "房地产",
+      "weight_pct": 2.138,
+      "count": 1
+    },
+    {
+      "sector": "建筑材料",
+      "weight_pct": 1.89,
+      "count": 1
+    },
+    {
+      "sector": "机械设备",
+      "weight_pct": 1.674,
+      "count": 1
+    },
+    {
+      "sector": "农林牧渔",
+      "weight_pct": 1.644,
+      "count": 1
+    },
+    {
+      "sector": "非银金融",
+      "weight_pct": 1.637,
+      "count": 1
+    },
+    {
+      "sector": "环保",
+      "weight_pct": 1.611,
+      "count": 1
+    },
+    {
+      "sector": "通信",
+      "weight_pct": 1.578,
+      "count": 1
+    },
+    {
+      "sector": "钢铁",
+      "weight_pct": 1.475,
+      "count": 1
+    },
+    {
+      "sector": "基础化工",
+      "weight_pct": 1.14,
+      "count": 1
+    }
+  ],
+  "total_weight_pct": 100.005,
+  "total_constituents": 50,
+  "concentration": {
+    "cr1": 54.522,
+    "cr3": 65.33,
+    "cr5": 74.23,
+    "cr10": 89.25,
+    "bank_vs_second": 9.0
+  }
+}

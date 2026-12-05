@@ -1,0 +1,3721 @@
+{
+  "source": "Wind「A股财务指标」2007-2016 + 东财 PE/市值反推 2017-2026",
+  "asof": "2026-12-04",
+  "note": "单位亿元；2016→2017 为口径切换断点（Wind 官方汇总 vs 东财反推），跨此点的同比不可直接比较；2026 为截至 12-04 收盘的 TTM 滚动口径，非全年",
+  "rows": [
+    {
+      "industry": "交通运输",
+      "year": 2007,
+      "net_profit_yi": 676.47,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2008,
+      "net_profit_yi": 229.94,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2009,
+      "net_profit_yi": 290.39,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2010,
+      "net_profit_yi": 869.38,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2011,
+      "net_profit_yi": 565.6,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2012,
+      "net_profit_yi": 524.04,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2013,
+      "net_profit_yi": 503.61,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2014,
+      "net_profit_yi": 841.57,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2015,
+      "net_profit_yi": 937.04,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2016,
+      "net_profit_yi": 995.39,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2017,
+      "net_profit_yi": 915.51,
+      "source": "东财反推"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2018,
+      "net_profit_yi": 839.83,
+      "source": "东财反推"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2019,
+      "net_profit_yi": 1089.31,
+      "source": "东财反推"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2020,
+      "net_profit_yi": 697.0,
+      "source": "东财反推"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2021,
+      "net_profit_yi": 1045.89,
+      "source": "东财反推"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2022,
+      "net_profit_yi": 1252.1,
+      "source": "东财反推"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2023,
+      "net_profit_yi": 1440.12,
+      "source": "东财反推"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2024,
+      "net_profit_yi": 1551.05,
+      "source": "东财反推"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2025,
+      "net_profit_yi": 1423.75,
+      "source": "东财反推"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2026,
+      "net_profit_yi": 1724.6,
+      "source": "东财反推"
+    },
+    {
+      "industry": "传媒",
+      "year": 2007,
+      "net_profit_yi": 22.99,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "传媒",
+      "year": 2008,
+      "net_profit_yi": 22.52,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "传媒",
+      "year": 2009,
+      "net_profit_yi": 58.72,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "传媒",
+      "year": 2010,
+      "net_profit_yi": 78.34,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "传媒",
+      "year": 2011,
+      "net_profit_yi": 131.5,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "传媒",
+      "year": 2012,
+      "net_profit_yi": 159.84,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "传媒",
+      "year": 2013,
+      "net_profit_yi": 209.95,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "传媒",
+      "year": 2014,
+      "net_profit_yi": 296.8,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "传媒",
+      "year": 2015,
+      "net_profit_yi": 371.15,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "传媒",
+      "year": 2016,
+      "net_profit_yi": 482.2,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "传媒",
+      "year": 2017,
+      "net_profit_yi": 367.88,
+      "source": "东财反推"
+    },
+    {
+      "industry": "传媒",
+      "year": 2018,
+      "net_profit_yi": 385.05,
+      "source": "东财反推"
+    },
+    {
+      "industry": "传媒",
+      "year": 2019,
+      "net_profit_yi": 235.28,
+      "source": "东财反推"
+    },
+    {
+      "industry": "传媒",
+      "year": 2020,
+      "net_profit_yi": 310.1,
+      "source": "东财反推"
+    },
+    {
+      "industry": "传媒",
+      "year": 2021,
+      "net_profit_yi": 360.68,
+      "source": "东财反推"
+    },
+    {
+      "industry": "传媒",
+      "year": 2022,
+      "net_profit_yi": 333.16,
+      "source": "东财反推"
+    },
+    {
+      "industry": "传媒",
+      "year": 2023,
+      "net_profit_yi": 275.03,
+      "source": "东财反推"
+    },
+    {
+      "industry": "传媒",
+      "year": 2024,
+      "net_profit_yi": 294.99,
+      "source": "东财反推"
+    },
+    {
+      "industry": "传媒",
+      "year": 2025,
+      "net_profit_yi": 347.3,
+      "source": "东财反推"
+    },
+    {
+      "industry": "传媒",
+      "year": 2026,
+      "net_profit_yi": 272.12,
+      "source": "东财反推"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2007,
+      "net_profit_yi": 315.74,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2008,
+      "net_profit_yi": 28.49,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2009,
+      "net_profit_yi": 297.2,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2010,
+      "net_profit_yi": 441.61,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2011,
+      "net_profit_yi": 433.77,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2012,
+      "net_profit_yi": 637.73,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2013,
+      "net_profit_yi": 850.91,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2014,
+      "net_profit_yi": 967.93,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2015,
+      "net_profit_yi": 1161.69,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2016,
+      "net_profit_yi": 1093.85,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2017,
+      "net_profit_yi": 440.9,
+      "source": "东财反推"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2018,
+      "net_profit_yi": 530.66,
+      "source": "东财反推"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2019,
+      "net_profit_yi": 888.95,
+      "source": "东财反推"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2020,
+      "net_profit_yi": 880.58,
+      "source": "东财反推"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2021,
+      "net_profit_yi": 739.24,
+      "source": "东财反推"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2022,
+      "net_profit_yi": 1039.94,
+      "source": "东财反推"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2023,
+      "net_profit_yi": 1280.55,
+      "source": "东财反推"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2024,
+      "net_profit_yi": 1612.54,
+      "source": "东财反推"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2025,
+      "net_profit_yi": 1492.97,
+      "source": "东财反推"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2026,
+      "net_profit_yi": 1424.62,
+      "source": "东财反推"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2007,
+      "net_profit_yi": 67.16,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2008,
+      "net_profit_yi": 46.21,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2009,
+      "net_profit_yi": 64.55,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2010,
+      "net_profit_yi": 91.3,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2011,
+      "net_profit_yi": 142.25,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2012,
+      "net_profit_yi": 103.34,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2013,
+      "net_profit_yi": 74.56,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2014,
+      "net_profit_yi": 113.65,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2015,
+      "net_profit_yi": 146.06,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2016,
+      "net_profit_yi": 313.77,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2017,
+      "net_profit_yi": 174.96,
+      "source": "东财反推"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2018,
+      "net_profit_yi": 166.03,
+      "source": "东财反推"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2019,
+      "net_profit_yi": 167.17,
+      "source": "东财反推"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2020,
+      "net_profit_yi": 706.05,
+      "source": "东财反推"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2021,
+      "net_profit_yi": 315.0,
+      "source": "东财反推"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2022,
+      "net_profit_yi": 184.99,
+      "source": "东财反推"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2023,
+      "net_profit_yi": 388.87,
+      "source": "东财反推"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2024,
+      "net_profit_yi": 302.7,
+      "source": "东财反推"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2025,
+      "net_profit_yi": 428.94,
+      "source": "东财反推"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2026,
+      "net_profit_yi": 331.44,
+      "source": "东财反推"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2007,
+      "net_profit_yi": 149.94,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2008,
+      "net_profit_yi": 167.36,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2009,
+      "net_profit_yi": 271.4,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2010,
+      "net_profit_yi": 320.94,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2011,
+      "net_profit_yi": 399.15,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2012,
+      "net_profit_yi": 458.55,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2013,
+      "net_profit_yi": 520.85,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2014,
+      "net_profit_yi": 644.52,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2015,
+      "net_profit_yi": 782.11,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2016,
+      "net_profit_yi": 934.61,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2017,
+      "net_profit_yi": 703.93,
+      "source": "东财反推"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2018,
+      "net_profit_yi": 922.64,
+      "source": "东财反推"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2019,
+      "net_profit_yi": 917.81,
+      "source": "东财反推"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2020,
+      "net_profit_yi": 1062.96,
+      "source": "东财反推"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2021,
+      "net_profit_yi": 1445.81,
+      "source": "东财反推"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2022,
+      "net_profit_yi": 1521.31,
+      "source": "东财反推"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2023,
+      "net_profit_yi": 1708.45,
+      "source": "东财反推"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2024,
+      "net_profit_yi": 1472.55,
+      "source": "东财反推"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2025,
+      "net_profit_yi": 1478.78,
+      "source": "东财反推"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2026,
+      "net_profit_yi": 1460.72,
+      "source": "东财反推"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2007,
+      "net_profit_yi": 96.16,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2008,
+      "net_profit_yi": 106.87,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2009,
+      "net_profit_yi": 129.02,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2010,
+      "net_profit_yi": 181.91,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2011,
+      "net_profit_yi": 226.12,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2012,
+      "net_profit_yi": 199.64,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2013,
+      "net_profit_yi": 232.74,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2014,
+      "net_profit_yi": 236.55,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2015,
+      "net_profit_yi": 204.25,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2016,
+      "net_profit_yi": 260.81,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2017,
+      "net_profit_yi": 164.46,
+      "source": "东财反推"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2018,
+      "net_profit_yi": 282.2,
+      "source": "东财反推"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2019,
+      "net_profit_yi": 287.52,
+      "source": "东财反推"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2020,
+      "net_profit_yi": 226.1,
+      "source": "东财反推"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2021,
+      "net_profit_yi": 291.17,
+      "source": "东财反推"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2022,
+      "net_profit_yi": 174.87,
+      "source": "东财反推"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2023,
+      "net_profit_yi": 181.57,
+      "source": "东财反推"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2024,
+      "net_profit_yi": 164.96,
+      "source": "东财反推"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2025,
+      "net_profit_yi": 141.73,
+      "source": "东财反推"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2026,
+      "net_profit_yi": 169.96,
+      "source": "东财反推"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2007,
+      "net_profit_yi": 55.99,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2008,
+      "net_profit_yi": 87.41,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2009,
+      "net_profit_yi": 74.75,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2010,
+      "net_profit_yi": 87.0,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2011,
+      "net_profit_yi": 83.12,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2012,
+      "net_profit_yi": 65.82,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2013,
+      "net_profit_yi": 76.37,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2014,
+      "net_profit_yi": 100.75,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2015,
+      "net_profit_yi": 108.95,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2016,
+      "net_profit_yi": 105.41,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2017,
+      "net_profit_yi": 84.46,
+      "source": "东财反推"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2018,
+      "net_profit_yi": 104.21,
+      "source": "东财反推"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2019,
+      "net_profit_yi": 132.14,
+      "source": "东财反推"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2020,
+      "net_profit_yi": 206.77,
+      "source": "东财反推"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2021,
+      "net_profit_yi": 255.34,
+      "source": "东财反推"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2022,
+      "net_profit_yi": 300.17,
+      "source": "东财反推"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2023,
+      "net_profit_yi": 266.83,
+      "source": "东财反推"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2024,
+      "net_profit_yi": 265.14,
+      "source": "东财反推"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2025,
+      "net_profit_yi": 290.61,
+      "source": "东财反推"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2026,
+      "net_profit_yi": 485.22,
+      "source": "东财反推"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2007,
+      "net_profit_yi": 176.44,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2008,
+      "net_profit_yi": 125.04,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2009,
+      "net_profit_yi": 136.61,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2010,
+      "net_profit_yi": 272.82,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2011,
+      "net_profit_yi": 327.52,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2012,
+      "net_profit_yi": 279.49,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2013,
+      "net_profit_yi": 282.64,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2014,
+      "net_profit_yi": 349.34,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2015,
+      "net_profit_yi": 396.92,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2016,
+      "net_profit_yi": 450.85,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2017,
+      "net_profit_yi": 1052.06,
+      "source": "东财反推"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2018,
+      "net_profit_yi": 1732.38,
+      "source": "东财反推"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2019,
+      "net_profit_yi": 1539.76,
+      "source": "东财反推"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2020,
+      "net_profit_yi": 1202.11,
+      "source": "东财反推"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2021,
+      "net_profit_yi": 2743.54,
+      "source": "东财反推"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2022,
+      "net_profit_yi": 3140.0,
+      "source": "东财反推"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2023,
+      "net_profit_yi": 2802.26,
+      "source": "东财反推"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2024,
+      "net_profit_yi": 2811.31,
+      "source": "东财反推"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2025,
+      "net_profit_yi": 2448.98,
+      "source": "东财反推"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2026,
+      "net_profit_yi": 3234.52,
+      "source": "东财反推"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2007,
+      "net_profit_yi": 55.23,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2008,
+      "net_profit_yi": 66.71,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2009,
+      "net_profit_yi": 102.2,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2010,
+      "net_profit_yi": 172.54,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2011,
+      "net_profit_yi": 209.21,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2012,
+      "net_profit_yi": 242.89,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2013,
+      "net_profit_yi": 324.83,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2014,
+      "net_profit_yi": 417.98,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2015,
+      "net_profit_yi": 406.14,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2016,
+      "net_profit_yi": 534.03,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2017,
+      "net_profit_yi": 566.0,
+      "source": "东财反推"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2018,
+      "net_profit_yi": 691.7,
+      "source": "东财反推"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2019,
+      "net_profit_yi": 778.69,
+      "source": "东财反推"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2020,
+      "net_profit_yi": 654.17,
+      "source": "东财反推"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2021,
+      "net_profit_yi": 826.42,
+      "source": "东财反推"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2022,
+      "net_profit_yi": 902.3,
+      "source": "东财反推"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2023,
+      "net_profit_yi": 1013.72,
+      "source": "东财反推"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2024,
+      "net_profit_yi": 1080.19,
+      "source": "东财反推"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2025,
+      "net_profit_yi": 1179.41,
+      "source": "东财反推"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2026,
+      "net_profit_yi": 1072.72,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2007,
+      "net_profit_yi": 64.57,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2008,
+      "net_profit_yi": 72.74,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2009,
+      "net_profit_yi": 106.26,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2010,
+      "net_profit_yi": 177.12,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2011,
+      "net_profit_yi": 264.5,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2012,
+      "net_profit_yi": 162.18,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2013,
+      "net_profit_yi": 235.7,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2014,
+      "net_profit_yi": 242.11,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2015,
+      "net_profit_yi": 145.24,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2016,
+      "net_profit_yi": 242.83,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2017,
+      "net_profit_yi": 231.37,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2018,
+      "net_profit_yi": 417.95,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2019,
+      "net_profit_yi": 449.98,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2020,
+      "net_profit_yi": 683.01,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2021,
+      "net_profit_yi": 445.76,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2022,
+      "net_profit_yi": 548.01,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2023,
+      "net_profit_yi": 260.61,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2024,
+      "net_profit_yi": 273.8,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2025,
+      "net_profit_yi": 206.64,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2026,
+      "net_profit_yi": 252.99,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2007,
+      "net_profit_yi": 242.76,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2008,
+      "net_profit_yi": 220.85,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2009,
+      "net_profit_yi": 409.23,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2010,
+      "net_profit_yi": 497.21,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2011,
+      "net_profit_yi": 650.87,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2012,
+      "net_profit_yi": 612.88,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2013,
+      "net_profit_yi": 828.16,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2014,
+      "net_profit_yi": 955.91,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2015,
+      "net_profit_yi": 1042.69,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2016,
+      "net_profit_yi": 1166.94,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2017,
+      "net_profit_yi": 774.65,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2018,
+      "net_profit_yi": 1095.65,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2019,
+      "net_profit_yi": 1076.04,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2020,
+      "net_profit_yi": 867.7,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2021,
+      "net_profit_yi": 1305.35,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2022,
+      "net_profit_yi": 1378.51,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2023,
+      "net_profit_yi": 1201.43,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2024,
+      "net_profit_yi": 1070.35,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2025,
+      "net_profit_yi": 959.54,
+      "source": "东财反推"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2026,
+      "net_profit_yi": 884.73,
+      "source": "东财反推"
+    },
+    {
+      "industry": "房地产",
+      "year": 2007,
+      "net_profit_yi": 215.23,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "房地产",
+      "year": 2008,
+      "net_profit_yi": 253.51,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "房地产",
+      "year": 2009,
+      "net_profit_yi": 345.52,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "房地产",
+      "year": 2010,
+      "net_profit_yi": 469.29,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "房地产",
+      "year": 2011,
+      "net_profit_yi": 544.79,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "房地产",
+      "year": 2012,
+      "net_profit_yi": 673.33,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "房地产",
+      "year": 2013,
+      "net_profit_yi": 773.56,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "房地产",
+      "year": 2014,
+      "net_profit_yi": 832.75,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "房地产",
+      "year": 2015,
+      "net_profit_yi": 874.83,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "房地产",
+      "year": 2016,
+      "net_profit_yi": 1229.96,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "房地产",
+      "year": 2017,
+      "net_profit_yi": 960.59,
+      "source": "东财反推"
+    },
+    {
+      "industry": "房地产",
+      "year": 2018,
+      "net_profit_yi": 1192.91,
+      "source": "东财反推"
+    },
+    {
+      "industry": "房地产",
+      "year": 2019,
+      "net_profit_yi": 1393.56,
+      "source": "东财反推"
+    },
+    {
+      "industry": "房地产",
+      "year": 2020,
+      "net_profit_yi": 1405.99,
+      "source": "东财反推"
+    },
+    {
+      "industry": "房地产",
+      "year": 2021,
+      "net_profit_yi": 987.91,
+      "source": "东财反推"
+    },
+    {
+      "industry": "房地产",
+      "year": 2022,
+      "net_profit_yi": 622.93,
+      "source": "东财反推"
+    },
+    {
+      "industry": "房地产",
+      "year": 2023,
+      "net_profit_yi": 498.52,
+      "source": "东财反推"
+    },
+    {
+      "industry": "房地产",
+      "year": 2024,
+      "net_profit_yi": 336.19,
+      "source": "东财反推"
+    },
+    {
+      "industry": "房地产",
+      "year": 2025,
+      "net_profit_yi": 240.98,
+      "source": "东财反推"
+    },
+    {
+      "industry": "房地产",
+      "year": 2026,
+      "net_profit_yi": 189.49,
+      "source": "东财反推"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2007,
+      "net_profit_yi": 406.02,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2008,
+      "net_profit_yi": 132.04,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2009,
+      "net_profit_yi": 104.45,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2010,
+      "net_profit_yi": 259.14,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2011,
+      "net_profit_yi": 394.99,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2012,
+      "net_profit_yi": 173.39,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2013,
+      "net_profit_yi": 215.65,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2014,
+      "net_profit_yi": 14.37,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2015,
+      "net_profit_yi": 32.22,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2016,
+      "net_profit_yi": 203.24,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2017,
+      "net_profit_yi": 269.16,
+      "source": "东财反推"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2018,
+      "net_profit_yi": 360.61,
+      "source": "东财反推"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2019,
+      "net_profit_yi": 206.41,
+      "source": "东财反推"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2020,
+      "net_profit_yi": 310.71,
+      "source": "东财反推"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2021,
+      "net_profit_yi": 787.78,
+      "source": "东财反推"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2022,
+      "net_profit_yi": 1248.62,
+      "source": "东财反推"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2023,
+      "net_profit_yi": 902.64,
+      "source": "东财反推"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2024,
+      "net_profit_yi": 1187.28,
+      "source": "东财反推"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2025,
+      "net_profit_yi": 1467.94,
+      "source": "东财反推"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2026,
+      "net_profit_yi": 2290.31,
+      "source": "东财反推"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2007,
+      "net_profit_yi": 210.19,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2008,
+      "net_profit_yi": 214.15,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2009,
+      "net_profit_yi": 287.4,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2010,
+      "net_profit_yi": 454.2,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2011,
+      "net_profit_yi": 591.32,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2012,
+      "net_profit_yi": 418.16,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2013,
+      "net_profit_yi": 399.73,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2014,
+      "net_profit_yi": 376.79,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2015,
+      "net_profit_yi": 394.56,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2016,
+      "net_profit_yi": 323.3,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2017,
+      "net_profit_yi": 295.23,
+      "source": "东财反推"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2018,
+      "net_profit_yi": 373.23,
+      "source": "东财反推"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2019,
+      "net_profit_yi": 434.96,
+      "source": "东财反推"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2020,
+      "net_profit_yi": 566.92,
+      "source": "东财反推"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2021,
+      "net_profit_yi": 802.22,
+      "source": "东财反推"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2022,
+      "net_profit_yi": 679.57,
+      "source": "东财反推"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2023,
+      "net_profit_yi": 726.85,
+      "source": "东财反推"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2024,
+      "net_profit_yi": 782.36,
+      "source": "东财反推"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2025,
+      "net_profit_yi": 812.87,
+      "source": "东财反推"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2026,
+      "net_profit_yi": 843.54,
+      "source": "东财反推"
+    },
+    {
+      "industry": "汽车",
+      "year": 2007,
+      "net_profit_yi": 226.79,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "汽车",
+      "year": 2008,
+      "net_profit_yi": 140.3,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "汽车",
+      "year": 2009,
+      "net_profit_yi": 345.39,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "汽车",
+      "year": 2010,
+      "net_profit_yi": 618.64,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "汽车",
+      "year": 2011,
+      "net_profit_yi": 652.05,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "汽车",
+      "year": 2012,
+      "net_profit_yi": 581.82,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "汽车",
+      "year": 2013,
+      "net_profit_yi": 779.16,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "汽车",
+      "year": 2014,
+      "net_profit_yi": 908.27,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "汽车",
+      "year": 2015,
+      "net_profit_yi": 972.64,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "汽车",
+      "year": 2016,
+      "net_profit_yi": 1189.97,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "汽车",
+      "year": 2017,
+      "net_profit_yi": 835.42,
+      "source": "东财反推"
+    },
+    {
+      "industry": "汽车",
+      "year": 2018,
+      "net_profit_yi": 566.75,
+      "source": "东财反推"
+    },
+    {
+      "industry": "汽车",
+      "year": 2019,
+      "net_profit_yi": 666.96,
+      "source": "东财反推"
+    },
+    {
+      "industry": "汽车",
+      "year": 2020,
+      "net_profit_yi": 503.07,
+      "source": "东财反推"
+    },
+    {
+      "industry": "汽车",
+      "year": 2021,
+      "net_profit_yi": 581.88,
+      "source": "东财反推"
+    },
+    {
+      "industry": "汽车",
+      "year": 2022,
+      "net_profit_yi": 634.35,
+      "source": "东财反推"
+    },
+    {
+      "industry": "汽车",
+      "year": 2023,
+      "net_profit_yi": 1118.67,
+      "source": "东财反推"
+    },
+    {
+      "industry": "汽车",
+      "year": 2024,
+      "net_profit_yi": 1276.55,
+      "source": "东财反推"
+    },
+    {
+      "industry": "汽车",
+      "year": 2025,
+      "net_profit_yi": 1342.24,
+      "source": "东财反推"
+    },
+    {
+      "industry": "汽车",
+      "year": 2026,
+      "net_profit_yi": 954.86,
+      "source": "东财反推"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2007,
+      "net_profit_yi": 405.72,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2008,
+      "net_profit_yi": 601.04,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2009,
+      "net_profit_yi": 603.93,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2010,
+      "net_profit_yi": 856.73,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2011,
+      "net_profit_yi": 1035.08,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2012,
+      "net_profit_yi": 916.28,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2013,
+      "net_profit_yi": 639.88,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2014,
+      "net_profit_yi": 405.68,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2015,
+      "net_profit_yi": -47.57,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2016,
+      "net_profit_yi": 348.6,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2017,
+      "net_profit_yi": 615.86,
+      "source": "东财反推"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2018,
+      "net_profit_yi": 754.74,
+      "source": "东财反推"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2019,
+      "net_profit_yi": 836.38,
+      "source": "东财反推"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2020,
+      "net_profit_yi": 610.56,
+      "source": "东财反推"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2021,
+      "net_profit_yi": 1300.56,
+      "source": "东财反推"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2022,
+      "net_profit_yi": 2369.82,
+      "source": "东财反推"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2023,
+      "net_profit_yi": 1738.06,
+      "source": "东财反推"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2024,
+      "net_profit_yi": 1419.27,
+      "source": "东财反推"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2025,
+      "net_profit_yi": 865.88,
+      "source": "东财反推"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2026,
+      "net_profit_yi": 1227.01,
+      "source": "东财反推"
+    },
+    {
+      "industry": "环保",
+      "year": 2007,
+      "net_profit_yi": 45.68,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "环保",
+      "year": 2008,
+      "net_profit_yi": 2.66,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "环保",
+      "year": 2009,
+      "net_profit_yi": 24.64,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "环保",
+      "year": 2010,
+      "net_profit_yi": 67.3,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "环保",
+      "year": 2011,
+      "net_profit_yi": 88.73,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "环保",
+      "year": 2012,
+      "net_profit_yi": 112.65,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "环保",
+      "year": 2013,
+      "net_profit_yi": 118.02,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "环保",
+      "year": 2014,
+      "net_profit_yi": 132.93,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "环保",
+      "year": 2015,
+      "net_profit_yi": 164.77,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "环保",
+      "year": 2016,
+      "net_profit_yi": 205.44,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "环保",
+      "year": 2017,
+      "net_profit_yi": 18.4,
+      "source": "东财反推"
+    },
+    {
+      "industry": "环保",
+      "year": 2018,
+      "net_profit_yi": 22.0,
+      "source": "东财反推"
+    },
+    {
+      "industry": "环保",
+      "year": 2019,
+      "net_profit_yi": 27.85,
+      "source": "东财反推"
+    },
+    {
+      "industry": "环保",
+      "year": 2020,
+      "net_profit_yi": 34.06,
+      "source": "东财反推"
+    },
+    {
+      "industry": "环保",
+      "year": 2021,
+      "net_profit_yi": 35.08,
+      "source": "东财反推"
+    },
+    {
+      "industry": "环保",
+      "year": 2022,
+      "net_profit_yi": 23.2,
+      "source": "东财反推"
+    },
+    {
+      "industry": "环保",
+      "year": 2023,
+      "net_profit_yi": 26.64,
+      "source": "东财反推"
+    },
+    {
+      "industry": "环保",
+      "year": 2024,
+      "net_profit_yi": 30.77,
+      "source": "东财反推"
+    },
+    {
+      "industry": "环保",
+      "year": 2025,
+      "net_profit_yi": 32.54,
+      "source": "东财反推"
+    },
+    {
+      "industry": "环保",
+      "year": 2026,
+      "net_profit_yi": 33.38,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2007,
+      "net_profit_yi": 139.03,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2008,
+      "net_profit_yi": 143.08,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2009,
+      "net_profit_yi": 213.77,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2010,
+      "net_profit_yi": 303.06,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2011,
+      "net_profit_yi": 284.02,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2012,
+      "net_profit_yi": 186.18,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2013,
+      "net_profit_yi": 210.77,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2014,
+      "net_profit_yi": 380.93,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2015,
+      "net_profit_yi": 463.92,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2016,
+      "net_profit_yi": 592.08,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2017,
+      "net_profit_yi": 435.59,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2018,
+      "net_profit_yi": 466.55,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2019,
+      "net_profit_yi": 540.46,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2020,
+      "net_profit_yi": 761.0,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2021,
+      "net_profit_yi": 1228.45,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2022,
+      "net_profit_yi": 1592.33,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2023,
+      "net_profit_yi": 1869.03,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2024,
+      "net_profit_yi": 1754.09,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2025,
+      "net_profit_yi": 1723.85,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2026,
+      "net_profit_yi": 1586.67,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电子",
+      "year": 2007,
+      "net_profit_yi": 67.96,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电子",
+      "year": 2008,
+      "net_profit_yi": 49.78,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电子",
+      "year": 2009,
+      "net_profit_yi": 68.69,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电子",
+      "year": 2010,
+      "net_profit_yi": 106.99,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电子",
+      "year": 2012,
+      "net_profit_yi": 171.19,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电子",
+      "year": 2013,
+      "net_profit_yi": 267.56,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电子",
+      "year": 2014,
+      "net_profit_yi": 313.89,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电子",
+      "year": 2015,
+      "net_profit_yi": 459.41,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电子",
+      "year": 2016,
+      "net_profit_yi": 596.36,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "电子",
+      "year": 2017,
+      "net_profit_yi": 486.95,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电子",
+      "year": 2018,
+      "net_profit_yi": 613.24,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电子",
+      "year": 2019,
+      "net_profit_yi": 661.88,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电子",
+      "year": 2020,
+      "net_profit_yi": 899.85,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电子",
+      "year": 2021,
+      "net_profit_yi": 1258.99,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电子",
+      "year": 2022,
+      "net_profit_yi": 1273.25,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电子",
+      "year": 2023,
+      "net_profit_yi": 1203.42,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电子",
+      "year": 2024,
+      "net_profit_yi": 1320.3,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电子",
+      "year": 2025,
+      "net_profit_yi": 1659.43,
+      "source": "东财反推"
+    },
+    {
+      "industry": "电子",
+      "year": 2026,
+      "net_profit_yi": 2871.37,
+      "source": "东财反推"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2007,
+      "net_profit_yi": 2096.99,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2008,
+      "net_profit_yi": 1416.7,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2009,
+      "net_profit_yi": 1753.31,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2010,
+      "net_profit_yi": 2263.04,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2011,
+      "net_profit_yi": 2192.21,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2012,
+      "net_profit_yi": 1853.81,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2013,
+      "net_profit_yi": 2136.3,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2014,
+      "net_profit_yi": 1691.94,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2015,
+      "net_profit_yi": 829.76,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2016,
+      "net_profit_yi": 467.77,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2017,
+      "net_profit_yi": 642.71,
+      "source": "东财反推"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2018,
+      "net_profit_yi": 1193.6,
+      "source": "东财反推"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2019,
+      "net_profit_yi": 1007.44,
+      "source": "东财反推"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2020,
+      "net_profit_yi": 675.67,
+      "source": "东财反推"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2021,
+      "net_profit_yi": 1589.75,
+      "source": "东财反推"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2022,
+      "net_profit_yi": 2856.31,
+      "source": "东财反推"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2023,
+      "net_profit_yi": 3228.65,
+      "source": "东财反推"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2024,
+      "net_profit_yi": 3480.43,
+      "source": "东财反推"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2025,
+      "net_profit_yi": 2655.77,
+      "source": "东财反推"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2026,
+      "net_profit_yi": 3462.51,
+      "source": "东财反推"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2007,
+      "net_profit_yi": 27.13,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2008,
+      "net_profit_yi": 25.62,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2009,
+      "net_profit_yi": 30.6,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2010,
+      "net_profit_yi": 40.32,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2011,
+      "net_profit_yi": 46.23,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2012,
+      "net_profit_yi": 47.77,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2013,
+      "net_profit_yi": 43.86,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2014,
+      "net_profit_yi": 48.68,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2015,
+      "net_profit_yi": 62.32,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2016,
+      "net_profit_yi": 83.23,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2017,
+      "net_profit_yi": 93.22,
+      "source": "东财反推"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2018,
+      "net_profit_yi": 117.84,
+      "source": "东财反推"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2019,
+      "net_profit_yi": 136.8,
+      "source": "东财反推"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2020,
+      "net_profit_yi": 105.83,
+      "source": "东财反推"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2021,
+      "net_profit_yi": 176.61,
+      "source": "东财反推"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2022,
+      "net_profit_yi": 127.42,
+      "source": "东财反推"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2023,
+      "net_profit_yi": 166.0,
+      "source": "东财反推"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2024,
+      "net_profit_yi": 149.33,
+      "source": "东财反推"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2025,
+      "net_profit_yi": 134.92,
+      "source": "东财反推"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2026,
+      "net_profit_yi": 124.31,
+      "source": "东财反推"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2007,
+      "net_profit_yi": 61.8,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2008,
+      "net_profit_yi": 65.23,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2009,
+      "net_profit_yi": 94.61,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2010,
+      "net_profit_yi": 123.58,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2011,
+      "net_profit_yi": 165.77,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2012,
+      "net_profit_yi": 156.38,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2013,
+      "net_profit_yi": 183.6,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2014,
+      "net_profit_yi": 202.67,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2015,
+      "net_profit_yi": 216.93,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2016,
+      "net_profit_yi": 229.83,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2017,
+      "net_profit_yi": 139.64,
+      "source": "东财反推"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2018,
+      "net_profit_yi": 165.8,
+      "source": "东财反推"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2019,
+      "net_profit_yi": 156.48,
+      "source": "东财反推"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2020,
+      "net_profit_yi": 112.29,
+      "source": "东财反推"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2021,
+      "net_profit_yi": 224.99,
+      "source": "东财反推"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2022,
+      "net_profit_yi": 198.27,
+      "source": "东财反推"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2023,
+      "net_profit_yi": 186.98,
+      "source": "东财反推"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2024,
+      "net_profit_yi": 167.84,
+      "source": "东财反推"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2025,
+      "net_profit_yi": 168.5,
+      "source": "东财反推"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2026,
+      "net_profit_yi": 151.71,
+      "source": "东财反推"
+    },
+    {
+      "industry": "综合",
+      "year": 2007,
+      "net_profit_yi": 17.69,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "综合",
+      "year": 2008,
+      "net_profit_yi": 13.06,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "综合",
+      "year": 2009,
+      "net_profit_yi": 21.31,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "综合",
+      "year": 2010,
+      "net_profit_yi": 32.26,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "综合",
+      "year": 2011,
+      "net_profit_yi": 33.01,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "综合",
+      "year": 2012,
+      "net_profit_yi": 22.32,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "综合",
+      "year": 2013,
+      "net_profit_yi": 14.97,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "综合",
+      "year": 2014,
+      "net_profit_yi": 30.8,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "综合",
+      "year": 2015,
+      "net_profit_yi": 13.77,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "综合",
+      "year": 2016,
+      "net_profit_yi": 23.48,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "综合",
+      "year": 2017,
+      "net_profit_yi": 20.26,
+      "source": "东财反推"
+    },
+    {
+      "industry": "综合",
+      "year": 2018,
+      "net_profit_yi": 18.65,
+      "source": "东财反推"
+    },
+    {
+      "industry": "综合",
+      "year": 2019,
+      "net_profit_yi": 28.25,
+      "source": "东财反推"
+    },
+    {
+      "industry": "综合",
+      "year": 2020,
+      "net_profit_yi": 25.82,
+      "source": "东财反推"
+    },
+    {
+      "industry": "综合",
+      "year": 2021,
+      "net_profit_yi": 45.82,
+      "source": "东财反推"
+    },
+    {
+      "industry": "综合",
+      "year": 2022,
+      "net_profit_yi": 32.42,
+      "source": "东财反推"
+    },
+    {
+      "industry": "综合",
+      "year": 2023,
+      "net_profit_yi": 20.7,
+      "source": "东财反推"
+    },
+    {
+      "industry": "综合",
+      "year": 2024,
+      "net_profit_yi": 19.77,
+      "source": "东财反推"
+    },
+    {
+      "industry": "综合",
+      "year": 2025,
+      "net_profit_yi": 19.41,
+      "source": "东财反推"
+    },
+    {
+      "industry": "综合",
+      "year": 2026,
+      "net_profit_yi": 32.47,
+      "source": "东财反推"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2007,
+      "net_profit_yi": 8.74,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2008,
+      "net_profit_yi": -1.82,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2009,
+      "net_profit_yi": 10.34,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2010,
+      "net_profit_yi": 9.2,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2011,
+      "net_profit_yi": 8.59,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2012,
+      "net_profit_yi": 14.85,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2013,
+      "net_profit_yi": 19.45,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2014,
+      "net_profit_yi": 23.81,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2015,
+      "net_profit_yi": 37.04,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2016,
+      "net_profit_yi": 26.71,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2017,
+      "net_profit_yi": 2.38,
+      "source": "东财反推"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2018,
+      "net_profit_yi": 6.67,
+      "source": "东财反推"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2019,
+      "net_profit_yi": 6.94,
+      "source": "东财反推"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2020,
+      "net_profit_yi": 10.03,
+      "source": "东财反推"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2021,
+      "net_profit_yi": 18.77,
+      "source": "东财反推"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2022,
+      "net_profit_yi": 20.6,
+      "source": "东财反推"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2023,
+      "net_profit_yi": 28.1,
+      "source": "东财反推"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2024,
+      "net_profit_yi": 31.2,
+      "source": "东财反推"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2025,
+      "net_profit_yi": 11.63,
+      "source": "东财反推"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2026,
+      "net_profit_yi": 17.24,
+      "source": "东财反推"
+    },
+    {
+      "industry": "计算机",
+      "year": 2007,
+      "net_profit_yi": 56.77,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "计算机",
+      "year": 2008,
+      "net_profit_yi": 56.75,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "计算机",
+      "year": 2009,
+      "net_profit_yi": 98.57,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "计算机",
+      "year": 2010,
+      "net_profit_yi": 130.83,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "计算机",
+      "year": 2011,
+      "net_profit_yi": 163.98,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "计算机",
+      "year": 2012,
+      "net_profit_yi": 189.69,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "计算机",
+      "year": 2013,
+      "net_profit_yi": 232.51,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "计算机",
+      "year": 2014,
+      "net_profit_yi": 286.2,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "计算机",
+      "year": 2015,
+      "net_profit_yi": 358.56,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "计算机",
+      "year": 2016,
+      "net_profit_yi": 469.01,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "计算机",
+      "year": 2017,
+      "net_profit_yi": 307.08,
+      "source": "东财反推"
+    },
+    {
+      "industry": "计算机",
+      "year": 2018,
+      "net_profit_yi": 429.43,
+      "source": "东财反推"
+    },
+    {
+      "industry": "计算机",
+      "year": 2019,
+      "net_profit_yi": 456.72,
+      "source": "东财反推"
+    },
+    {
+      "industry": "计算机",
+      "year": 2020,
+      "net_profit_yi": 475.91,
+      "source": "东财反推"
+    },
+    {
+      "industry": "计算机",
+      "year": 2021,
+      "net_profit_yi": 575.5,
+      "source": "东财反推"
+    },
+    {
+      "industry": "计算机",
+      "year": 2022,
+      "net_profit_yi": 516.59,
+      "source": "东财反推"
+    },
+    {
+      "industry": "计算机",
+      "year": 2023,
+      "net_profit_yi": 466.11,
+      "source": "东财反推"
+    },
+    {
+      "industry": "计算机",
+      "year": 2024,
+      "net_profit_yi": 525.64,
+      "source": "东财反推"
+    },
+    {
+      "industry": "计算机",
+      "year": 2025,
+      "net_profit_yi": 553.16,
+      "source": "东财反推"
+    },
+    {
+      "industry": "计算机",
+      "year": 2026,
+      "net_profit_yi": 565.29,
+      "source": "东财反推"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2007,
+      "net_profit_yi": 40.96,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2008,
+      "net_profit_yi": 45.17,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2009,
+      "net_profit_yi": 110.15,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2010,
+      "net_profit_yi": 76.0,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2011,
+      "net_profit_yi": 77.67,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2012,
+      "net_profit_yi": 67.06,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2013,
+      "net_profit_yi": 96.24,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2014,
+      "net_profit_yi": 129.86,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2015,
+      "net_profit_yi": 168.2,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2016,
+      "net_profit_yi": 234.01,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2017,
+      "net_profit_yi": 183.67,
+      "source": "东财反推"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2018,
+      "net_profit_yi": 210.04,
+      "source": "东财反推"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2019,
+      "net_profit_yi": 224.23,
+      "source": "东财反推"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2020,
+      "net_profit_yi": 261.05,
+      "source": "东财反推"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2021,
+      "net_profit_yi": 355.33,
+      "source": "东财反推"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2022,
+      "net_profit_yi": 273.52,
+      "source": "东财反推"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2023,
+      "net_profit_yi": 261.09,
+      "source": "东财反推"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2024,
+      "net_profit_yi": 303.13,
+      "source": "东财反推"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2025,
+      "net_profit_yi": 252.09,
+      "source": "东财反推"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2026,
+      "net_profit_yi": 220.81,
+      "source": "东财反推"
+    },
+    {
+      "industry": "通信",
+      "year": 2007,
+      "net_profit_yi": 383.39,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "通信",
+      "year": 2008,
+      "net_profit_yi": 246.95,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "通信",
+      "year": 2009,
+      "net_profit_yi": 233.01,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "通信",
+      "year": 2010,
+      "net_profit_yi": 242.46,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "通信",
+      "year": 2011,
+      "net_profit_yi": 257.41,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "通信",
+      "year": 2012,
+      "net_profit_yi": 202.0,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "通信",
+      "year": 2013,
+      "net_profit_yi": 290.19,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "通信",
+      "year": 2014,
+      "net_profit_yi": 335.16,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "通信",
+      "year": 2015,
+      "net_profit_yi": 383.19,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "通信",
+      "year": 2016,
+      "net_profit_yi": 290.11,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "通信",
+      "year": 2017,
+      "net_profit_yi": 140.62,
+      "source": "东财反推"
+    },
+    {
+      "industry": "通信",
+      "year": 2018,
+      "net_profit_yi": 171.58,
+      "source": "东财反推"
+    },
+    {
+      "industry": "通信",
+      "year": 2019,
+      "net_profit_yi": 178.37,
+      "source": "东财反推"
+    },
+    {
+      "industry": "通信",
+      "year": 2020,
+      "net_profit_yi": 180.96,
+      "source": "东财反推"
+    },
+    {
+      "industry": "通信",
+      "year": 2021,
+      "net_profit_yi": 392.62,
+      "source": "东财反推"
+    },
+    {
+      "industry": "通信",
+      "year": 2022,
+      "net_profit_yi": 1543.69,
+      "source": "东财反推"
+    },
+    {
+      "industry": "通信",
+      "year": 2023,
+      "net_profit_yi": 1742.76,
+      "source": "东财反推"
+    },
+    {
+      "industry": "通信",
+      "year": 2024,
+      "net_profit_yi": 1800.17,
+      "source": "东财反推"
+    },
+    {
+      "industry": "通信",
+      "year": 2025,
+      "net_profit_yi": 1889.31,
+      "source": "东财反推"
+    },
+    {
+      "industry": "通信",
+      "year": 2026,
+      "net_profit_yi": 1979.18,
+      "source": "东财反推"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2007,
+      "net_profit_yi": 477.07,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2008,
+      "net_profit_yi": 182.58,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2009,
+      "net_profit_yi": 201.5,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2010,
+      "net_profit_yi": 311.41,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2011,
+      "net_profit_yi": 201.5,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2012,
+      "net_profit_yi": -39.78,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2013,
+      "net_profit_yi": 98.94,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2014,
+      "net_profit_yi": 60.05,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2015,
+      "net_profit_yi": -507.66,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2016,
+      "net_profit_yi": 95.52,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2017,
+      "net_profit_yi": 335.07,
+      "source": "东财反推"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2018,
+      "net_profit_yi": 848.72,
+      "source": "东财反推"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2019,
+      "net_profit_yi": 478.66,
+      "source": "东财反推"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2020,
+      "net_profit_yi": 463.61,
+      "source": "东财反推"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2021,
+      "net_profit_yi": 804.18,
+      "source": "东财反推"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2022,
+      "net_profit_yi": 534.98,
+      "source": "东财反推"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2023,
+      "net_profit_yi": 212.51,
+      "source": "东财反推"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2024,
+      "net_profit_yi": 405.03,
+      "source": "东财反推"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2025,
+      "net_profit_yi": 239.75,
+      "source": "东财反推"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2026,
+      "net_profit_yi": 207.2,
+      "source": "东财反推"
+    },
+    {
+      "industry": "银行",
+      "year": 2007,
+      "net_profit_yi": 3398.66,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "银行",
+      "year": 2008,
+      "net_profit_yi": 4471.11,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "银行",
+      "year": 2009,
+      "net_profit_yi": 5279.67,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "银行",
+      "year": 2010,
+      "net_profit_yi": 7192.35,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "银行",
+      "year": 2011,
+      "net_profit_yi": 9411.03,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "银行",
+      "year": 2012,
+      "net_profit_yi": 11090.92,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "银行",
+      "year": 2013,
+      "net_profit_yi": 12507.95,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "银行",
+      "year": 2014,
+      "net_profit_yi": 13500.26,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "银行",
+      "year": 2015,
+      "net_profit_yi": 13754.83,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "银行",
+      "year": 2016,
+      "net_profit_yi": 14187.31,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "银行",
+      "year": 2017,
+      "net_profit_yi": 13383.55,
+      "source": "东财反推"
+    },
+    {
+      "industry": "银行",
+      "year": 2018,
+      "net_profit_yi": 14625.06,
+      "source": "东财反推"
+    },
+    {
+      "industry": "银行",
+      "year": 2019,
+      "net_profit_yi": 15844.14,
+      "source": "东财反推"
+    },
+    {
+      "industry": "银行",
+      "year": 2020,
+      "net_profit_yi": 14151.95,
+      "source": "东财反推"
+    },
+    {
+      "industry": "银行",
+      "year": 2021,
+      "net_profit_yi": 16644.55,
+      "source": "东财反推"
+    },
+    {
+      "industry": "银行",
+      "year": 2022,
+      "net_profit_yi": 19379.64,
+      "source": "东财反推"
+    },
+    {
+      "industry": "银行",
+      "year": 2023,
+      "net_profit_yi": 20842.62,
+      "source": "东财反推"
+    },
+    {
+      "industry": "银行",
+      "year": 2024,
+      "net_profit_yi": 20974.05,
+      "source": "东财反推"
+    },
+    {
+      "industry": "银行",
+      "year": 2025,
+      "net_profit_yi": 21098.45,
+      "source": "东财反推"
+    },
+    {
+      "industry": "银行",
+      "year": 2026,
+      "net_profit_yi": 21838.67,
+      "source": "东财反推"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2007,
+      "net_profit_yi": 1468.15,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2008,
+      "net_profit_yi": 609.64,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2009,
+      "net_profit_yi": 1297.42,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2010,
+      "net_profit_yi": 1239.88,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2011,
+      "net_profit_yi": 930.26,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2012,
+      "net_profit_yi": 702.85,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2013,
+      "net_profit_yi": 1096.11,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2014,
+      "net_profit_yi": 1885.83,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2015,
+      "net_profit_yi": 3519.33,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2016,
+      "net_profit_yi": 2367.13,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2017,
+      "net_profit_yi": 1955.12,
+      "source": "东财反推"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2018,
+      "net_profit_yi": 2148.77,
+      "source": "东财反推"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2019,
+      "net_profit_yi": 3266.89,
+      "source": "东财反推"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2020,
+      "net_profit_yi": 3288.92,
+      "source": "东财反推"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2021,
+      "net_profit_yi": 3613.51,
+      "source": "东财反推"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2022,
+      "net_profit_yi": 2623.93,
+      "source": "东财反推"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2023,
+      "net_profit_yi": 2006.39,
+      "source": "东财反推"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2024,
+      "net_profit_yi": 3906.5,
+      "source": "东财反推"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2025,
+      "net_profit_yi": 6368.53,
+      "source": "东财反推"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2026,
+      "net_profit_yi": 4805.59,
+      "source": "东财反推"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2007,
+      "net_profit_yi": 104.41,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2008,
+      "net_profit_yi": 110.09,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2009,
+      "net_profit_yi": 204.99,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2010,
+      "net_profit_yi": 271.95,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2011,
+      "net_profit_yi": 406.66,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2012,
+      "net_profit_yi": 551.53,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2013,
+      "net_profit_yi": 566.78,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2014,
+      "net_profit_yi": 537.92,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2015,
+      "net_profit_yi": 590.54,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2016,
+      "net_profit_yi": 657.71,
+      "source": "Wind历史段"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2017,
+      "net_profit_yi": 679.52,
+      "source": "东财反推"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2018,
+      "net_profit_yi": 908.41,
+      "source": "东财反推"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2019,
+      "net_profit_yi": 1089.19,
+      "source": "东财反推"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2020,
+      "net_profit_yi": 1199.18,
+      "source": "东财反推"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2021,
+      "net_profit_yi": 1406.8,
+      "source": "东财反推"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2022,
+      "net_profit_yi": 1642.22,
+      "source": "东财反推"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2023,
+      "net_profit_yi": 1848.55,
+      "source": "东财反推"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2024,
+      "net_profit_yi": 2010.73,
+      "source": "东财反推"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2025,
+      "net_profit_yi": 1733.42,
+      "source": "东财反推"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2026,
+      "net_profit_yi": 1670.81,
+      "source": "东财反推"
+    }
+  ]
+}

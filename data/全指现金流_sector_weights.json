@@ -1,0 +1,134 @@
+{
+  "source": "Wind get_index_fundamentals",
+  "report_date": "2026-12-02",
+  "count": 100,
+  "top10": 59.77,
+  "max_weight": 10.157,
+  "sectors": [
+    {
+      "sector": "汽车",
+      "weight_pct": 17.97,
+      "count": 10
+    },
+    {
+      "sector": "有色金属",
+      "weight_pct": 11.85,
+      "count": 4
+    },
+    {
+      "sector": "石油石化",
+      "weight_pct": 10.16,
+      "count": 1
+    },
+    {
+      "sector": "家用电器",
+      "weight_pct": 10.01,
+      "count": 4
+    },
+    {
+      "sector": "电力设备",
+      "weight_pct": 9.58,
+      "count": 5
+    },
+    {
+      "sector": "交通运输",
+      "weight_pct": 7.64,
+      "count": 8
+    },
+    {
+      "sector": "医药生物",
+      "weight_pct": 5.51,
+      "count": 12
+    },
+    {
+      "sector": "传媒",
+      "weight_pct": 4.38,
+      "count": 5
+    },
+    {
+      "sector": "钢铁",
+      "weight_pct": 4.29,
+      "count": 2
+    },
+    {
+      "sector": "基础化工",
+      "weight_pct": 4.22,
+      "count": 4
+    },
+    {
+      "sector": "公用事业",
+      "weight_pct": 3.03,
+      "count": 8
+    },
+    {
+      "sector": "纺织服饰",
+      "weight_pct": 2.04,
+      "count": 6
+    },
+    {
+      "sector": "商贸零售",
+      "weight_pct": 1.71,
+      "count": 6
+    },
+    {
+      "sector": "煤炭",
+      "weight_pct": 1.66,
+      "count": 2
+    },
+    {
+      "sector": "社会服务",
+      "weight_pct": 1.08,
+      "count": 3
+    },
+    {
+      "sector": "食品饮料",
+      "weight_pct": 1.02,
+      "count": 4
+    },
+    {
+      "sector": "建筑装饰",
+      "weight_pct": 0.84,
+      "count": 1
+    },
+    {
+      "sector": "建筑材料",
+      "weight_pct": 0.8,
+      "count": 2
+    },
+    {
+      "sector": "轻工制造",
+      "weight_pct": 0.6,
+      "count": 2
+    },
+    {
+      "sector": "农林牧渔",
+      "weight_pct": 0.42,
+      "count": 4
+    },
+    {
+      "sector": "美容护理",
+      "weight_pct": 0.38,
+      "count": 2
+    },
+    {
+      "sector": "机械设备",
+      "weight_pct": 0.35,
+      "count": 2
+    },
+    {
+      "sector": "环保",
+      "weight_pct": 0.28,
+      "count": 1
+    },
+    {
+      "sector": "计算机",
+      "weight_pct": 0.14,
+      "count": 1
+    },
+    {
+      "sector": "通信",
+      "weight_pct": 0.04,
+      "count": 1
+    }
+  ]
+}

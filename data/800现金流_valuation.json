@@ -1,0 +1,16 @@
+{
+  "source": "Wind get_index_fundamentals",
+  "name": "中证800自由现金流指数",
+  "code": "932368.CSI",
+  "date": "2026-12-02",
+  "pe": 15.0089,
+  "pb": 1.9202,
+  "div": 3.6518,
+  "pe_pct": 88.28,
+  "pb_pct": 77.41,
+  "pe_rank": 423,
+  "pe_total": 479,
+  "pb_rank": 371,
+  "pb_total": 479,
+  "note": "Wind「近十年」分位样本实际仅 479 个交易日，起点为 2024-12（指数发布日），非真近十年"
+}

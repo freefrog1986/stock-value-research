@@ -1,0 +1,13 @@
+{
+  "source": "中证指数公司官网 index-list/queryByIndexCode/932365",
+  "asof": "2026-12-02",
+  "index": "中证全指自由现金流指数",
+  "product_count": 26,
+  "etf_count": 13,
+  "total_aum_yi": 90.83,
+  "top1": "华泰柏瑞中证全指自由现金流交易型开放式指数证券投资基金",
+  "top1_aum": 25.12,
+  "top1_share": 27.7,
+  "top3_share": 76.6,
+  "report_note": "规模为官网最新披露值；含 ETF、联接基金与指数基金共 26 只"
+}

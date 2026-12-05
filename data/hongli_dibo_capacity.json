@@ -1,0 +1,16 @@
+{
+  "source": "Wind get_index_basicinfo / search_funds / get_index_fundamentals",
+  "asof": "2026-12-02",
+  "tracking_fund_count": 38,
+  "manager_count": 13,
+  "etf_count": 8,
+  "etf_aum_yi": 469.6,
+  "etf_aum_report_date": "2026-09-30（广发中证红利低波动ETF为2026-10-30）",
+  "top2_aum_yi": 437.37,
+  "top2_share_pct": 93.1,
+  "total_mcap_yi": 218653.0,
+  "free_float_mcap_yi": 40867.0,
+  "one_year_turnover_wanyi": 10.1243,
+  "implied_daily_turnover_yi": 418.0,
+  "note": "日均成交额按近一年约242个交易日折算，为估算值；规模为季报口径非实时。"
+}

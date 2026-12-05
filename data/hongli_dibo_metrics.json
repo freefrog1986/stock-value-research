@@ -1,0 +1,28 @@
+{
+  "full": {
+    "ann_ret": 0.12238835351782873,
+    "ann_vol": 0.2619368911884131,
+    "sharpe": 0.3908893972639388,
+    "mdd": -0.6437432516628229,
+    "peak": "2007-09",
+    "trough": "2008-10",
+    "peak_val": 6131.14,
+    "trough_val": 2184.26,
+    "recovery_months": 74,
+    "recovery_date": "2014-12",
+    "down_from_peak_months": 13
+  },
+  "ten": {
+    "ann_ret": 0.041109418725073565,
+    "ann_vol": 0.1576042164159406,
+    "sharpe": 0.13393942881174395,
+    "mdd": -0.25727245670125864,
+    "peak": "2018-01",
+    "trough": "2018-10",
+    "peak_val": 9642.89,
+    "trough_val": 7162.04,
+    "recovery_months": 53,
+    "recovery_date": "2023-03",
+    "down_from_peak_months": 9
+  }
+}

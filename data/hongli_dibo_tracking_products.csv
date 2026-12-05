@@ -1,0 +1,9 @@
+fund_name,product_type,aum_yi,report_date,source
+华泰柏瑞红利低波ETF,ETF,312.8798,2026-09-30,Wind search_funds / get_index_basicinfo
+易方达中证红利低波动ETF,ETF,124.4856,2026-09-30,Wind search_funds / get_index_basicinfo
+华夏中证红利低波动ETF,ETF,16.3567,2026-09-30,Wind search_funds / get_index_basicinfo
+泰康中证红利低波动ETF,ETF,7.5487,2026-09-30,Wind search_funds / get_index_basicinfo
+富国中证红利低波动ETF,ETF,4.8445,2026-09-30,Wind search_funds / get_index_basicinfo
+广发中证红利低波动ETF,ETF,2.097,2026-10-30,Wind search_funds / get_index_basicinfo
+国泰海通中证红利低波动ETF,ETF,0.7345,2026-09-30,Wind search_funds / get_index_basicinfo
+永赢中证红利低波动ETF,ETF,0.6494,2026-09-30,Wind search_funds / get_index_basicinfo

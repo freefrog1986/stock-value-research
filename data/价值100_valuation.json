@@ -1,0 +1,15 @@
+{
+  "source": "Wind get_index_fundamentals",
+  "name": "国证价值100指数",
+  "code": "980081.CNI",
+  "date": "2026-12-02",
+  "pe": 9.259,
+  "pb": 0.8357,
+  "div": 4.9761,
+  "pe_pct": 10.2226,
+  "pb_pct": 2.7205,
+  "pe_rank": 249,
+  "pe_total": 2427,
+  "pb_rank": 67,
+  "note": "分位样本2427个交易日（约10年）"
+}

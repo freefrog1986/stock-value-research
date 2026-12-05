@@ -1,0 +1,217 @@
+{
+  "source": "各指数 Wind 行业权重汇总",
+  "asof": "2026-12-02",
+  "note": "五个指数同一行业权重直接相加（不同指数之间存在重复成分，非组合权重，仅用于看行业在价值指数体系中的普遍性）",
+  "rows": [
+    {
+      "sector": "银行",
+      "total_weight_pct": 76.26,
+      "total_count": 38,
+      "index_count": 2,
+      "indices": "中证红利低波动指数、国证价值100指数"
+    },
+    {
+      "sector": "汽车",
+      "total_weight_pct": 56.98,
+      "total_count": 29,
+      "index_count": 4,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "家用电器",
+      "total_weight_pct": 48.09,
+      "total_count": 15,
+      "index_count": 5,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、中证红利低波动指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "石油石化",
+      "total_weight_pct": 37.28,
+      "total_count": 7,
+      "index_count": 5,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、中证红利低波动指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "通信",
+      "total_weight_pct": 36.0,
+      "total_count": 8,
+      "index_count": 5,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、中证红利低波动指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "有色金属",
+      "total_weight_pct": 30.57,
+      "total_count": 13,
+      "index_count": 4,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "交通运输",
+      "total_weight_pct": 30.18,
+      "total_count": 33,
+      "index_count": 5,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、中证红利低波动指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "电力设备",
+      "total_weight_pct": 22.45,
+      "total_count": 17,
+      "index_count": 4,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "医药生物",
+      "total_weight_pct": 19.46,
+      "total_count": 41,
+      "index_count": 5,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、中证红利低波动指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "食品饮料",
+      "total_weight_pct": 16.46,
+      "total_count": 9,
+      "index_count": 4,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "钢铁",
+      "total_weight_pct": 16.05,
+      "total_count": 14,
+      "index_count": 5,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、中证红利低波动指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "建筑装饰",
+      "total_weight_pct": 15.54,
+      "total_count": 16,
+      "index_count": 4,
+      "indices": "中证全指自由现金流指数、中证红利低波动指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "基础化工",
+      "total_weight_pct": 13.39,
+      "total_count": 16,
+      "index_count": 5,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、中证红利低波动指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "传媒",
+      "total_weight_pct": 13.36,
+      "total_count": 21,
+      "index_count": 5,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、中证红利低波动指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "煤炭",
+      "total_weight_pct": 11.39,
+      "total_count": 10,
+      "index_count": 4,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "公用事业",
+      "total_weight_pct": 10.7,
+      "total_count": 19,
+      "index_count": 4,
+      "indices": "中证全指自由现金流指数、中证红利低波动指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "机械设备",
+      "total_weight_pct": 9.75,
+      "total_count": 16,
+      "index_count": 5,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、中证红利低波动指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "纺织服饰",
+      "total_weight_pct": 6.15,
+      "total_count": 18,
+      "index_count": 4,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "建筑材料",
+      "total_weight_pct": 5.12,
+      "total_count": 8,
+      "index_count": 5,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、中证红利低波动指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "电子",
+      "total_weight_pct": 4.3,
+      "total_count": 2,
+      "index_count": 1,
+      "indices": "国证自由现金流指数"
+    },
+    {
+      "sector": "环保",
+      "total_weight_pct": 3.56,
+      "total_count": 8,
+      "index_count": 4,
+      "indices": "中证全指自由现金流指数、中证红利低波动指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "商贸零售",
+      "total_weight_pct": 3.48,
+      "total_count": 11,
+      "index_count": 3,
+      "indices": "中证全指自由现金流指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "轻工制造",
+      "total_weight_pct": 2.33,
+      "total_count": 9,
+      "index_count": 4,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、国证价值100指数、国证自由现金流指数"
+    },
+    {
+      "sector": "房地产",
+      "total_weight_pct": 2.31,
+      "total_count": 2,
+      "index_count": 2,
+      "indices": "中证红利低波动指数、国证自由现金流指数"
+    },
+    {
+      "sector": "农林牧渔",
+      "total_weight_pct": 2.29,
+      "total_count": 7,
+      "index_count": 3,
+      "indices": "中证全指自由现金流指数、中证红利低波动指数、国证自由现金流指数"
+    },
+    {
+      "sector": "国防军工",
+      "total_weight_pct": 2.08,
+      "total_count": 1,
+      "index_count": 1,
+      "indices": "国证自由现金流指数"
+    },
+    {
+      "sector": "非银金融",
+      "total_weight_pct": 1.64,
+      "total_count": 1,
+      "index_count": 1,
+      "indices": "中证红利低波动指数"
+    },
+    {
+      "sector": "社会服务",
+      "total_weight_pct": 1.56,
+      "total_count": 4,
+      "index_count": 2,
+      "indices": "中证全指自由现金流指数、国证自由现金流指数"
+    },
+    {
+      "sector": "计算机",
+      "total_weight_pct": 0.81,
+      "total_count": 4,
+      "index_count": 3,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数、国证价值100指数"
+    },
+    {
+      "sector": "美容护理",
+      "total_weight_pct": 0.49,
+      "total_count": 3,
+      "index_count": 2,
+      "indices": "中证800自由现金流指数、中证全指自由现金流指数"
+    }
+  ]
+}

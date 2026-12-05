@@ -1,0 +1,2982 @@
+{
+  "source": "东方财富 RPT_VALUEINDUSTRY_DET（PE/市值反推利润）+ 申万↔东财板块映射",
+  "asof": "2026-12-02",
+  "note": "行业利润 = Σ(东财子板块总市值/PE_TTM)，单位亿元；映射为按业务归属的板块归拢，非官方申万口径，仅用于看长周期趋势",
+  "mapping": {
+    "农林牧渔": [
+      "种植业",
+      "养殖业",
+      "饲料",
+      "渔业",
+      "农产品加工",
+      "农业综合Ⅱ"
+    ],
+    "基础化工": [
+      "化学制品",
+      "化学原料",
+      "化学纤维",
+      "农化制品",
+      "塑料",
+      "橡胶",
+      "炼化及贸易"
+    ],
+    "钢铁": [
+      "普钢",
+      "特钢Ⅱ",
+      "冶钢原料"
+    ],
+    "有色金属": [
+      "小金属",
+      "贵金属",
+      "能源金属",
+      "工业金属",
+      "金属新材料"
+    ],
+    "电子": [
+      "半导体",
+      "元件",
+      "光学光电子",
+      "消费电子",
+      "电子化学品Ⅱ",
+      "其他电子Ⅱ"
+    ],
+    "汽车": [
+      "汽车整车",
+      "汽车零部件",
+      "汽车服务",
+      "商用车",
+      "乘用车"
+    ],
+    "家用电器": [
+      "白色家电",
+      "黑色家电",
+      "小家电",
+      "厨卫电器",
+      "照明设备Ⅱ",
+      "家电零部件Ⅱ",
+      "其他家电Ⅱ"
+    ],
+    "食品饮料": [
+      "白酒Ⅱ",
+      "饮料乳品",
+      "食品加工",
+      "休闲食品",
+      "调味发酵品Ⅱ",
+      "非白酒"
+    ],
+    "纺织服饰": [
+      "纺织制造",
+      "服装家纺",
+      "饰品"
+    ],
+    "轻工制造": [
+      "造纸",
+      "包装印刷",
+      "家居用品",
+      "文娱用品"
+    ],
+    "医药生物": [
+      "化学制药",
+      "中药Ⅱ",
+      "生物制品",
+      "医疗器械",
+      "医疗服务",
+      "医药商业"
+    ],
+    "公用事业": [
+      "电力",
+      "燃气Ⅱ"
+    ],
+    "交通运输": [
+      "航运港口",
+      "物流",
+      "铁路公路",
+      "航空机场"
+    ],
+    "房地产": [
+      "房地产开发",
+      "房地产服务"
+    ],
+    "商贸零售": [
+      "商业百货",
+      "贸易Ⅱ",
+      "互联网电商",
+      "专业连锁Ⅱ",
+      "一般零售"
+    ],
+    "社会服务": [
+      "旅游及景区",
+      "旅游零售Ⅱ",
+      "酒店餐饮",
+      "教育",
+      "专业服务",
+      "人力资源服务"
+    ],
+    "银行": [
+      "银行Ⅱ"
+    ],
+    "非银金融": [
+      "证券Ⅱ",
+      "保险Ⅱ",
+      "多元金融"
+    ],
+    "综合": [
+      "综合Ⅱ"
+    ],
+    "建筑材料": [
+      "装修建材",
+      "水泥",
+      "玻璃玻纤"
+    ],
+    "建筑装饰": [
+      "基础建设",
+      "房屋建设Ⅱ",
+      "专业工程",
+      "装修装饰Ⅱ",
+      "工程咨询服务Ⅱ"
+    ],
+    "电力设备": [
+      "光伏设备",
+      "风电设备",
+      "电网设备",
+      "其他电源设备Ⅱ",
+      "电机Ⅱ",
+      "电池"
+    ],
+    "机械设备": [
+      "通用设备",
+      "专用设备",
+      "工程机械",
+      "自动化设备"
+    ],
+    "国防军工": [
+      "航天装备Ⅱ",
+      "航空装备Ⅱ",
+      "军工电子Ⅱ",
+      "航海装备Ⅱ"
+    ],
+    "计算机": [
+      "软件开发",
+      "计算机设备",
+      "IT服务Ⅱ"
+    ],
+    "传媒": [
+      "出版",
+      "影视院线",
+      "广告营销",
+      "游戏Ⅱ",
+      "数字媒体"
+    ],
+    "通信": [
+      "通信服务",
+      "通信设备"
+    ],
+    "煤炭": [
+      "煤炭开采",
+      "焦炭Ⅱ"
+    ],
+    "石油石化": [
+      "油气开采Ⅱ",
+      "油服工程",
+      "炼化及贸易"
+    ],
+    "环保": [
+      "环保设备Ⅱ"
+    ],
+    "美容护理": [
+      "医疗美容"
+    ]
+  },
+  "rows": [
+    {
+      "industry": "交通运输",
+      "year": 2017,
+      "net_profit_yi": 915.51,
+      "total_mc_yi": 26086.09,
+      "pb_avg": 3.06,
+      "n_boards": 4,
+      "boards": "航运港口|物流|铁路公路|航空机场"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2018,
+      "net_profit_yi": 839.83,
+      "total_mc_yi": 18505.31,
+      "pb_avg": 1.951,
+      "n_boards": 4,
+      "boards": "航运港口|物流|铁路公路|航空机场"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2019,
+      "net_profit_yi": 1089.31,
+      "total_mc_yi": 23076.86,
+      "pb_avg": 2.052,
+      "n_boards": 4,
+      "boards": "航运港口|物流|铁路公路|航空机场"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2020,
+      "net_profit_yi": 697.0,
+      "total_mc_yi": 27817.41,
+      "pb_avg": 2.709,
+      "n_boards": 4,
+      "boards": "航运港口|物流|铁路公路|航空机场"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2021,
+      "net_profit_yi": 1045.89,
+      "total_mc_yi": 31431.05,
+      "pb_avg": 2.288,
+      "n_boards": 4,
+      "boards": "航运港口|物流|铁路公路|航空机场"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2022,
+      "net_profit_yi": 1252.1,
+      "total_mc_yi": 31419.09,
+      "pb_avg": 2.29,
+      "n_boards": 4,
+      "boards": "航运港口|物流|铁路公路|航空机场"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2023,
+      "net_profit_yi": 1440.12,
+      "total_mc_yi": 28024.13,
+      "pb_avg": 1.988,
+      "n_boards": 4,
+      "boards": "航运港口|物流|铁路公路|航空机场"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2024,
+      "net_profit_yi": 1551.05,
+      "total_mc_yi": 34349.94,
+      "pb_avg": 2.796,
+      "n_boards": 4,
+      "boards": "航运港口|物流|铁路公路|航空机场"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2025,
+      "net_profit_yi": 1423.75,
+      "total_mc_yi": 34442.8,
+      "pb_avg": 2.546,
+      "n_boards": 4,
+      "boards": "航运港口|物流|铁路公路|航空机场"
+    },
+    {
+      "industry": "交通运输",
+      "year": 2026,
+      "net_profit_yi": 1724.6,
+      "total_mc_yi": 31777.89,
+      "pb_avg": 1.89,
+      "n_boards": 4,
+      "boards": "航运港口|物流|铁路公路|航空机场"
+    },
+    {
+      "industry": "传媒",
+      "year": 2017,
+      "net_profit_yi": 367.88,
+      "total_mc_yi": 14133.15,
+      "pb_avg": 8.865,
+      "n_boards": 5,
+      "boards": "出版|影视院线|广告营销|游戏Ⅱ|数字媒体"
+    },
+    {
+      "industry": "传媒",
+      "year": 2018,
+      "net_profit_yi": 385.05,
+      "total_mc_yi": 9116.91,
+      "pb_avg": 3.355,
+      "n_boards": 5,
+      "boards": "出版|影视院线|广告营销|游戏Ⅱ|数字媒体"
+    },
+    {
+      "industry": "传媒",
+      "year": 2019,
+      "net_profit_yi": 235.28,
+      "total_mc_yi": 11925.37,
+      "pb_avg": 4.471,
+      "n_boards": 5,
+      "boards": "出版|影视院线|广告营销|游戏Ⅱ|数字媒体"
+    },
+    {
+      "industry": "传媒",
+      "year": 2020,
+      "net_profit_yi": 310.1,
+      "total_mc_yi": 12613.78,
+      "pb_avg": 5.303,
+      "n_boards": 5,
+      "boards": "出版|影视院线|广告营销|游戏Ⅱ|数字媒体"
+    },
+    {
+      "industry": "传媒",
+      "year": 2021,
+      "net_profit_yi": 360.68,
+      "total_mc_yi": 13406.23,
+      "pb_avg": 4.184,
+      "n_boards": 5,
+      "boards": "出版|影视院线|广告营销|游戏Ⅱ|数字媒体"
+    },
+    {
+      "industry": "传媒",
+      "year": 2022,
+      "net_profit_yi": 333.16,
+      "total_mc_yi": 10353.14,
+      "pb_avg": 3.497,
+      "n_boards": 5,
+      "boards": "出版|影视院线|广告营销|游戏Ⅱ|数字媒体"
+    },
+    {
+      "industry": "传媒",
+      "year": 2023,
+      "net_profit_yi": 275.03,
+      "total_mc_yi": 12501.24,
+      "pb_avg": 3.969,
+      "n_boards": 5,
+      "boards": "出版|影视院线|广告营销|游戏Ⅱ|数字媒体"
+    },
+    {
+      "industry": "传媒",
+      "year": 2024,
+      "net_profit_yi": 294.99,
+      "total_mc_yi": 12859.18,
+      "pb_avg": 4.353,
+      "n_boards": 5,
+      "boards": "出版|影视院线|广告营销|游戏Ⅱ|数字媒体"
+    },
+    {
+      "industry": "传媒",
+      "year": 2025,
+      "net_profit_yi": 347.3,
+      "total_mc_yi": 15645.25,
+      "pb_avg": 7.517,
+      "n_boards": 5,
+      "boards": "出版|影视院线|广告营销|游戏Ⅱ|数字媒体"
+    },
+    {
+      "industry": "传媒",
+      "year": 2026,
+      "net_profit_yi": 272.12,
+      "total_mc_yi": 12106.61,
+      "pb_avg": 5.272,
+      "n_boards": 5,
+      "boards": "出版|影视院线|广告营销|游戏Ⅱ|数字媒体"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2017,
+      "net_profit_yi": 440.9,
+      "total_mc_yi": 20009.74,
+      "pb_avg": 3.322,
+      "n_boards": 2,
+      "boards": "电力|燃气Ⅱ"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2018,
+      "net_profit_yi": 530.66,
+      "total_mc_yi": 16626.01,
+      "pb_avg": 2.323,
+      "n_boards": 2,
+      "boards": "电力|燃气Ⅱ"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2019,
+      "net_profit_yi": 888.95,
+      "total_mc_yi": 19613.98,
+      "pb_avg": 2.405,
+      "n_boards": 2,
+      "boards": "电力|燃气Ⅱ"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2020,
+      "net_profit_yi": 880.58,
+      "total_mc_yi": 21112.27,
+      "pb_avg": 2.508,
+      "n_boards": 2,
+      "boards": "电力|燃气Ⅱ"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2021,
+      "net_profit_yi": 739.24,
+      "total_mc_yi": 32365.06,
+      "pb_avg": 2.716,
+      "n_boards": 2,
+      "boards": "电力|燃气Ⅱ"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2022,
+      "net_profit_yi": 1039.94,
+      "total_mc_yi": 29877.54,
+      "pb_avg": 2.581,
+      "n_boards": 2,
+      "boards": "电力|燃气Ⅱ"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2023,
+      "net_profit_yi": 1280.55,
+      "total_mc_yi": 31337.59,
+      "pb_avg": 2.12,
+      "n_boards": 2,
+      "boards": "电力|燃气Ⅱ"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2024,
+      "net_profit_yi": 1612.54,
+      "total_mc_yi": 35444.31,
+      "pb_avg": 2.319,
+      "n_boards": 2,
+      "boards": "电力|燃气Ⅱ"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2025,
+      "net_profit_yi": 1492.97,
+      "total_mc_yi": 38888.48,
+      "pb_avg": 2.439,
+      "n_boards": 2,
+      "boards": "电力|燃气Ⅱ"
+    },
+    {
+      "industry": "公用事业",
+      "year": 2026,
+      "net_profit_yi": 1424.62,
+      "total_mc_yi": 41133.79,
+      "pb_avg": 2.477,
+      "n_boards": 2,
+      "boards": "电力|燃气Ⅱ"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2017,
+      "net_profit_yi": 174.96,
+      "total_mc_yi": 7073.81,
+      "pb_avg": 3.761,
+      "n_boards": 6,
+      "boards": "种植业|养殖业|饲料|渔业|农产品加工|农业综合Ⅱ"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2018,
+      "net_profit_yi": 166.03,
+      "total_mc_yi": 6009.94,
+      "pb_avg": 2.906,
+      "n_boards": 6,
+      "boards": "种植业|养殖业|饲料|渔业|农产品加工|农业综合Ⅱ"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2019,
+      "net_profit_yi": 167.17,
+      "total_mc_yi": 9954.59,
+      "pb_avg": 3.306,
+      "n_boards": 6,
+      "boards": "种植业|养殖业|饲料|渔业|农产品加工|农业综合Ⅱ"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2020,
+      "net_profit_yi": 706.05,
+      "total_mc_yi": 18372.5,
+      "pb_avg": 9.452,
+      "n_boards": 6,
+      "boards": "种植业|养殖业|饲料|渔业|农产品加工|农业综合Ⅱ"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2021,
+      "net_profit_yi": 315.0,
+      "total_mc_yi": 15869.19,
+      "pb_avg": 5.126,
+      "n_boards": 6,
+      "boards": "种植业|养殖业|饲料|渔业|农产品加工|农业综合Ⅱ"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2022,
+      "net_profit_yi": 184.99,
+      "total_mc_yi": 14193.85,
+      "pb_avg": 4.111,
+      "n_boards": 6,
+      "boards": "种植业|养殖业|饲料|渔业|农产品加工|农业综合Ⅱ"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2023,
+      "net_profit_yi": 388.87,
+      "total_mc_yi": 12578.71,
+      "pb_avg": 3.592,
+      "n_boards": 6,
+      "boards": "种植业|养殖业|饲料|渔业|农产品加工|农业综合Ⅱ"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2024,
+      "net_profit_yi": 302.7,
+      "total_mc_yi": 11919.77,
+      "pb_avg": 3.876,
+      "n_boards": 6,
+      "boards": "种植业|养殖业|饲料|渔业|农产品加工|农业综合Ⅱ"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2025,
+      "net_profit_yi": 428.94,
+      "total_mc_yi": 13203.51,
+      "pb_avg": 5.973,
+      "n_boards": 6,
+      "boards": "种植业|养殖业|饲料|渔业|农产品加工|农业综合Ⅱ"
+    },
+    {
+      "industry": "农林牧渔",
+      "year": 2026,
+      "net_profit_yi": 331.44,
+      "total_mc_yi": 11356.88,
+      "pb_avg": 4.633,
+      "n_boards": 6,
+      "boards": "种植业|养殖业|饲料|渔业|农产品加工|农业综合Ⅱ"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2017,
+      "net_profit_yi": 703.93,
+      "total_mc_yi": 37496.65,
+      "pb_avg": 7.055,
+      "n_boards": 6,
+      "boards": "化学制药|中药Ⅱ|生物制品|医疗器械|医疗服务|医药商业"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2018,
+      "net_profit_yi": 922.64,
+      "total_mc_yi": 29981.16,
+      "pb_avg": 5.607,
+      "n_boards": 6,
+      "boards": "化学制药|中药Ⅱ|生物制品|医疗器械|医疗服务|医药商业"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2019,
+      "net_profit_yi": 917.81,
+      "total_mc_yi": 43204.82,
+      "pb_avg": 7.253,
+      "n_boards": 6,
+      "boards": "化学制药|中药Ⅱ|生物制品|医疗器械|医疗服务|医药商业"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2020,
+      "net_profit_yi": 1062.96,
+      "total_mc_yi": 76495.58,
+      "pb_avg": 11.088,
+      "n_boards": 6,
+      "boards": "化学制药|中药Ⅱ|生物制品|医疗器械|医疗服务|医药商业"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2021,
+      "net_profit_yi": 1445.81,
+      "total_mc_yi": 82158.91,
+      "pb_avg": 8.183,
+      "n_boards": 6,
+      "boards": "化学制药|中药Ⅱ|生物制品|医疗器械|医疗服务|医药商业"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2022,
+      "net_profit_yi": 1521.31,
+      "total_mc_yi": 71646.39,
+      "pb_avg": 5.618,
+      "n_boards": 6,
+      "boards": "化学制药|中药Ⅱ|生物制品|医疗器械|医疗服务|医药商业"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2023,
+      "net_profit_yi": 1708.45,
+      "total_mc_yi": 68543.14,
+      "pb_avg": 5.734,
+      "n_boards": 6,
+      "boards": "化学制药|中药Ⅱ|生物制品|医疗器械|医疗服务|医药商业"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2024,
+      "net_profit_yi": 1472.55,
+      "total_mc_yi": 59587.73,
+      "pb_avg": 4.103,
+      "n_boards": 6,
+      "boards": "化学制药|中药Ⅱ|生物制品|医疗器械|医疗服务|医药商业"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2025,
+      "net_profit_yi": 1478.78,
+      "total_mc_yi": 69487.83,
+      "pb_avg": 4.914,
+      "n_boards": 6,
+      "boards": "化学制药|中药Ⅱ|生物制品|医疗器械|医疗服务|医药商业"
+    },
+    {
+      "industry": "医药生物",
+      "year": 2026,
+      "net_profit_yi": 1460.72,
+      "total_mc_yi": 62223.89,
+      "pb_avg": 4.267,
+      "n_boards": 6,
+      "boards": "化学制药|中药Ⅱ|生物制品|医疗器械|医疗服务|医药商业"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2017,
+      "net_profit_yi": 164.46,
+      "total_mc_yi": 8620.28,
+      "pb_avg": 3.795,
+      "n_boards": 4,
+      "boards": "贸易Ⅱ|互联网电商|专业连锁Ⅱ|一般零售"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2018,
+      "net_profit_yi": 282.2,
+      "total_mc_yi": 6544.88,
+      "pb_avg": 2.165,
+      "n_boards": 4,
+      "boards": "贸易Ⅱ|互联网电商|专业连锁Ⅱ|一般零售"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2019,
+      "net_profit_yi": 287.52,
+      "total_mc_yi": 8076.75,
+      "pb_avg": 2.983,
+      "n_boards": 4,
+      "boards": "贸易Ⅱ|互联网电商|专业连锁Ⅱ|一般零售"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2020,
+      "net_profit_yi": 226.1,
+      "total_mc_yi": 8602.47,
+      "pb_avg": 3.405,
+      "n_boards": 4,
+      "boards": "贸易Ⅱ|互联网电商|专业连锁Ⅱ|一般零售"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2021,
+      "net_profit_yi": 291.17,
+      "total_mc_yi": 8611.09,
+      "pb_avg": 3.815,
+      "n_boards": 4,
+      "boards": "贸易Ⅱ|互联网电商|专业连锁Ⅱ|一般零售"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2022,
+      "net_profit_yi": 174.87,
+      "total_mc_yi": 7669.82,
+      "pb_avg": 3.621,
+      "n_boards": 4,
+      "boards": "贸易Ⅱ|互联网电商|专业连锁Ⅱ|一般零售"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2023,
+      "net_profit_yi": 181.57,
+      "total_mc_yi": 7305.54,
+      "pb_avg": 2.712,
+      "n_boards": 4,
+      "boards": "贸易Ⅱ|互联网电商|专业连锁Ⅱ|一般零售"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2024,
+      "net_profit_yi": 164.96,
+      "total_mc_yi": 8924.78,
+      "pb_avg": 3.519,
+      "n_boards": 4,
+      "boards": "贸易Ⅱ|互联网电商|专业连锁Ⅱ|一般零售"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2025,
+      "net_profit_yi": 141.73,
+      "total_mc_yi": 9683.8,
+      "pb_avg": 4.104,
+      "n_boards": 4,
+      "boards": "贸易Ⅱ|互联网电商|专业连锁Ⅱ|一般零售"
+    },
+    {
+      "industry": "商贸零售",
+      "year": 2026,
+      "net_profit_yi": 169.96,
+      "total_mc_yi": 6612.74,
+      "pb_avg": 2.802,
+      "n_boards": 4,
+      "boards": "贸易Ⅱ|互联网电商|专业连锁Ⅱ|一般零售"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2017,
+      "net_profit_yi": 84.46,
+      "total_mc_yi": 8599.48,
+      "pb_avg": 8.253,
+      "n_boards": 4,
+      "boards": "航天装备Ⅱ|航空装备Ⅱ|军工电子Ⅱ|航海装备Ⅱ"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2018,
+      "net_profit_yi": 104.21,
+      "total_mc_yi": 6276.74,
+      "pb_avg": 3.189,
+      "n_boards": 4,
+      "boards": "航天装备Ⅱ|航空装备Ⅱ|军工电子Ⅱ|航海装备Ⅱ"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2019,
+      "net_profit_yi": 132.14,
+      "total_mc_yi": 9352.32,
+      "pb_avg": 3.757,
+      "n_boards": 4,
+      "boards": "航天装备Ⅱ|航空装备Ⅱ|军工电子Ⅱ|航海装备Ⅱ"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2020,
+      "net_profit_yi": 206.77,
+      "total_mc_yi": 20058.81,
+      "pb_avg": 6.477,
+      "n_boards": 4,
+      "boards": "航天装备Ⅱ|航空装备Ⅱ|军工电子Ⅱ|航海装备Ⅱ"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2021,
+      "net_profit_yi": 255.34,
+      "total_mc_yi": 23033.52,
+      "pb_avg": 5.787,
+      "n_boards": 4,
+      "boards": "航天装备Ⅱ|航空装备Ⅱ|军工电子Ⅱ|航海装备Ⅱ"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2022,
+      "net_profit_yi": 300.17,
+      "total_mc_yi": 19075.8,
+      "pb_avg": 4.198,
+      "n_boards": 4,
+      "boards": "航天装备Ⅱ|航空装备Ⅱ|军工电子Ⅱ|航海装备Ⅱ"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2023,
+      "net_profit_yi": 266.83,
+      "total_mc_yi": 19110.26,
+      "pb_avg": 3.971,
+      "n_boards": 4,
+      "boards": "航天装备Ⅱ|航空装备Ⅱ|军工电子Ⅱ|航海装备Ⅱ"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2024,
+      "net_profit_yi": 265.14,
+      "total_mc_yi": 21287.06,
+      "pb_avg": 4.492,
+      "n_boards": 4,
+      "boards": "航天装备Ⅱ|航空装备Ⅱ|军工电子Ⅱ|航海装备Ⅱ"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2025,
+      "net_profit_yi": 290.61,
+      "total_mc_yi": 31975.74,
+      "pb_avg": 6.997,
+      "n_boards": 4,
+      "boards": "航天装备Ⅱ|航空装备Ⅱ|军工电子Ⅱ|航海装备Ⅱ"
+    },
+    {
+      "industry": "国防军工",
+      "year": 2026,
+      "net_profit_yi": 485.22,
+      "total_mc_yi": 25285.53,
+      "pb_avg": 5.493,
+      "n_boards": 4,
+      "boards": "航天装备Ⅱ|航空装备Ⅱ|军工电子Ⅱ|航海装备Ⅱ"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2017,
+      "net_profit_yi": 1052.06,
+      "total_mc_yi": 45483.27,
+      "pb_avg": 3.699,
+      "n_boards": 7,
+      "boards": "化学制品|化学原料|化学纤维|农化制品|塑料|橡胶|炼化及贸易"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2018,
+      "net_profit_yi": 1732.38,
+      "total_mc_yi": 36432.12,
+      "pb_avg": 2.386,
+      "n_boards": 7,
+      "boards": "化学制品|化学原料|化学纤维|农化制品|塑料|橡胶|炼化及贸易"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2019,
+      "net_profit_yi": 1539.76,
+      "total_mc_yi": 39498.23,
+      "pb_avg": 2.546,
+      "n_boards": 7,
+      "boards": "化学制品|化学原料|化学纤维|农化制品|塑料|橡胶|炼化及贸易"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2020,
+      "net_profit_yi": 1202.11,
+      "total_mc_yi": 45677.0,
+      "pb_avg": 3.57,
+      "n_boards": 7,
+      "boards": "化学制品|化学原料|化学纤维|农化制品|塑料|橡胶|炼化及贸易"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2021,
+      "net_profit_yi": 2743.54,
+      "total_mc_yi": 64557.03,
+      "pb_avg": 5.065,
+      "n_boards": 7,
+      "boards": "化学制品|化学原料|化学纤维|农化制品|塑料|橡胶|炼化及贸易"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2022,
+      "net_profit_yi": 3140.0,
+      "total_mc_yi": 55811.04,
+      "pb_avg": 3.41,
+      "n_boards": 7,
+      "boards": "化学制品|化学原料|化学纤维|农化制品|塑料|橡胶|炼化及贸易"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2023,
+      "net_profit_yi": 2802.26,
+      "total_mc_yi": 56897.78,
+      "pb_avg": 2.796,
+      "n_boards": 7,
+      "boards": "化学制品|化学原料|化学纤维|农化制品|塑料|橡胶|炼化及贸易"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2024,
+      "net_profit_yi": 2811.31,
+      "total_mc_yi": 61386.4,
+      "pb_avg": 2.509,
+      "n_boards": 7,
+      "boards": "化学制品|化学原料|化学纤维|农化制品|塑料|橡胶|炼化及贸易"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2025,
+      "net_profit_yi": 2448.98,
+      "total_mc_yi": 77199.3,
+      "pb_avg": 3.857,
+      "n_boards": 7,
+      "boards": "化学制品|化学原料|化学纤维|农化制品|塑料|橡胶|炼化及贸易"
+    },
+    {
+      "industry": "基础化工",
+      "year": 2026,
+      "net_profit_yi": 3234.52,
+      "total_mc_yi": 71034.93,
+      "pb_avg": 4.027,
+      "n_boards": 7,
+      "boards": "化学制品|化学原料|化学纤维|农化制品|塑料|橡胶|炼化及贸易"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2017,
+      "net_profit_yi": 566.0,
+      "total_mc_yi": 13159.65,
+      "pb_avg": 5.156,
+      "n_boards": 7,
+      "boards": "白色家电|黑色家电|小家电|厨卫电器|照明设备Ⅱ|家电零部件Ⅱ|其他家电Ⅱ"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2018,
+      "net_profit_yi": 691.7,
+      "total_mc_yi": 9333.73,
+      "pb_avg": 3.053,
+      "n_boards": 7,
+      "boards": "白色家电|黑色家电|小家电|厨卫电器|照明设备Ⅱ|家电零部件Ⅱ|其他家电Ⅱ"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2019,
+      "net_profit_yi": 778.69,
+      "total_mc_yi": 14301.76,
+      "pb_avg": 3.554,
+      "n_boards": 7,
+      "boards": "白色家电|黑色家电|小家电|厨卫电器|照明设备Ⅱ|家电零部件Ⅱ|其他家电Ⅱ"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2020,
+      "net_profit_yi": 654.17,
+      "total_mc_yi": 21108.87,
+      "pb_avg": 4.789,
+      "n_boards": 7,
+      "boards": "白色家电|黑色家电|小家电|厨卫电器|照明设备Ⅱ|家电零部件Ⅱ|其他家电Ⅱ"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2021,
+      "net_profit_yi": 826.42,
+      "total_mc_yi": 18950.13,
+      "pb_avg": 4.807,
+      "n_boards": 7,
+      "boards": "白色家电|黑色家电|小家电|厨卫电器|照明设备Ⅱ|家电零部件Ⅱ|其他家电Ⅱ"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2022,
+      "net_profit_yi": 902.3,
+      "total_mc_yi": 14558.63,
+      "pb_avg": 2.996,
+      "n_boards": 7,
+      "boards": "白色家电|黑色家电|小家电|厨卫电器|照明设备Ⅱ|家电零部件Ⅱ|其他家电Ⅱ"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2023,
+      "net_profit_yi": 1013.72,
+      "total_mc_yi": 15573.3,
+      "pb_avg": 2.86,
+      "n_boards": 7,
+      "boards": "白色家电|黑色家电|小家电|厨卫电器|照明设备Ⅱ|家电零部件Ⅱ|其他家电Ⅱ"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2024,
+      "net_profit_yi": 1080.19,
+      "total_mc_yi": 19160.93,
+      "pb_avg": 2.658,
+      "n_boards": 7,
+      "boards": "白色家电|黑色家电|小家电|厨卫电器|照明设备Ⅱ|家电零部件Ⅱ|其他家电Ⅱ"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2025,
+      "net_profit_yi": 1179.41,
+      "total_mc_yi": 21463.71,
+      "pb_avg": 3.18,
+      "n_boards": 7,
+      "boards": "白色家电|黑色家电|小家电|厨卫电器|照明设备Ⅱ|家电零部件Ⅱ|其他家电Ⅱ"
+    },
+    {
+      "industry": "家用电器",
+      "year": 2026,
+      "net_profit_yi": 1072.72,
+      "total_mc_yi": 20206.94,
+      "pb_avg": 2.725,
+      "n_boards": 7,
+      "boards": "白色家电|黑色家电|小家电|厨卫电器|照明设备Ⅱ|家电零部件Ⅱ|其他家电Ⅱ"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2017,
+      "net_profit_yi": 231.37,
+      "total_mc_yi": 7521.06,
+      "pb_avg": 3.761,
+      "n_boards": 3,
+      "boards": "装修建材|水泥|玻璃玻纤"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2018,
+      "net_profit_yi": 417.95,
+      "total_mc_yi": 5518.91,
+      "pb_avg": 2.101,
+      "n_boards": 3,
+      "boards": "装修建材|水泥|玻璃玻纤"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2019,
+      "net_profit_yi": 449.98,
+      "total_mc_yi": 8722.74,
+      "pb_avg": 2.998,
+      "n_boards": 3,
+      "boards": "装修建材|水泥|玻璃玻纤"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2020,
+      "net_profit_yi": 683.01,
+      "total_mc_yi": 10893.42,
+      "pb_avg": 3.98,
+      "n_boards": 3,
+      "boards": "装修建材|水泥|玻璃玻纤"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2021,
+      "net_profit_yi": 445.76,
+      "total_mc_yi": 13174.11,
+      "pb_avg": 4.375,
+      "n_boards": 3,
+      "boards": "装修建材|水泥|玻璃玻纤"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2022,
+      "net_profit_yi": 548.01,
+      "total_mc_yi": 9449.48,
+      "pb_avg": 3.134,
+      "n_boards": 3,
+      "boards": "装修建材|水泥|玻璃玻纤"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2023,
+      "net_profit_yi": 260.61,
+      "total_mc_yi": 7615.48,
+      "pb_avg": 2.091,
+      "n_boards": 3,
+      "boards": "装修建材|水泥|玻璃玻纤"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2024,
+      "net_profit_yi": 273.8,
+      "total_mc_yi": 7049.5,
+      "pb_avg": 1.872,
+      "n_boards": 3,
+      "boards": "装修建材|水泥|玻璃玻纤"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2025,
+      "net_profit_yi": 206.64,
+      "total_mc_yi": 8772.02,
+      "pb_avg": 3.414,
+      "n_boards": 3,
+      "boards": "装修建材|水泥|玻璃玻纤"
+    },
+    {
+      "industry": "建筑材料",
+      "year": 2026,
+      "net_profit_yi": 252.99,
+      "total_mc_yi": 8543.76,
+      "pb_avg": 4.012,
+      "n_boards": 3,
+      "boards": "装修建材|水泥|玻璃玻纤"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2017,
+      "net_profit_yi": 774.65,
+      "total_mc_yi": 18452.78,
+      "pb_avg": 2.981,
+      "n_boards": 5,
+      "boards": "基础建设|房屋建设Ⅱ|专业工程|装修装饰Ⅱ|工程咨询服务Ⅱ"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2018,
+      "net_profit_yi": 1095.65,
+      "total_mc_yi": 14456.3,
+      "pb_avg": 1.875,
+      "n_boards": 5,
+      "boards": "基础建设|房屋建设Ⅱ|专业工程|装修装饰Ⅱ|工程咨询服务Ⅱ"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2019,
+      "net_profit_yi": 1076.04,
+      "total_mc_yi": 14210.58,
+      "pb_avg": 1.772,
+      "n_boards": 5,
+      "boards": "基础建设|房屋建设Ⅱ|专业工程|装修装饰Ⅱ|工程咨询服务Ⅱ"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2020,
+      "net_profit_yi": 867.7,
+      "total_mc_yi": 13394.21,
+      "pb_avg": 2.241,
+      "n_boards": 5,
+      "boards": "基础建设|房屋建设Ⅱ|专业工程|装修装饰Ⅱ|工程咨询服务Ⅱ"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2021,
+      "net_profit_yi": 1305.35,
+      "total_mc_yi": 18678.95,
+      "pb_avg": 2.27,
+      "n_boards": 5,
+      "boards": "基础建设|房屋建设Ⅱ|专业工程|装修装饰Ⅱ|工程咨询服务Ⅱ"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2022,
+      "net_profit_yi": 1378.51,
+      "total_mc_yi": 17088.44,
+      "pb_avg": 2.039,
+      "n_boards": 5,
+      "boards": "基础建设|房屋建设Ⅱ|专业工程|装修装饰Ⅱ|工程咨询服务Ⅱ"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2023,
+      "net_profit_yi": 1201.43,
+      "total_mc_yi": 17027.79,
+      "pb_avg": 3.661,
+      "n_boards": 5,
+      "boards": "基础建设|房屋建设Ⅱ|专业工程|装修装饰Ⅱ|工程咨询服务Ⅱ"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2024,
+      "net_profit_yi": 1070.35,
+      "total_mc_yi": 18525.94,
+      "pb_avg": 2.42,
+      "n_boards": 5,
+      "boards": "基础建设|房屋建设Ⅱ|专业工程|装修装饰Ⅱ|工程咨询服务Ⅱ"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2025,
+      "net_profit_yi": 959.54,
+      "total_mc_yi": 19224.1,
+      "pb_avg": 4.771,
+      "n_boards": 5,
+      "boards": "基础建设|房屋建设Ⅱ|专业工程|装修装饰Ⅱ|工程咨询服务Ⅱ"
+    },
+    {
+      "industry": "建筑装饰",
+      "year": 2026,
+      "net_profit_yi": 884.73,
+      "total_mc_yi": 15314.99,
+      "pb_avg": 3.655,
+      "n_boards": 5,
+      "boards": "基础建设|房屋建设Ⅱ|专业工程|装修装饰Ⅱ|工程咨询服务Ⅱ"
+    },
+    {
+      "industry": "房地产",
+      "year": 2017,
+      "net_profit_yi": 960.59,
+      "total_mc_yi": 20295.29,
+      "pb_avg": 2.745,
+      "n_boards": 2,
+      "boards": "房地产开发|房地产服务"
+    },
+    {
+      "industry": "房地产",
+      "year": 2018,
+      "net_profit_yi": 1192.91,
+      "total_mc_yi": 15501.3,
+      "pb_avg": 1.563,
+      "n_boards": 2,
+      "boards": "房地产开发|房地产服务"
+    },
+    {
+      "industry": "房地产",
+      "year": 2019,
+      "net_profit_yi": 1393.56,
+      "total_mc_yi": 19957.75,
+      "pb_avg": 2.355,
+      "n_boards": 2,
+      "boards": "房地产开发|房地产服务"
+    },
+    {
+      "industry": "房地产",
+      "year": 2020,
+      "net_profit_yi": 1405.99,
+      "total_mc_yi": 17247.28,
+      "pb_avg": 1.78,
+      "n_boards": 2,
+      "boards": "房地产开发|房地产服务"
+    },
+    {
+      "industry": "房地产",
+      "year": 2021,
+      "net_profit_yi": 987.91,
+      "total_mc_yi": 15213.24,
+      "pb_avg": 4.696,
+      "n_boards": 2,
+      "boards": "房地产开发|房地产服务"
+    },
+    {
+      "industry": "房地产",
+      "year": 2022,
+      "net_profit_yi": 622.93,
+      "total_mc_yi": 13860.63,
+      "pb_avg": 2.121,
+      "n_boards": 2,
+      "boards": "房地产开发|房地产服务"
+    },
+    {
+      "industry": "房地产",
+      "year": 2023,
+      "net_profit_yi": 498.52,
+      "total_mc_yi": 10853.27,
+      "pb_avg": 1.976,
+      "n_boards": 2,
+      "boards": "房地产开发|房地产服务"
+    },
+    {
+      "industry": "房地产",
+      "year": 2024,
+      "net_profit_yi": 336.19,
+      "total_mc_yi": 10879.77,
+      "pb_avg": 6.743,
+      "n_boards": 2,
+      "boards": "房地产开发|房地产服务"
+    },
+    {
+      "industry": "房地产",
+      "year": 2025,
+      "net_profit_yi": 240.98,
+      "total_mc_yi": 10954.63,
+      "pb_avg": 3.462,
+      "n_boards": 2,
+      "boards": "房地产开发|房地产服务"
+    },
+    {
+      "industry": "房地产",
+      "year": 2026,
+      "net_profit_yi": 189.49,
+      "total_mc_yi": 7994.09,
+      "pb_avg": 3.695,
+      "n_boards": 2,
+      "boards": "房地产开发|房地产服务"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2017,
+      "net_profit_yi": 269.16,
+      "total_mc_yi": 17270.87,
+      "pb_avg": 5.629,
+      "n_boards": 5,
+      "boards": "小金属|贵金属|能源金属|工业金属|金属新材料"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2018,
+      "net_profit_yi": 360.61,
+      "total_mc_yi": 10812.59,
+      "pb_avg": 2.929,
+      "n_boards": 5,
+      "boards": "小金属|贵金属|能源金属|工业金属|金属新材料"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2019,
+      "net_profit_yi": 206.41,
+      "total_mc_yi": 14006.92,
+      "pb_avg": 4.039,
+      "n_boards": 5,
+      "boards": "小金属|贵金属|能源金属|工业金属|金属新材料"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2020,
+      "net_profit_yi": 310.71,
+      "total_mc_yi": 20338.29,
+      "pb_avg": 5.13,
+      "n_boards": 5,
+      "boards": "小金属|贵金属|能源金属|工业金属|金属新材料"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2021,
+      "net_profit_yi": 787.78,
+      "total_mc_yi": 29627.99,
+      "pb_avg": 6.37,
+      "n_boards": 5,
+      "boards": "小金属|贵金属|能源金属|工业金属|金属新材料"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2022,
+      "net_profit_yi": 1248.62,
+      "total_mc_yi": 25136.41,
+      "pb_avg": 3.719,
+      "n_boards": 5,
+      "boards": "小金属|贵金属|能源金属|工业金属|金属新材料"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2023,
+      "net_profit_yi": 902.64,
+      "total_mc_yi": 24364.21,
+      "pb_avg": 2.964,
+      "n_boards": 5,
+      "boards": "小金属|贵金属|能源金属|工业金属|金属新材料"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2024,
+      "net_profit_yi": 1187.28,
+      "total_mc_yi": 26113.77,
+      "pb_avg": 2.817,
+      "n_boards": 5,
+      "boards": "小金属|贵金属|能源金属|工业金属|金属新材料"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2025,
+      "net_profit_yi": 1467.94,
+      "total_mc_yi": 53492.54,
+      "pb_avg": 4.936,
+      "n_boards": 5,
+      "boards": "小金属|贵金属|能源金属|工业金属|金属新材料"
+    },
+    {
+      "industry": "有色金属",
+      "year": 2026,
+      "net_profit_yi": 2290.31,
+      "total_mc_yi": 40419.86,
+      "pb_avg": 3.684,
+      "n_boards": 5,
+      "boards": "小金属|贵金属|能源金属|工业金属|金属新材料"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2017,
+      "net_profit_yi": 295.23,
+      "total_mc_yi": 18319.07,
+      "pb_avg": 4.328,
+      "n_boards": 4,
+      "boards": "通用设备|专用设备|工程机械|自动化设备"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2018,
+      "net_profit_yi": 373.23,
+      "total_mc_yi": 12560.87,
+      "pb_avg": 2.844,
+      "n_boards": 4,
+      "boards": "通用设备|专用设备|工程机械|自动化设备"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2019,
+      "net_profit_yi": 434.96,
+      "total_mc_yi": 18056.12,
+      "pb_avg": 4.195,
+      "n_boards": 4,
+      "boards": "通用设备|专用设备|工程机械|自动化设备"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2020,
+      "net_profit_yi": 566.92,
+      "total_mc_yi": 28010.21,
+      "pb_avg": 6.206,
+      "n_boards": 4,
+      "boards": "通用设备|专用设备|工程机械|自动化设备"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2021,
+      "net_profit_yi": 802.22,
+      "total_mc_yi": 35486.03,
+      "pb_avg": 5.507,
+      "n_boards": 4,
+      "boards": "通用设备|专用设备|工程机械|自动化设备"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2022,
+      "net_profit_yi": 679.57,
+      "total_mc_yi": 30490.04,
+      "pb_avg": 4.355,
+      "n_boards": 4,
+      "boards": "通用设备|专用设备|工程机械|自动化设备"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2023,
+      "net_profit_yi": 726.85,
+      "total_mc_yi": 34278.21,
+      "pb_avg": 3.858,
+      "n_boards": 4,
+      "boards": "通用设备|专用设备|工程机械|自动化设备"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2024,
+      "net_profit_yi": 782.36,
+      "total_mc_yi": 35816.88,
+      "pb_avg": 3.787,
+      "n_boards": 4,
+      "boards": "通用设备|专用设备|工程机械|自动化设备"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2025,
+      "net_profit_yi": 812.87,
+      "total_mc_yi": 54402.16,
+      "pb_avg": 5.687,
+      "n_boards": 4,
+      "boards": "通用设备|专用设备|工程机械|自动化设备"
+    },
+    {
+      "industry": "机械设备",
+      "year": 2026,
+      "net_profit_yi": 843.54,
+      "total_mc_yi": 51239.81,
+      "pb_avg": 6.454,
+      "n_boards": 4,
+      "boards": "通用设备|专用设备|工程机械|自动化设备"
+    },
+    {
+      "industry": "汽车",
+      "year": 2017,
+      "net_profit_yi": 835.42,
+      "total_mc_yi": 23632.91,
+      "pb_avg": 3.437,
+      "n_boards": 4,
+      "boards": "汽车零部件|汽车服务|商用车|乘用车"
+    },
+    {
+      "industry": "汽车",
+      "year": 2018,
+      "net_profit_yi": 566.75,
+      "total_mc_yi": 16220.57,
+      "pb_avg": 2.029,
+      "n_boards": 4,
+      "boards": "汽车零部件|汽车服务|商用车|乘用车"
+    },
+    {
+      "industry": "汽车",
+      "year": 2019,
+      "net_profit_yi": 666.96,
+      "total_mc_yi": 18846.34,
+      "pb_avg": 2.173,
+      "n_boards": 4,
+      "boards": "汽车零部件|汽车服务|商用车|乘用车"
+    },
+    {
+      "industry": "汽车",
+      "year": 2020,
+      "net_profit_yi": 503.07,
+      "total_mc_yi": 31524.96,
+      "pb_avg": 3.705,
+      "n_boards": 4,
+      "boards": "汽车零部件|汽车服务|商用车|乘用车"
+    },
+    {
+      "industry": "汽车",
+      "year": 2021,
+      "net_profit_yi": 581.88,
+      "total_mc_yi": 41054.02,
+      "pb_avg": 3.78,
+      "n_boards": 4,
+      "boards": "汽车零部件|汽车服务|商用车|乘用车"
+    },
+    {
+      "industry": "汽车",
+      "year": 2022,
+      "net_profit_yi": 634.35,
+      "total_mc_yi": 32916.35,
+      "pb_avg": 3.203,
+      "n_boards": 4,
+      "boards": "汽车零部件|汽车服务|商用车|乘用车"
+    },
+    {
+      "industry": "汽车",
+      "year": 2023,
+      "net_profit_yi": 1118.67,
+      "total_mc_yi": 35071.37,
+      "pb_avg": 3.724,
+      "n_boards": 4,
+      "boards": "汽车零部件|汽车服务|商用车|乘用车"
+    },
+    {
+      "industry": "汽车",
+      "year": 2024,
+      "net_profit_yi": 1276.55,
+      "total_mc_yi": 40930.39,
+      "pb_avg": 3.867,
+      "n_boards": 4,
+      "boards": "汽车零部件|汽车服务|商用车|乘用车"
+    },
+    {
+      "industry": "汽车",
+      "year": 2025,
+      "net_profit_yi": 1342.24,
+      "total_mc_yi": 51628.75,
+      "pb_avg": 4.603,
+      "n_boards": 4,
+      "boards": "汽车零部件|汽车服务|商用车|乘用车"
+    },
+    {
+      "industry": "汽车",
+      "year": 2026,
+      "net_profit_yi": 954.86,
+      "total_mc_yi": 35148.11,
+      "pb_avg": 2.711,
+      "n_boards": 4,
+      "boards": "汽车零部件|汽车服务|商用车|乘用车"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2017,
+      "net_profit_yi": 615.86,
+      "total_mc_yi": 10577.13,
+      "pb_avg": 2.371,
+      "n_boards": 2,
+      "boards": "煤炭开采|焦炭Ⅱ"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2018,
+      "net_profit_yi": 754.74,
+      "total_mc_yi": 8002.25,
+      "pb_avg": 1.253,
+      "n_boards": 2,
+      "boards": "煤炭开采|焦炭Ⅱ"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2019,
+      "net_profit_yi": 836.38,
+      "total_mc_yi": 8792.82,
+      "pb_avg": 1.979,
+      "n_boards": 2,
+      "boards": "煤炭开采|焦炭Ⅱ"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2020,
+      "net_profit_yi": 610.56,
+      "total_mc_yi": 8918.99,
+      "pb_avg": 1.425,
+      "n_boards": 2,
+      "boards": "煤炭开采|焦炭Ⅱ"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2021,
+      "net_profit_yi": 1300.56,
+      "total_mc_yi": 12472.67,
+      "pb_avg": 2.471,
+      "n_boards": 2,
+      "boards": "煤炭开采|焦炭Ⅱ"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2022,
+      "net_profit_yi": 2369.82,
+      "total_mc_yi": 15387.73,
+      "pb_avg": 1.671,
+      "n_boards": 2,
+      "boards": "煤炭开采|焦炭Ⅱ"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2023,
+      "net_profit_yi": 1738.06,
+      "total_mc_yi": 17136.63,
+      "pb_avg": 1.521,
+      "n_boards": 2,
+      "boards": "煤炭开采|焦炭Ⅱ"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2024,
+      "net_profit_yi": 1419.27,
+      "total_mc_yi": 19336.11,
+      "pb_avg": 1.465,
+      "n_boards": 2,
+      "boards": "煤炭开采|焦炭Ⅱ"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2025,
+      "net_profit_yi": 865.88,
+      "total_mc_yi": 18132.42,
+      "pb_avg": 1.716,
+      "n_boards": 2,
+      "boards": "煤炭开采|焦炭Ⅱ"
+    },
+    {
+      "industry": "煤炭",
+      "year": 2026,
+      "net_profit_yi": 1227.01,
+      "total_mc_yi": 21937.98,
+      "pb_avg": 1.638,
+      "n_boards": 2,
+      "boards": "煤炭开采|焦炭Ⅱ"
+    },
+    {
+      "industry": "环保",
+      "year": 2017,
+      "net_profit_yi": 18.4,
+      "total_mc_yi": 904.12,
+      "pb_avg": 6.887,
+      "n_boards": 1,
+      "boards": "环保设备Ⅱ"
+    },
+    {
+      "industry": "环保",
+      "year": 2018,
+      "net_profit_yi": 22.0,
+      "total_mc_yi": 466.56,
+      "pb_avg": 2.316,
+      "n_boards": 1,
+      "boards": "环保设备Ⅱ"
+    },
+    {
+      "industry": "环保",
+      "year": 2019,
+      "net_profit_yi": 27.85,
+      "total_mc_yi": 675.92,
+      "pb_avg": 2.113,
+      "n_boards": 1,
+      "boards": "环保设备Ⅱ"
+    },
+    {
+      "industry": "环保",
+      "year": 2020,
+      "net_profit_yi": 34.06,
+      "total_mc_yi": 798.84,
+      "pb_avg": 3.113,
+      "n_boards": 1,
+      "boards": "环保设备Ⅱ"
+    },
+    {
+      "industry": "环保",
+      "year": 2021,
+      "net_profit_yi": 35.08,
+      "total_mc_yi": 1182.52,
+      "pb_avg": 3.815,
+      "n_boards": 1,
+      "boards": "环保设备Ⅱ"
+    },
+    {
+      "industry": "环保",
+      "year": 2022,
+      "net_profit_yi": 23.2,
+      "total_mc_yi": 1034.68,
+      "pb_avg": 10.19,
+      "n_boards": 1,
+      "boards": "环保设备Ⅱ"
+    },
+    {
+      "industry": "环保",
+      "year": 2023,
+      "net_profit_yi": 26.64,
+      "total_mc_yi": 1131.59,
+      "pb_avg": 3.109,
+      "n_boards": 1,
+      "boards": "环保设备Ⅱ"
+    },
+    {
+      "industry": "环保",
+      "year": 2024,
+      "net_profit_yi": 30.77,
+      "total_mc_yi": 1040.75,
+      "pb_avg": 3.609,
+      "n_boards": 1,
+      "boards": "环保设备Ⅱ"
+    },
+    {
+      "industry": "环保",
+      "year": 2025,
+      "net_profit_yi": 32.54,
+      "total_mc_yi": 1361.51,
+      "pb_avg": 4.041,
+      "n_boards": 1,
+      "boards": "环保设备Ⅱ"
+    },
+    {
+      "industry": "环保",
+      "year": 2026,
+      "net_profit_yi": 33.38,
+      "total_mc_yi": 1153.56,
+      "pb_avg": 2.223,
+      "n_boards": 1,
+      "boards": "环保设备Ⅱ"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2017,
+      "net_profit_yi": 435.59,
+      "total_mc_yi": 20482.26,
+      "pb_avg": 4.118,
+      "n_boards": 6,
+      "boards": "光伏设备|风电设备|电网设备|其他电源设备Ⅱ|电机Ⅱ|电池"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2018,
+      "net_profit_yi": 466.55,
+      "total_mc_yi": 16292.2,
+      "pb_avg": 2.532,
+      "n_boards": 6,
+      "boards": "光伏设备|风电设备|电网设备|其他电源设备Ⅱ|电机Ⅱ|电池"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2019,
+      "net_profit_yi": 540.46,
+      "total_mc_yi": 22750.21,
+      "pb_avg": 3.222,
+      "n_boards": 6,
+      "boards": "光伏设备|风电设备|电网设备|其他电源设备Ⅱ|电机Ⅱ|电池"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2020,
+      "net_profit_yi": 761.0,
+      "total_mc_yi": 50009.41,
+      "pb_avg": 5.353,
+      "n_boards": 6,
+      "boards": "光伏设备|风电设备|电网设备|其他电源设备Ⅱ|电机Ⅱ|电池"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2021,
+      "net_profit_yi": 1228.45,
+      "total_mc_yi": 86853.0,
+      "pb_avg": 6.912,
+      "n_boards": 6,
+      "boards": "光伏设备|风电设备|电网设备|其他电源设备Ⅱ|电机Ⅱ|电池"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2022,
+      "net_profit_yi": 1592.33,
+      "total_mc_yi": 71610.03,
+      "pb_avg": 4.853,
+      "n_boards": 6,
+      "boards": "光伏设备|风电设备|电网设备|其他电源设备Ⅱ|电机Ⅱ|电池"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2023,
+      "net_profit_yi": 1869.03,
+      "total_mc_yi": 54143.75,
+      "pb_avg": 3.085,
+      "n_boards": 6,
+      "boards": "光伏设备|风电设备|电网设备|其他电源设备Ⅱ|电机Ⅱ|电池"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2024,
+      "net_profit_yi": 1754.09,
+      "total_mc_yi": 57050.49,
+      "pb_avg": 3.187,
+      "n_boards": 6,
+      "boards": "光伏设备|风电设备|电网设备|其他电源设备Ⅱ|电机Ⅱ|电池"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2025,
+      "net_profit_yi": 1723.85,
+      "total_mc_yi": 82330.55,
+      "pb_avg": 4.634,
+      "n_boards": 6,
+      "boards": "光伏设备|风电设备|电网设备|其他电源设备Ⅱ|电机Ⅱ|电池"
+    },
+    {
+      "industry": "电力设备",
+      "year": 2026,
+      "net_profit_yi": 1586.67,
+      "total_mc_yi": 55854.55,
+      "pb_avg": 3.516,
+      "n_boards": 6,
+      "boards": "光伏设备|风电设备|电网设备|其他电源设备Ⅱ|电机Ⅱ|电池"
+    },
+    {
+      "industry": "电子",
+      "year": 2017,
+      "net_profit_yi": 486.95,
+      "total_mc_yi": 24201.2,
+      "pb_avg": 6.181,
+      "n_boards": 6,
+      "boards": "半导体|元件|光学光电子|消费电子|电子化学品Ⅱ|其他电子Ⅱ"
+    },
+    {
+      "industry": "电子",
+      "year": 2018,
+      "net_profit_yi": 613.24,
+      "total_mc_yi": 17855.65,
+      "pb_avg": 3.545,
+      "n_boards": 6,
+      "boards": "半导体|元件|光学光电子|消费电子|电子化学品Ⅱ|其他电子Ⅱ"
+    },
+    {
+      "industry": "电子",
+      "year": 2019,
+      "net_profit_yi": 661.88,
+      "total_mc_yi": 37911.58,
+      "pb_avg": 5.405,
+      "n_boards": 6,
+      "boards": "半导体|元件|光学光电子|消费电子|电子化学品Ⅱ|其他电子Ⅱ"
+    },
+    {
+      "industry": "电子",
+      "year": 2020,
+      "net_profit_yi": 899.85,
+      "total_mc_yi": 62075.68,
+      "pb_avg": 6.647,
+      "n_boards": 6,
+      "boards": "半导体|元件|光学光电子|消费电子|电子化学品Ⅱ|其他电子Ⅱ"
+    },
+    {
+      "industry": "电子",
+      "year": 2021,
+      "net_profit_yi": 1258.99,
+      "total_mc_yi": 76407.8,
+      "pb_avg": 6.373,
+      "n_boards": 6,
+      "boards": "半导体|元件|光学光电子|消费电子|电子化学品Ⅱ|其他电子Ⅱ"
+    },
+    {
+      "industry": "电子",
+      "year": 2022,
+      "net_profit_yi": 1273.25,
+      "total_mc_yi": 57774.68,
+      "pb_avg": 4.481,
+      "n_boards": 6,
+      "boards": "半导体|元件|光学光电子|消费电子|电子化学品Ⅱ|其他电子Ⅱ"
+    },
+    {
+      "industry": "电子",
+      "year": 2023,
+      "net_profit_yi": 1203.42,
+      "total_mc_yi": 71050.04,
+      "pb_avg": 4.43,
+      "n_boards": 6,
+      "boards": "半导体|元件|光学光电子|消费电子|电子化学品Ⅱ|其他电子Ⅱ"
+    },
+    {
+      "industry": "电子",
+      "year": 2024,
+      "net_profit_yi": 1320.3,
+      "total_mc_yi": 88758.93,
+      "pb_avg": 5.566,
+      "n_boards": 6,
+      "boards": "半导体|元件|光学光电子|消费电子|电子化学品Ⅱ|其他电子Ⅱ"
+    },
+    {
+      "industry": "电子",
+      "year": 2025,
+      "net_profit_yi": 1659.43,
+      "total_mc_yi": 147322.26,
+      "pb_avg": 8.06,
+      "n_boards": 6,
+      "boards": "半导体|元件|光学光电子|消费电子|电子化学品Ⅱ|其他电子Ⅱ"
+    },
+    {
+      "industry": "电子",
+      "year": 2026,
+      "net_profit_yi": 2871.37,
+      "total_mc_yi": 184281.19,
+      "pb_avg": 6.87,
+      "n_boards": 6,
+      "boards": "半导体|元件|光学光电子|消费电子|电子化学品Ⅱ|其他电子Ⅱ"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2017,
+      "net_profit_yi": 642.71,
+      "total_mc_yi": 28427.22,
+      "pb_avg": 2.616,
+      "n_boards": 3,
+      "boards": "油气开采Ⅱ|油服工程|炼化及贸易"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2018,
+      "net_profit_yi": 1193.6,
+      "total_mc_yi": 24424.49,
+      "pb_avg": 1.845,
+      "n_boards": 3,
+      "boards": "油气开采Ⅱ|油服工程|炼化及贸易"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2019,
+      "net_profit_yi": 1007.44,
+      "total_mc_yi": 23730.34,
+      "pb_avg": 2.015,
+      "n_boards": 3,
+      "boards": "油气开采Ⅱ|油服工程|炼化及贸易"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2020,
+      "net_profit_yi": 675.67,
+      "total_mc_yi": 21209.9,
+      "pb_avg": 1.963,
+      "n_boards": 3,
+      "boards": "油气开采Ⅱ|油服工程|炼化及贸易"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2021,
+      "net_profit_yi": 1589.75,
+      "total_mc_yi": 23922.54,
+      "pb_avg": 3.169,
+      "n_boards": 3,
+      "boards": "油气开采Ⅱ|油服工程|炼化及贸易"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2022,
+      "net_profit_yi": 2856.31,
+      "total_mc_yi": 29495.71,
+      "pb_avg": 1.735,
+      "n_boards": 3,
+      "boards": "油气开采Ⅱ|油服工程|炼化及贸易"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2023,
+      "net_profit_yi": 3228.65,
+      "total_mc_yi": 36774.52,
+      "pb_avg": 1.666,
+      "n_boards": 3,
+      "boards": "油气开采Ⅱ|油服工程|炼化及贸易"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2024,
+      "net_profit_yi": 3480.43,
+      "total_mc_yi": 45644.75,
+      "pb_avg": 1.804,
+      "n_boards": 3,
+      "boards": "油气开采Ⅱ|油服工程|炼化及贸易"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2025,
+      "net_profit_yi": 2655.77,
+      "total_mc_yi": 49551.64,
+      "pb_avg": 2.103,
+      "n_boards": 3,
+      "boards": "油气开采Ⅱ|油服工程|炼化及贸易"
+    },
+    {
+      "industry": "石油石化",
+      "year": 2026,
+      "net_profit_yi": 3462.51,
+      "total_mc_yi": 51204.04,
+      "pb_avg": 2.175,
+      "n_boards": 3,
+      "boards": "油气开采Ⅱ|油服工程|炼化及贸易"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2017,
+      "net_profit_yi": 93.22,
+      "total_mc_yi": 4587.18,
+      "pb_avg": 4.456,
+      "n_boards": 5,
+      "boards": "旅游及景区|旅游零售Ⅱ|酒店餐饮|教育|专业服务"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2018,
+      "net_profit_yi": 117.84,
+      "total_mc_yi": 3850.31,
+      "pb_avg": 3.578,
+      "n_boards": 5,
+      "boards": "旅游及景区|旅游零售Ⅱ|酒店餐饮|教育|专业服务"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2019,
+      "net_profit_yi": 136.8,
+      "total_mc_yi": 6403.59,
+      "pb_avg": 9.781,
+      "n_boards": 5,
+      "boards": "旅游及景区|旅游零售Ⅱ|酒店餐饮|教育|专业服务"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2020,
+      "net_profit_yi": 105.83,
+      "total_mc_yi": 12172.85,
+      "pb_avg": 16.402,
+      "n_boards": 5,
+      "boards": "旅游及景区|旅游零售Ⅱ|酒店餐饮|教育|专业服务"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2021,
+      "net_profit_yi": 176.61,
+      "total_mc_yi": 9847.58,
+      "pb_avg": 9.504,
+      "n_boards": 5,
+      "boards": "旅游及景区|旅游零售Ⅱ|酒店餐饮|教育|专业服务"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2022,
+      "net_profit_yi": 127.42,
+      "total_mc_yi": 10377.06,
+      "pb_avg": 9.384,
+      "n_boards": 5,
+      "boards": "旅游及景区|旅游零售Ⅱ|酒店餐饮|教育|专业服务"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2023,
+      "net_profit_yi": 166.0,
+      "total_mc_yi": 6817.11,
+      "pb_avg": 5.843,
+      "n_boards": 5,
+      "boards": "旅游及景区|旅游零售Ⅱ|酒店餐饮|教育|专业服务"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2024,
+      "net_profit_yi": 149.33,
+      "total_mc_yi": 6280.6,
+      "pb_avg": 6.632,
+      "n_boards": 5,
+      "boards": "旅游及景区|旅游零售Ⅱ|酒店餐饮|教育|专业服务"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2025,
+      "net_profit_yi": 134.92,
+      "total_mc_yi": 7606.46,
+      "pb_avg": 9.846,
+      "n_boards": 5,
+      "boards": "旅游及景区|旅游零售Ⅱ|酒店餐饮|教育|专业服务"
+    },
+    {
+      "industry": "社会服务",
+      "year": 2026,
+      "net_profit_yi": 124.31,
+      "total_mc_yi": 5286.95,
+      "pb_avg": 8.786,
+      "n_boards": 5,
+      "boards": "旅游及景区|旅游零售Ⅱ|酒店餐饮|教育|专业服务"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2017,
+      "net_profit_yi": 139.64,
+      "total_mc_yi": 5579.05,
+      "pb_avg": 6.568,
+      "n_boards": 3,
+      "boards": "纺织制造|服装家纺|饰品"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2018,
+      "net_profit_yi": 165.8,
+      "total_mc_yi": 4097.05,
+      "pb_avg": 3.981,
+      "n_boards": 3,
+      "boards": "纺织制造|服装家纺|饰品"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2019,
+      "net_profit_yi": 156.48,
+      "total_mc_yi": 4272.13,
+      "pb_avg": 6.542,
+      "n_boards": 3,
+      "boards": "纺织制造|服装家纺|饰品"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2020,
+      "net_profit_yi": 112.29,
+      "total_mc_yi": 4381.43,
+      "pb_avg": 3.118,
+      "n_boards": 3,
+      "boards": "纺织制造|服装家纺|饰品"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2021,
+      "net_profit_yi": 224.99,
+      "total_mc_yi": 7046.25,
+      "pb_avg": 5.082,
+      "n_boards": 3,
+      "boards": "纺织制造|服装家纺|饰品"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2022,
+      "net_profit_yi": 198.27,
+      "total_mc_yi": 5799.84,
+      "pb_avg": 5.662,
+      "n_boards": 3,
+      "boards": "纺织制造|服装家纺|饰品"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2023,
+      "net_profit_yi": 186.98,
+      "total_mc_yi": 6109.14,
+      "pb_avg": 2.608,
+      "n_boards": 3,
+      "boards": "纺织制造|服装家纺|饰品"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2024,
+      "net_profit_yi": 167.84,
+      "total_mc_yi": 6145.03,
+      "pb_avg": 2.808,
+      "n_boards": 3,
+      "boards": "纺织制造|服装家纺|饰品"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2025,
+      "net_profit_yi": 168.5,
+      "total_mc_yi": 6571.45,
+      "pb_avg": 2.902,
+      "n_boards": 3,
+      "boards": "纺织制造|服装家纺|饰品"
+    },
+    {
+      "industry": "纺织服饰",
+      "year": 2026,
+      "net_profit_yi": 151.71,
+      "total_mc_yi": 5621.04,
+      "pb_avg": 2.375,
+      "n_boards": 3,
+      "boards": "纺织制造|服装家纺|饰品"
+    },
+    {
+      "industry": "综合",
+      "year": 2017,
+      "net_profit_yi": 20.26,
+      "total_mc_yi": 1715.16,
+      "pb_avg": 4.121,
+      "n_boards": 1,
+      "boards": "综合Ⅱ"
+    },
+    {
+      "industry": "综合",
+      "year": 2018,
+      "net_profit_yi": 18.65,
+      "total_mc_yi": 1069.51,
+      "pb_avg": 2.409,
+      "n_boards": 1,
+      "boards": "综合Ⅱ"
+    },
+    {
+      "industry": "综合",
+      "year": 2019,
+      "net_profit_yi": 28.25,
+      "total_mc_yi": 1329.01,
+      "pb_avg": 2.927,
+      "n_boards": 1,
+      "boards": "综合Ⅱ"
+    },
+    {
+      "industry": "综合",
+      "year": 2020,
+      "net_profit_yi": 25.82,
+      "total_mc_yi": 1195.16,
+      "pb_avg": 2.056,
+      "n_boards": 1,
+      "boards": "综合Ⅱ"
+    },
+    {
+      "industry": "综合",
+      "year": 2021,
+      "net_profit_yi": 45.82,
+      "total_mc_yi": 1640.27,
+      "pb_avg": 2.916,
+      "n_boards": 1,
+      "boards": "综合Ⅱ"
+    },
+    {
+      "industry": "综合",
+      "year": 2022,
+      "net_profit_yi": 32.42,
+      "total_mc_yi": 1514.4,
+      "pb_avg": 2.79,
+      "n_boards": 1,
+      "boards": "综合Ⅱ"
+    },
+    {
+      "industry": "综合",
+      "year": 2023,
+      "net_profit_yi": 20.7,
+      "total_mc_yi": 1391.21,
+      "pb_avg": 2.679,
+      "n_boards": 1,
+      "boards": "综合Ⅱ"
+    },
+    {
+      "industry": "综合",
+      "year": 2024,
+      "net_profit_yi": 19.77,
+      "total_mc_yi": 1454.42,
+      "pb_avg": 2.789,
+      "n_boards": 1,
+      "boards": "综合Ⅱ"
+    },
+    {
+      "industry": "综合",
+      "year": 2025,
+      "net_profit_yi": 19.41,
+      "total_mc_yi": 2023.98,
+      "pb_avg": 4.819,
+      "n_boards": 1,
+      "boards": "综合Ⅱ"
+    },
+    {
+      "industry": "综合",
+      "year": 2026,
+      "net_profit_yi": 32.47,
+      "total_mc_yi": 1566.38,
+      "pb_avg": 3.826,
+      "n_boards": 1,
+      "boards": "综合Ⅱ"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2017,
+      "net_profit_yi": 2.38,
+      "total_mc_yi": 121.42,
+      "pb_avg": 3.734,
+      "n_boards": 1,
+      "boards": "医疗美容"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2018,
+      "net_profit_yi": 6.67,
+      "total_mc_yi": 76.72,
+      "pb_avg": 1.84,
+      "n_boards": 1,
+      "boards": "医疗美容"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2019,
+      "net_profit_yi": 6.94,
+      "total_mc_yi": 477.27,
+      "pb_avg": 7.642,
+      "n_boards": 1,
+      "boards": "医疗美容"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2020,
+      "net_profit_yi": 10.03,
+      "total_mc_yi": 1658.54,
+      "pb_avg": 14.543,
+      "n_boards": 1,
+      "boards": "医疗美容"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2021,
+      "net_profit_yi": 18.77,
+      "total_mc_yi": 2129.88,
+      "pb_avg": 17.681,
+      "n_boards": 1,
+      "boards": "医疗美容"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2022,
+      "net_profit_yi": 20.6,
+      "total_mc_yi": 2062.01,
+      "pb_avg": 16.77,
+      "n_boards": 1,
+      "boards": "医疗美容"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2023,
+      "net_profit_yi": 28.1,
+      "total_mc_yi": 1252.23,
+      "pb_avg": 9.598,
+      "n_boards": 1,
+      "boards": "医疗美容"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2024,
+      "net_profit_yi": 31.2,
+      "total_mc_yi": 1083.21,
+      "pb_avg": 6.808,
+      "n_boards": 1,
+      "boards": "医疗美容"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2025,
+      "net_profit_yi": 11.63,
+      "total_mc_yi": 1060.96,
+      "pb_avg": 6.895,
+      "n_boards": 1,
+      "boards": "医疗美容"
+    },
+    {
+      "industry": "美容护理",
+      "year": 2026,
+      "net_profit_yi": 17.24,
+      "total_mc_yi": 649.33,
+      "pb_avg": 3.539,
+      "n_boards": 1,
+      "boards": "医疗美容"
+    },
+    {
+      "industry": "计算机",
+      "year": 2017,
+      "net_profit_yi": 307.08,
+      "total_mc_yi": 22025.21,
+      "pb_avg": 7.212,
+      "n_boards": 3,
+      "boards": "软件开发|计算机设备|IT服务Ⅱ"
+    },
+    {
+      "industry": "计算机",
+      "year": 2018,
+      "net_profit_yi": 429.43,
+      "total_mc_yi": 18271.62,
+      "pb_avg": 4.675,
+      "n_boards": 3,
+      "boards": "软件开发|计算机设备|IT服务Ⅱ"
+    },
+    {
+      "industry": "计算机",
+      "year": 2019,
+      "net_profit_yi": 456.72,
+      "total_mc_yi": 29376.02,
+      "pb_avg": 5.998,
+      "n_boards": 3,
+      "boards": "软件开发|计算机设备|IT服务Ⅱ"
+    },
+    {
+      "industry": "计算机",
+      "year": 2020,
+      "net_profit_yi": 475.91,
+      "total_mc_yi": 37049.98,
+      "pb_avg": 8.004,
+      "n_boards": 3,
+      "boards": "软件开发|计算机设备|IT服务Ⅱ"
+    },
+    {
+      "industry": "计算机",
+      "year": 2021,
+      "net_profit_yi": 575.5,
+      "total_mc_yi": 39164.89,
+      "pb_avg": 6.633,
+      "n_boards": 3,
+      "boards": "软件开发|计算机设备|IT服务Ⅱ"
+    },
+    {
+      "industry": "计算机",
+      "year": 2022,
+      "net_profit_yi": 516.59,
+      "total_mc_yi": 32938.47,
+      "pb_avg": 5.328,
+      "n_boards": 3,
+      "boards": "软件开发|计算机设备|IT服务Ⅱ"
+    },
+    {
+      "industry": "计算机",
+      "year": 2023,
+      "net_profit_yi": 466.11,
+      "total_mc_yi": 37501.38,
+      "pb_avg": 5.281,
+      "n_boards": 3,
+      "boards": "软件开发|计算机设备|IT服务Ⅱ"
+    },
+    {
+      "industry": "计算机",
+      "year": 2024,
+      "net_profit_yi": 525.64,
+      "total_mc_yi": 40270.9,
+      "pb_avg": 6.376,
+      "n_boards": 3,
+      "boards": "软件开发|计算机设备|IT服务Ⅱ"
+    },
+    {
+      "industry": "计算机",
+      "year": 2025,
+      "net_profit_yi": 553.16,
+      "total_mc_yi": 47770.45,
+      "pb_avg": 7.946,
+      "n_boards": 3,
+      "boards": "软件开发|计算机设备|IT服务Ⅱ"
+    },
+    {
+      "industry": "计算机",
+      "year": 2026,
+      "net_profit_yi": 565.29,
+      "total_mc_yi": 39002.57,
+      "pb_avg": 6.479,
+      "n_boards": 3,
+      "boards": "软件开发|计算机设备|IT服务Ⅱ"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2017,
+      "net_profit_yi": 183.67,
+      "total_mc_yi": 7313.79,
+      "pb_avg": 4.481,
+      "n_boards": 4,
+      "boards": "造纸|包装印刷|家居用品|文娱用品"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2018,
+      "net_profit_yi": 210.04,
+      "total_mc_yi": 4881.07,
+      "pb_avg": 3.062,
+      "n_boards": 4,
+      "boards": "造纸|包装印刷|家居用品|文娱用品"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2019,
+      "net_profit_yi": 224.23,
+      "total_mc_yi": 6660.18,
+      "pb_avg": 3.745,
+      "n_boards": 4,
+      "boards": "造纸|包装印刷|家居用品|文娱用品"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2020,
+      "net_profit_yi": 261.05,
+      "total_mc_yi": 10084.39,
+      "pb_avg": 5.755,
+      "n_boards": 4,
+      "boards": "造纸|包装印刷|家居用品|文娱用品"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2021,
+      "net_profit_yi": 355.33,
+      "total_mc_yi": 11213.45,
+      "pb_avg": 4.326,
+      "n_boards": 4,
+      "boards": "造纸|包装印刷|家居用品|文娱用品"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2022,
+      "net_profit_yi": 273.52,
+      "total_mc_yi": 9479.28,
+      "pb_avg": 3.376,
+      "n_boards": 4,
+      "boards": "造纸|包装印刷|家居用品|文娱用品"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2023,
+      "net_profit_yi": 261.09,
+      "total_mc_yi": 8990.59,
+      "pb_avg": 2.788,
+      "n_boards": 4,
+      "boards": "造纸|包装印刷|家居用品|文娱用品"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2024,
+      "net_profit_yi": 303.13,
+      "total_mc_yi": 8931.48,
+      "pb_avg": 2.791,
+      "n_boards": 4,
+      "boards": "造纸|包装印刷|家居用品|文娱用品"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2025,
+      "net_profit_yi": 252.09,
+      "total_mc_yi": 11199.05,
+      "pb_avg": 3.969,
+      "n_boards": 4,
+      "boards": "造纸|包装印刷|家居用品|文娱用品"
+    },
+    {
+      "industry": "轻工制造",
+      "year": 2026,
+      "net_profit_yi": 220.81,
+      "total_mc_yi": 8416.78,
+      "pb_avg": 3.272,
+      "n_boards": 4,
+      "boards": "造纸|包装印刷|家居用品|文娱用品"
+    },
+    {
+      "industry": "通信",
+      "year": 2017,
+      "net_profit_yi": 140.62,
+      "total_mc_yi": 10344.59,
+      "pb_avg": 4.323,
+      "n_boards": 2,
+      "boards": "通信服务|通信设备"
+    },
+    {
+      "industry": "通信",
+      "year": 2018,
+      "net_profit_yi": 171.58,
+      "total_mc_yi": 8007.04,
+      "pb_avg": 2.911,
+      "n_boards": 2,
+      "boards": "通信服务|通信设备"
+    },
+    {
+      "industry": "通信",
+      "year": 2019,
+      "net_profit_yi": 178.37,
+      "total_mc_yi": 10631.7,
+      "pb_avg": 5.457,
+      "n_boards": 2,
+      "boards": "通信服务|通信设备"
+    },
+    {
+      "industry": "通信",
+      "year": 2020,
+      "net_profit_yi": 180.96,
+      "total_mc_yi": 10742.37,
+      "pb_avg": 3.586,
+      "n_boards": 2,
+      "boards": "通信服务|通信设备"
+    },
+    {
+      "industry": "通信",
+      "year": 2021,
+      "net_profit_yi": 392.62,
+      "total_mc_yi": 16036.86,
+      "pb_avg": 3.438,
+      "n_boards": 2,
+      "boards": "通信服务|通信设备"
+    },
+    {
+      "industry": "通信",
+      "year": 2022,
+      "net_profit_yi": 1543.69,
+      "total_mc_yi": 29112.63,
+      "pb_avg": 2.633,
+      "n_boards": 2,
+      "boards": "通信服务|通信设备"
+    },
+    {
+      "industry": "通信",
+      "year": 2023,
+      "net_profit_yi": 1742.76,
+      "total_mc_yi": 39942.4,
+      "pb_avg": 3.141,
+      "n_boards": 2,
+      "boards": "通信服务|通信设备"
+    },
+    {
+      "industry": "通信",
+      "year": 2024,
+      "net_profit_yi": 1800.17,
+      "total_mc_yi": 49926.0,
+      "pb_avg": 3.867,
+      "n_boards": 2,
+      "boards": "通信服务|通信设备"
+    },
+    {
+      "industry": "通信",
+      "year": 2025,
+      "net_profit_yi": 1889.31,
+      "total_mc_yi": 61475.83,
+      "pb_avg": 8.434,
+      "n_boards": 2,
+      "boards": "通信服务|通信设备"
+    },
+    {
+      "industry": "通信",
+      "year": 2026,
+      "net_profit_yi": 1979.18,
+      "total_mc_yi": 59506.36,
+      "pb_avg": 5.333,
+      "n_boards": 2,
+      "boards": "通信服务|通信设备"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2017,
+      "net_profit_yi": 335.07,
+      "total_mc_yi": 9760.45,
+      "pb_avg": 3.976,
+      "n_boards": 3,
+      "boards": "普钢|特钢Ⅱ|冶钢原料"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2018,
+      "net_profit_yi": 848.72,
+      "total_mc_yi": 6974.73,
+      "pb_avg": 1.918,
+      "n_boards": 3,
+      "boards": "普钢|特钢Ⅱ|冶钢原料"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2019,
+      "net_profit_yi": 478.66,
+      "total_mc_yi": 7486.09,
+      "pb_avg": 1.671,
+      "n_boards": 3,
+      "boards": "普钢|特钢Ⅱ|冶钢原料"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2020,
+      "net_profit_yi": 463.61,
+      "total_mc_yi": 8294.62,
+      "pb_avg": 2.012,
+      "n_boards": 3,
+      "boards": "普钢|特钢Ⅱ|冶钢原料"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2021,
+      "net_profit_yi": 804.18,
+      "total_mc_yi": 11055.78,
+      "pb_avg": 2.662,
+      "n_boards": 3,
+      "boards": "普钢|特钢Ⅱ|冶钢原料"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2022,
+      "net_profit_yi": 534.98,
+      "total_mc_yi": 8542.98,
+      "pb_avg": 1.996,
+      "n_boards": 3,
+      "boards": "普钢|特钢Ⅱ|冶钢原料"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2023,
+      "net_profit_yi": 212.51,
+      "total_mc_yi": 8012.55,
+      "pb_avg": 1.484,
+      "n_boards": 3,
+      "boards": "普钢|特钢Ⅱ|冶钢原料"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2024,
+      "net_profit_yi": 405.03,
+      "total_mc_yi": 8018.78,
+      "pb_avg": 1.581,
+      "n_boards": 3,
+      "boards": "普钢|特钢Ⅱ|冶钢原料"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2025,
+      "net_profit_yi": 239.75,
+      "total_mc_yi": 10089.6,
+      "pb_avg": 2.055,
+      "n_boards": 3,
+      "boards": "普钢|特钢Ⅱ|冶钢原料"
+    },
+    {
+      "industry": "钢铁",
+      "year": 2026,
+      "net_profit_yi": 207.2,
+      "total_mc_yi": 7358.74,
+      "pb_avg": 1.461,
+      "n_boards": 3,
+      "boards": "普钢|特钢Ⅱ|冶钢原料"
+    },
+    {
+      "industry": "银行",
+      "year": 2017,
+      "net_profit_yi": 13383.55,
+      "total_mc_yi": 102776.34,
+      "pb_avg": 1.064,
+      "n_boards": 1,
+      "boards": "银行Ⅱ"
+    },
+    {
+      "industry": "银行",
+      "year": 2018,
+      "net_profit_yi": 14625.06,
+      "total_mc_yi": 90824.64,
+      "pb_avg": 0.834,
+      "n_boards": 1,
+      "boards": "银行Ⅱ"
+    },
+    {
+      "industry": "银行",
+      "year": 2019,
+      "net_profit_yi": 15844.14,
+      "total_mc_yi": 113088.84,
+      "pb_avg": 0.897,
+      "n_boards": 1,
+      "boards": "银行Ⅱ"
+    },
+    {
+      "industry": "银行",
+      "year": 2020,
+      "net_profit_yi": 14151.95,
+      "total_mc_yi": 102834.03,
+      "pb_avg": 0.823,
+      "n_boards": 1,
+      "boards": "银行Ⅱ"
+    },
+    {
+      "industry": "银行",
+      "year": 2021,
+      "net_profit_yi": 16644.55,
+      "total_mc_yi": 99640.43,
+      "pb_avg": 0.747,
+      "n_boards": 1,
+      "boards": "银行Ⅱ"
+    },
+    {
+      "industry": "银行",
+      "year": 2022,
+      "net_profit_yi": 19379.64,
+      "total_mc_yi": 92996.65,
+      "pb_avg": 0.606,
+      "n_boards": 1,
+      "boards": "银行Ⅱ"
+    },
+    {
+      "industry": "银行",
+      "year": 2023,
+      "net_profit_yi": 20842.62,
+      "total_mc_yi": 97985.93,
+      "pb_avg": 0.539,
+      "n_boards": 1,
+      "boards": "银行Ⅱ"
+    },
+    {
+      "industry": "银行",
+      "year": 2024,
+      "net_profit_yi": 20974.05,
+      "total_mc_yi": 135790.73,
+      "pb_avg": 0.674,
+      "n_boards": 1,
+      "boards": "银行Ⅱ"
+    },
+    {
+      "industry": "银行",
+      "year": 2025,
+      "net_profit_yi": 21098.45,
+      "total_mc_yi": 157113.53,
+      "pb_avg": 0.733,
+      "n_boards": 1,
+      "boards": "银行Ⅱ"
+    },
+    {
+      "industry": "银行",
+      "year": 2026,
+      "net_profit_yi": 21838.67,
+      "total_mc_yi": 179022.94,
+      "pb_avg": 0.8,
+      "n_boards": 1,
+      "boards": "银行Ⅱ"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2017,
+      "net_profit_yi": 1955.12,
+      "total_mc_yi": 51783.99,
+      "pb_avg": 2.536,
+      "n_boards": 3,
+      "boards": "证券Ⅱ|保险Ⅱ|多元金融"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2018,
+      "net_profit_yi": 2148.77,
+      "total_mc_yi": 42258.21,
+      "pb_avg": 1.684,
+      "n_boards": 3,
+      "boards": "证券Ⅱ|保险Ⅱ|多元金融"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2019,
+      "net_profit_yi": 3266.89,
+      "total_mc_yi": 65141.48,
+      "pb_avg": 2.418,
+      "n_boards": 3,
+      "boards": "证券Ⅱ|保险Ⅱ|多元金融"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2020,
+      "net_profit_yi": 3288.92,
+      "total_mc_yi": 78908.38,
+      "pb_avg": 2.478,
+      "n_boards": 3,
+      "boards": "证券Ⅱ|保险Ⅱ|多元金融"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2021,
+      "net_profit_yi": 3613.51,
+      "total_mc_yi": 63775.84,
+      "pb_avg": 4.001,
+      "n_boards": 3,
+      "boards": "证券Ⅱ|保险Ⅱ|多元金融"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2022,
+      "net_profit_yi": 2623.93,
+      "total_mc_yi": 56281.15,
+      "pb_avg": 1.682,
+      "n_boards": 3,
+      "boards": "证券Ⅱ|保险Ⅱ|多元金融"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2023,
+      "net_profit_yi": 2006.39,
+      "total_mc_yi": 53475.74,
+      "pb_avg": 1.689,
+      "n_boards": 3,
+      "boards": "证券Ⅱ|保险Ⅱ|多元金融"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2024,
+      "net_profit_yi": 3906.5,
+      "total_mc_yi": 70013.38,
+      "pb_avg": 1.725,
+      "n_boards": 3,
+      "boards": "证券Ⅱ|保险Ⅱ|多元金融"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2025,
+      "net_profit_yi": 6368.53,
+      "total_mc_yi": 80064.39,
+      "pb_avg": 1.846,
+      "n_boards": 3,
+      "boards": "证券Ⅱ|保险Ⅱ|多元金融"
+    },
+    {
+      "industry": "非银金融",
+      "year": 2026,
+      "net_profit_yi": 4805.59,
+      "total_mc_yi": 63974.24,
+      "pb_avg": 1.323,
+      "n_boards": 3,
+      "boards": "证券Ⅱ|保险Ⅱ|多元金融"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2017,
+      "net_profit_yi": 679.52,
+      "total_mc_yi": 26915.26,
+      "pb_avg": 6.812,
+      "n_boards": 6,
+      "boards": "白酒Ⅱ|饮料乳品|食品加工|休闲食品|调味发酵品Ⅱ|非白酒"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2018,
+      "net_profit_yi": 908.41,
+      "total_mc_yi": 22145.67,
+      "pb_avg": 5.576,
+      "n_boards": 6,
+      "boards": "白酒Ⅱ|饮料乳品|食品加工|休闲食品|调味发酵品Ⅱ|非白酒"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2019,
+      "net_profit_yi": 1089.19,
+      "total_mc_yi": 39444.15,
+      "pb_avg": 7.545,
+      "n_boards": 6,
+      "boards": "白酒Ⅱ|饮料乳品|食品加工|休闲食品|调味发酵品Ⅱ|非白酒"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2020,
+      "net_profit_yi": 1199.18,
+      "total_mc_yi": 75587.78,
+      "pb_avg": 14.078,
+      "n_boards": 6,
+      "boards": "白酒Ⅱ|饮料乳品|食品加工|休闲食品|调味发酵品Ⅱ|非白酒"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2021,
+      "net_profit_yi": 1406.8,
+      "total_mc_yi": 71989.76,
+      "pb_avg": 9.849,
+      "n_boards": 6,
+      "boards": "白酒Ⅱ|饮料乳品|食品加工|休闲食品|调味发酵品Ⅱ|非白酒"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2022,
+      "net_profit_yi": 1642.22,
+      "total_mc_yi": 62240.01,
+      "pb_avg": 7.679,
+      "n_boards": 6,
+      "boards": "白酒Ⅱ|饮料乳品|食品加工|休闲食品|调味发酵品Ⅱ|非白酒"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2023,
+      "net_profit_yi": 1848.55,
+      "total_mc_yi": 53133.4,
+      "pb_avg": 5.299,
+      "n_boards": 6,
+      "boards": "白酒Ⅱ|饮料乳品|食品加工|休闲食品|调味发酵品Ⅱ|非白酒"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2024,
+      "net_profit_yi": 2010.73,
+      "total_mc_yi": 48958.06,
+      "pb_avg": 5.69,
+      "n_boards": 6,
+      "boards": "白酒Ⅱ|饮料乳品|食品加工|休闲食品|调味发酵品Ⅱ|非白酒"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2025,
+      "net_profit_yi": 1733.42,
+      "total_mc_yi": 44237.44,
+      "pb_avg": 5.534,
+      "n_boards": 6,
+      "boards": "白酒Ⅱ|饮料乳品|食品加工|休闲食品|调味发酵品Ⅱ|非白酒"
+    },
+    {
+      "industry": "食品饮料",
+      "year": 2026,
+      "net_profit_yi": 1670.81,
+      "total_mc_yi": 41332.14,
+      "pb_avg": 4.004,
+      "n_boards": 6,
+      "boards": "白酒Ⅱ|饮料乳品|食品加工|休闲食品|调味发酵品Ⅱ|非白酒"
+    }
+  ]
+}
